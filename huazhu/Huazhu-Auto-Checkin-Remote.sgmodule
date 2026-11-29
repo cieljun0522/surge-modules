@@ -1,0 +1,11 @@
+#!name=华住会每日自动签到（远程版）
+#!desc=和本地版同一个脚本，只是脚本改成 GitHub raw 远程链接：只要导入这一个模块文件就行，不用再传 js 文件。抓到的签到请求仍存在每台设备自己的 Surge 持久化存储里，不上传、不进 GitHub，所以每台设备第一次用仍需打开华住会 App 手动签一次来抓取；换成本版后也要重新手动签一次。需要开启 HTTPS 解密并完全信任 Surge CA 证书。
+#!author=Jun
+#!category=自动签到
+
+[Script]
+华住会-抓取签到请求 = type=http-request, pattern=^https?://[^/]*huazhu\.com/, requires-body=1, script-path=https://raw.githubusercontent.com/cieljun0522/surge-modules/main/huazhu/huazhu.js, timeout=10
+华住会-每日签到 = type=cron, cronexp="0 5 0 * * *", script-path=https://raw.githubusercontent.com/cieljun0522/surge-modules/main/huazhu/huazhu.js, timeout=60
+
+[MITM]
+hostname = %APPEND% *.huazhu.com
