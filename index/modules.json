@@ -1,5 +1,79 @@
 [
  {
+  "name": "Tailscale Mesh Status Panel",
+  "slug": "tailscale-panel",
+  "author": "Hellow2026",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T10:01:55Z",
+  "description": "Tailscale 在线状态 + 内存流量监控（两个面板，一个脚本）",
+  "repositoryUrl": "https://github.com/Hellow2026/Network",
+  "page": "https://son.zhiaon.top/modules/tailscale-panel"
+ },
+ {
+  "name": "🍟 Fries: 🌐 DNS (定制)",
+  "slug": "fries-dns",
+  "author": "VirgilClyne (upstream), adapted",
+  "category": "网络工具",
+  "tags": [
+   "去广告",
+   "DNS"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T08:02:31Z",
+  "description": "指定 Apple、境外服务、国内服务和路由器管理页的 DNS 解析器，适用于 Surge Mac、iOS 和 tvOS。",
+  "repositoryUrl": "https://github.com/WenJunDuan/Rlues",
+  "page": "https://son.zhiaon.top/modules/fries-dns"
+ },
+ {
+  "name": "🍟 Fries: 🌐 General (Apple 分流)",
+  "slug": "fries-general",
+  "author": "VirgilClyne (upstream), adapted",
+  "category": "Apple 服务",
+  "tags": [
+   "视频",
+   "社交",
+   "银行支付",
+   "DNS"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T08:02:31Z",
+  "description": "沿用 GetSomeFries 的系统代理例外和 HTTPS 解密排除。兼容局域网与 Surge Ponte 分流。",
+  "repositoryUrl": "https://github.com/WenJunDuan/Rlues",
+  "page": "https://son.zhiaon.top/modules/fries-general"
+ },
+ {
+  "name": "Claude Login Reset",
+  "slug": "claude-cookiecleaner",
+  "author": "Codex",
+  "category": "广告拦截",
+  "tags": [],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T08:02:31Z",
+  "description": "Force Claude iOS/Web session_expired on account APIs, then clear Claude/Anthropic web login cookies.",
+  "repositoryUrl": "https://github.com/WenJunDuan/Rlues",
+  "page": "https://son.zhiaon.top/modules/claude-cookiecleaner"
+ },
+ {
+  "name": "虎扑去广告·纯净版",
+  "slug": "module-36",
+  "author": "LHC",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "解锁",
+   "反追踪"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T08:02:23Z",
+  "description": "移除虎扑开屏/插屏广告、激励免广告弹窗、信息流广告位；清理「我的」页广告卡、推广九宫格与「评分插眼/播客订阅」入口；删除所有专区顶部运营横幅（含超迷足球游戏推广）、新闻流「AI工坊」伪装帖、比赛详情页的「比赛预测/情报/指数/游戏」tab，以及首页赛程下方的「球星卡/皮卡丘」游戏运营位。已剔除对界面无效的会员卡规则。",
+  "repositoryUrl": "https://github.com/Masamisuki/Tool",
+  "page": "https://son.zhiaon.top/modules/module-36"
+ },
+ {
   "name": "哔哩哔哩增强 (28c47d9)",
   "slug": "bilibili-11",
   "author": "neeko8",
@@ -49,21 +123,6 @@
   "description": "支持腾讯视频 HD（iPad）9.04.90，基于 TG@ZenMoFiShi 的腾讯视频去广告修改。修复：接管 GetTabToggle 关闭开屏裸 IP QUIC 旁路与 Mosaic 互动引擎，封堵 pbaccess 与单点裸 IP QUIC 漏出互动广告。自定义：模块参数里可隐藏个人中心「更多功能」、切换脚本引擎。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/tencentvideohd-ipad"
- },
- {
-  "name": "蛋蛋不语VIP解锁",
-  "slug": "module-21",
-  "author": "mickeu",
-  "category": "应用解锁",
-  "tags": [
-   "解锁",
-   "DNS"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-20T02:02:14Z",
-  "description": "蛋蛋不语 - 解锁会员（1.0.2 起主后端改用 https://supabase.opengl.top/，备用 sb.danboxingqiu.cn，故同时覆盖 IP 与两个域名）",
-  "repositoryUrl": "https://github.com/mickeu/surge",
-  "page": "https://son.zhiaon.top/modules/module-21"
  },
  {
   "name": "机场流量信息面板",
@@ -124,20 +183,6 @@
   "description": "Block Apple / AMap Wi-Fi+Cell location verification (gs-loc, gsp-ssl, bluedot) so long-distance virtual GPS stays put without breaking Apple Maps.",
   "repositoryUrl": "https://github.com/mickeu/surge",
   "page": "https://son.zhiaon.top/modules/reloc-antisnapback"
- },
- {
-  "name": "Sub-Store(β)",
-  "slug": "sub-store-beta",
-  "author": "mickeu",
-  "category": "脚本增强",
-  "tags": [
-   "定时任务"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-20T02:02:12Z",
-  "description": "支持 Surge 正式版的参数设置功能. 测落地功能 ability: http-client-policy, 同步配置的定时 cronexp: 55 23 * * *",
-  "repositoryUrl": "https://github.com/mickeu/surge",
-  "page": "https://son.zhiaon.top/modules/sub-store-beta"
  },
  {
   "name": "内存流量Tailscale实时监控",
@@ -437,49 +482,6 @@
   "description": "新闻分流由主配置固定走美国节点，CloudKit 网关直连。与上游 News 模块二选一。",
   "repositoryUrl": "https://github.com/WenJunDuan/Rlues",
   "page": "https://son.zhiaon.top/modules/iringo-news-2"
- },
- {
-  "name": "Claude Login Reset",
-  "slug": "claude-cookie-clean",
-  "author": "Codex",
-  "category": "广告拦截",
-  "tags": [],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T07:00:14Z",
-  "description": "Force Claude iOS/Web session_expired on account APIs, then clear Claude/Anthropic web login cookies.",
-  "repositoryUrl": "https://github.com/WenJunDuan/Rlues",
-  "page": "https://son.zhiaon.top/modules/claude-cookie-clean"
- },
- {
-  "name": "🍟 Fries: 🌐 DNS (定制)",
-  "slug": "fries-dns",
-  "author": "VirgilClyne (upstream), adapted",
-  "category": "网络工具",
-  "tags": [
-   "去广告",
-   "DNS"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T07:00:14Z",
-  "description": "指定 Apple、境外服务、国内服务和路由器管理页的 DNS 解析器，适用于 Surge Mac、iOS 和 tvOS。",
-  "repositoryUrl": "https://github.com/WenJunDuan/Rlues",
-  "page": "https://son.zhiaon.top/modules/fries-dns"
- },
- {
-  "name": "🍟 Fries: 🌐 General (Apple 分流)",
-  "slug": "fries-general",
-  "author": "VirgilClyne (upstream), adapted",
-  "category": "Apple 服务",
-  "tags": [
-   "视频",
-   "社交",
-   "DNS"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T07:00:14Z",
-  "description": "沿用 GetSomeFries 的系统代理例外和 HTTPS 解密排除。兼容局域网与 Surge Ponte 分流。",
-  "repositoryUrl": "https://github.com/WenJunDuan/Rlues",
-  "page": "https://son.zhiaon.top/modules/fries-general"
  },
  {
   "name": "自己收藏脚本",
@@ -4729,22 +4731,6 @@
   "description": "首次使用需安装慢慢买应用，之后点击进入[我的]页面以捕获Cookie，捕获成功后方可在商品详情页面查看比价内容。（修正：删掉 [Rule] 里那条以 // 开头的行，Surge 只认 # 为注释，// 会被当成规则加载。）",
   "repositoryUrl": "https://github.com/Masamisuki/Tool",
   "page": "https://son.zhiaon.top/modules/module-35"
- },
- {
-  "name": "虎扑去广告",
-  "slug": "module-36",
-  "author": "LHC",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "解锁",
-   "反追踪"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T06:59:24Z",
-  "description": "移除虎扑开屏/插屏广告、激励免广告弹窗、信息流广告位；清理「我的」页广告卡、推广九宫格与「评分插眼/播客订阅」入口；删除所有专区顶部运营横幅（含超迷足球游戏推广）及新闻流中的「AI工坊」伪装帖。已剔除对界面无效的会员卡规则。",
-  "repositoryUrl": "https://github.com/Masamisuki/Tool",
-  "page": "https://son.zhiaon.top/modules/module-36"
  },
  {
   "name": "爱奇艺去广告",
@@ -16594,38 +16580,6 @@
   "description": "分区显示 Surge 内存与50 MiB参考条、精确运行时长及估算启动时间、非回环接口速率与计数明细；自动识别 Tailscale 策略，展示 IPv4/IPv6、DERP连接统计、出口、TCP/UDP、设备在线/离线/未知及路由/延迟/有单位的最近活动。内置 MCP 只读，无需端口或密钥；进入面板时检查刷新（间隔10秒）。",
   "repositoryUrl": "https://github.com/zhiaon/Modules",
   "page": "https://son.zhiaon.top/modules/memory-traffic"
- },
- {
-  "name": "Soul 自动签到",
-  "slug": "soulcheckin",
-  "author": "mickeu",
-  "category": "网络工具",
-  "tags": [
-   "签到",
-   "面板",
-   "定时任务"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-08T15:28:16Z",
-  "description": "捕获一次真实签到请求后每日自动重放；含面板手动执行",
-  "repositoryUrl": "https://github.com/mickeu/surge",
-  "page": "https://son.zhiaon.top/modules/soulcheckin"
- },
- {
-  "name": "网上国网账单",
-  "slug": "95598",
-  "author": "mickeu",
-  "category": "网络工具",
-  "tags": [
-   "签到",
-   "面板",
-   "定时任务"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-03T13:01:06Z",
-  "description": "⚡ 网上国网（95598）自动签到，查询电费账单，支持手动面板签到测试；已内置国网 App 官方网关直连规则",
-  "repositoryUrl": "https://github.com/mickeu/surge",
-  "page": "https://son.zhiaon.top/modules/95598"
  },
  {
   "name": "猫眼票房与影讯",
