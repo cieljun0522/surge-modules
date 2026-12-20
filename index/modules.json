@@ -1,17 +1,117 @@
 [
  {
-  "name": "Tailscale Mesh Status Panel",
-  "slug": "tailscale-panel",
+  "name": "𝔖𝔲𝔯𝔤𝔢 𝔐𝔬𝔫𝔦𝔱𝔬𝔯 · 𝔗𝔞𝔦𝔩𝔰𝔠𝔞𝔩𝔢 · 𝔚𝔊",
+  "slug": "surge-monitor",
   "author": "Hellow2026",
   "category": "网络工具",
   "tags": [
    "面板"
   ],
   "version": "1.0.0",
-  "updatedAt": "2026-12-20T10:01:55Z",
-  "description": "Tailscale 在线状态 + 内存流量监控（两个面板，一个脚本）",
+  "updatedAt": "2026-12-20T17:02:23Z",
+  "description": "内存流量实时监控 / Tailscale 设备与参数 / WG 回环分开面板",
   "repositoryUrl": "https://github.com/Hellow2026/Network",
-  "page": "https://son.zhiaon.top/modules/tailscale-panel"
+  "page": "https://son.zhiaon.top/modules/surge-monitor"
+ },
+ {
+  "name": "𝔖𝔲𝔯𝔤𝔢 𝔐𝔬𝔫𝔦𝔱𝔬𝔯 · 𝔗𝔞𝔦𝔩𝔰𝔠𝔞𝔩𝔢 · 𝔚𝔊",
+  "slug": "surge-panel",
+  "author": "Hellow2026",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T17:02:23Z",
+  "description": "内存流量实时监控 / Tailscale 设备与参数 / WG 回环分开面板",
+  "repositoryUrl": "https://github.com/Hellow2026/Network",
+  "page": "https://son.zhiaon.top/modules/surge-panel"
+ },
+ {
+  "name": "𝔖𝔲𝔯𝔤𝔢 𝔐𝔬𝔫𝔦𝔱𝔬𝔯 · 𝔗𝔞𝔦𝔩𝔰𝔠𝔞𝔩𝔢 · 𝔚𝔊",
+  "slug": "monitor-panel",
+  "author": "Hellow2026",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T17:02:22Z",
+  "description": "内存流量实时监控 / Tailscale 设备与参数 / WG 回环分开面板",
+  "repositoryUrl": "https://github.com/Hellow2026/Network",
+  "page": "https://son.zhiaon.top/modules/monitor-panel"
+ },
+ {
+  "name": "𝔖𝔲𝔯𝔤𝔢 𝔐𝔬𝔫𝔦𝔱𝔬𝔯 · 𝔗𝔞𝔦𝔩𝔰𝔠𝔞𝔩𝔢 · 𝔚𝔊",
+  "slug": "monitor",
+  "author": "Hellow2026",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T17:02:22Z",
+  "description": "内存流量实时监控 / Tailscale 设备与参数 / WG 回环分开面板",
+  "repositoryUrl": "https://github.com/Hellow2026/Network",
+  "page": "https://son.zhiaon.top/modules/monitor"
+ },
+ {
+  "name": "𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢",
+  "slug": "surge-monitor-ts-wg",
+  "author": "Hellow2026",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T16:00:30Z",
+  "description": "内存流量实时监控 / Tailscale 设备与参数 / WG 回环分开面板",
+  "repositoryUrl": "https://github.com/Hellow2026/Network",
+  "page": "https://son.zhiaon.top/modules/surge-monitor-ts-wg"
+ },
+ {
+  "name": "百度贴吧去广告",
+  "slug": "module-33",
+  "author": "Kefat",
+  "category": "广告拦截",
+  "tags": [
+   "社交",
+   "去广告",
+   "解锁"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T15:01:45Z",
+  "description": "移除开屏广告、信息流广告和帖内广告，自用",
+  "repositoryUrl": "https://github.com/Kefat/Scripts",
+  "page": "https://son.zhiaon.top/modules/module-33"
+ },
+ {
+  "name": "𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 𝐿𝑜𝑜𝓅𝒷𝒶𝒸𝓀",
+  "slug": "surge-wgloopback",
+  "author": "Hellow2026",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T14:02:17Z",
+  "description": "在本机用两条 WireGuard 隧道（127.0.0.1 互连）把 10.7.0.1 回环到设备自身服务，无需 VPS、不额外开 VPN。装完打开面板点刷新：自动检查配置，缺隧道则生成密钥并写入当前配置的 [WireGuard local-loop-a] / [WireGuard local-loop-b] 段。",
+  "repositoryUrl": "https://github.com/Hellow2026/Network",
+  "page": "https://son.zhiaon.top/modules/surge-wgloopback"
+ },
+ {
+  "name": "Surge 运行状态面板",
+  "slug": "surge-memory-panel",
+  "author": "vfelix7",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T13:02:05Z",
+  "description": "在 Surge 首页显示引擎内存占用、活跃请求数和运行时长，数据来自本机 HTTP API 的 /v1/metrics，只连 127.0.0.1 不出网。需先在 [General] 开启 http-api。",
+  "repositoryUrl": "https://github.com/vfelix7/rule_module_script",
+  "page": "https://son.zhiaon.top/modules/surge-memory-panel"
  },
  {
   "name": "🍟 Fries: 🌐 DNS (定制)",
@@ -426,20 +526,6 @@
   "description": "支持淘宝 10.69.16，使用前必须在淘宝「我的淘宝 → 设置 → 国家与地区/语言/货币」把地区改成「全球」。优化：撤除国内大网段拦截，并将全球版图片裸 IP CDN（155.102/163.181）与 tao.co 直连防绕行代理慢节点，仅精准拦截关键单点裸 IP 与 AMDC 调度。自定义：「我的淘宝」订单下方「去广告设置」或「设置」最上方。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/taobaoglobal"
- },
- {
-  "name": "𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 𝐿𝑜𝑜𝓅𝒷𝒶𝒸𝓀",
-  "slug": "surge-wgloopback",
-  "author": "Hellow2026",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T11:01:45Z",
-  "description": "在本机用两条 WireGuard 隧道（127.0.0.1 互连）把 10.7.0.1 回环到设备自身服务，无需 VPS、不额外开 VPN。装完打开面板点刷新：自动检查配置，缺隧道则生成密钥并写入当前配置的 [WireGuard local-loop-a] / [WireGuard local-loop-b] 段。",
-  "repositoryUrl": "https://github.com/Hellow2026/Network",
-  "page": "https://son.zhiaon.top/modules/surge-wgloopback"
  },
  {
   "name": "𝓦𝓖𝓛𝓸𝓸𝓹𝓫𝓪𝓬𝓴",
@@ -4747,22 +4833,6 @@
   "description": "过滤爱奇艺客户端广告，由于此插件不再维护，客户端版本高于14.11.6可能会导致此插件失效，请勿升级客户端。",
   "repositoryUrl": "https://github.com/Kefat/Scripts",
   "page": "https://son.zhiaon.top/modules/beta"
- },
- {
-  "name": "百度贴吧去广告",
-  "slug": "module-33",
-  "author": "Kefat",
-  "category": "广告拦截",
-  "tags": [
-   "社交",
-   "去广告",
-   "解锁"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T06:59:23Z",
-  "description": "移除开屏广告、信息流广告和帖内广告，自用12.32.3",
-  "repositoryUrl": "https://github.com/Kefat/Scripts",
-  "page": "https://son.zhiaon.top/modules/module-33"
  },
  {
   "name": "喜马拉雅去顶部直播",
