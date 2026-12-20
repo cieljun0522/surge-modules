@@ -1,5 +1,199 @@
 [
  {
+  "name": "哔哩哔哩增强 (28c47d9)",
+  "slug": "bilibili-11",
+  "author": "neeko8",
+  "category": "广告拦截",
+  "tags": [
+   "视频",
+   "去广告",
+   "解锁",
+   "DNS"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T04:12:04Z",
+  "description": "拜托，没有广告的哔哩哔哩真的超酷的",
+  "repositoryUrl": "https://github.com/neeko8/Surge",
+  "page": "https://son.zhiaon.top/modules/bilibili-11"
+ },
+ {
+  "name": "Hey腾讯视频！",
+  "slug": "tencentvideoadblock",
+  "author": "Hey-sayiwanna",
+  "category": "流媒体",
+  "tags": [
+   "视频",
+   "去广告",
+   "解锁",
+   "DNS"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T03:29:11Z",
+  "description": "支持腾讯视频 9.05.06（兼容 9.04.66），基于 TG@ZenMoFiShi 的腾讯视频去广告修改。修复：接管 GetTabToggle 关闭开屏裸 IP QUIC 旁路与 Mosaic 互动引擎，封堵 pbaccess 与单点裸 IP QUIC 漏出互动广告。自定义：模块参数 tabbar。",
+  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+  "page": "https://son.zhiaon.top/modules/tencentvideoadblock"
+ },
+ {
+  "name": "Hey腾讯视频HD！",
+  "slug": "tencentvideohd-ipad",
+  "author": "Hey-sayiwanna",
+  "category": "流媒体",
+  "tags": [
+   "视频",
+   "去广告",
+   "解锁",
+   "DNS"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T03:29:11Z",
+  "description": "支持腾讯视频 HD（iPad）9.04.90，基于 TG@ZenMoFiShi 的腾讯视频去广告修改。修复：接管 GetTabToggle 关闭开屏裸 IP QUIC 旁路与 Mosaic 互动引擎，封堵 pbaccess 与单点裸 IP QUIC 漏出互动广告。自定义：模块参数里可隐藏个人中心「更多功能」、切换脚本引擎。",
+  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+  "page": "https://son.zhiaon.top/modules/tencentvideohd-ipad"
+ },
+ {
+  "name": "蛋蛋不语VIP解锁",
+  "slug": "module-21",
+  "author": "mickeu",
+  "category": "应用解锁",
+  "tags": [
+   "解锁",
+   "DNS"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T02:02:14Z",
+  "description": "蛋蛋不语 - 解锁会员（1.0.2 起主后端改用 https://supabase.opengl.top/，备用 sb.danboxingqiu.cn，故同时覆盖 IP 与两个域名）",
+  "repositoryUrl": "https://github.com/mickeu/surge",
+  "page": "https://son.zhiaon.top/modules/module-21"
+ },
+ {
+  "name": "机场流量信息面板",
+  "slug": "module-18",
+  "author": "mickeu",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T02:02:13Z",
+  "description": "直接填写订阅链接，编辑页保留 10 组参数，面板仅显示已填写的订阅",
+  "repositoryUrl": "https://github.com/mickeu/surge",
+  "page": "https://son.zhiaon.top/modules/module-18"
+ },
+ {
+  "name": "打断连接 (MCP)",
+  "slug": "kill-active-mcp-v10",
+  "author": "mickeu",
+  "category": "网络工具",
+  "tags": [
+   "面板",
+   "DNS",
+   "定时任务"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T02:02:13Z",
+  "description": "通过 Surge 内置 MCP 管理连接：定时/面板/请求/网络变化四种打断，外加链路卡住自动重连。支持 RULE、EXCLUDE、POLICY 三层筛选，DRY 试跑，MAX 上限，分场景通知",
+  "repositoryUrl": "https://github.com/mickeu/surge",
+  "page": "https://son.zhiaon.top/modules/kill-active-mcp-v10"
+ },
+ {
+  "name": "Youtube (Music) Enhance",
+  "slug": "youtube-enhance-2",
+  "author": "mickeu",
+  "category": "流媒体",
+  "tags": [
+   "视频",
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T02:02:12Z",
+  "description": "适用于 Youtube & Youtube Music（mickeu 修改版：exit node/tailnet 入站设备放行，避免 UDP REJECT 导致 tailnet 设备打不开 YouTube）",
+  "repositoryUrl": "https://github.com/mickeu/surge",
+  "page": "https://son.zhiaon.top/modules/youtube-enhance-2"
+ },
+ {
+  "name": "Reloc Anti-Snapback",
+  "slug": "reloc-antisnapback",
+  "author": "mickeu",
+  "category": "广告拦截",
+  "tags": [
+   "出行",
+   "地图导航"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T02:02:12Z",
+  "description": "Block Apple / AMap Wi-Fi+Cell location verification (gs-loc, gsp-ssl, bluedot) so long-distance virtual GPS stays put without breaking Apple Maps.",
+  "repositoryUrl": "https://github.com/mickeu/surge",
+  "page": "https://son.zhiaon.top/modules/reloc-antisnapback"
+ },
+ {
+  "name": "Sub-Store(β)",
+  "slug": "sub-store-beta",
+  "author": "mickeu",
+  "category": "脚本增强",
+  "tags": [
+   "定时任务"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T02:02:12Z",
+  "description": "支持 Surge 正式版的参数设置功能. 测落地功能 ability: http-client-policy, 同步配置的定时 cronexp: 55 23 * * *",
+  "repositoryUrl": "https://github.com/mickeu/surge",
+  "page": "https://son.zhiaon.top/modules/sub-store-beta"
+ },
+ {
+  "name": "内存流量Tailscale实时监控",
+  "slug": "memorytraffic",
+  "author": "mickeu",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T02:02:11Z",
+  "description": "内存 + 流量 + Tailscale 状态卡：会话状态、本机、DERP、出口、流量（TCP/UDP 连接数）、设备在线数与直连中继分布、设备列表。入站设备自动识别，参数页无需填写任何设备",
+  "repositoryUrl": "https://github.com/mickeu/surge",
+  "page": "https://son.zhiaon.top/modules/memorytraffic"
+ },
+ {
+  "name": "内存流量Tailscale实时监控",
+  "slug": "memorytraffic-nx",
+  "author": "mickeu",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T02:02:11Z",
+  "description": "内存 + 流量 + Tailscale 状态卡：会话状态、本机、DERP、出口、流量（TCP/UDP 连接数）、设备在线数与直连中继分布、设备列表。入站设备自动识别，参数页无需填写任何设备",
+  "repositoryUrl": "https://github.com/mickeu/surge",
+  "page": "https://son.zhiaon.top/modules/memorytraffic-nx"
+ },
+ {
+  "name": "Local Device Loopback",
+  "slug": "localdeviceloopback",
+  "author": "mickeu",
+  "category": "广告拦截",
+  "tags": [],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-20T02:02:10Z",
+  "description": "Reflect 10.7.0.1 back to this device for on-device developer tools. Surge 5.102.0+ [IP Rewrite] 官方示例：让 Surge 充当 LocalDevVPN。支持 coredevice-toolkit (cdtk) 免电脑 CoreDevice RSD 极客工具链",
+  "repositoryUrl": "https://github.com/mickeu/surge",
+  "page": "https://son.zhiaon.top/modules/localdeviceloopback"
+ },
+ {
+  "name": "VPS流量监控",
+  "slug": "vps-traffic",
+  "author": "Servant9527",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-19T23:01:47Z",
+  "description": "显示VPS本月上下行流量, 数据每2分钟更新, LA01主/CN01备, 更新: 2026-12-16 15:52:00（2026-12-20 06:33 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/vps-traffic"
+ },
+ {
   "name": "Hey小蚕霸王餐！",
   "slug": "xiaocanpure",
   "author": "Hey-sayiwanna",
@@ -31,40 +225,6 @@
   "description": "🛒 自动捕获拼多多登录凭证（CK），每日定时为「百亿补贴会员」页自动打卡签到并推送结果。首次使用：打开拼多多 → 百亿补贴会员打卡页一次，自动抓 CK；之后每天到点自动打卡。参数在模块详情页点开即可编辑。",
   "repositoryUrl": "https://github.com/mickeu/surge",
   "page": "https://son.zhiaon.top/modules/module-38"
- },
- {
-  "name": "Hey腾讯视频HD！",
-  "slug": "tencentvideohd-ipad",
-  "author": "Hey-sayiwanna",
-  "category": "流媒体",
-  "tags": [
-   "视频",
-   "去广告",
-   "解锁",
-   "DNS"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T13:02:00Z",
-  "description": "支持腾讯视频 HD（iPad）9.04.90，基于 TG@ZenMoFiShi 的腾讯视频去广告修改。修复：开屏排期置空后未写入空日期表覆盖本地旧缓存、阿里 Tanx 第三方 DSP 互动开屏广告漏拦。自定义：模块参数里可隐藏个人中心「更多功能」、切换脚本引擎。",
-  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
-  "page": "https://son.zhiaon.top/modules/tencentvideohd-ipad"
- },
- {
-  "name": "Hey腾讯视频！",
-  "slug": "tencentvideoadblock",
-  "author": "Hey-sayiwanna",
-  "category": "流媒体",
-  "tags": [
-   "视频",
-   "去广告",
-   "解锁",
-   "DNS"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T13:01:59Z",
-  "description": "支持腾讯视频 9.05.06，基于 TG@ZenMoFiShi 的腾讯视频去广告修改。修复：开屏排期置空后未写入空日期表覆盖本地旧缓存、第三次启动冒出阿里 Tanx 互动开屏广告。自定义：模块参数 tabbar。",
-  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
-  "page": "https://son.zhiaon.top/modules/tencentvideoadblock"
  },
  {
   "name": "拼多多打卡积分",
@@ -103,7 +263,7 @@
  {
   "name": "老娘舅签到 · 可配置版",
   "slug": "laoniangjiu",
-  "author": "Patato-H · 上游 TG@ZenMoFiShi",
+  "author": "Patato-H",
   "category": "脚本增强",
   "tags": [
    "签到",
@@ -118,7 +278,7 @@
  {
   "name": "老百姓大药房签到 · 可配置版",
   "slug": "lbx",
-  "author": "Patato-H · 上游 TG@ZenMoFiShi",
+  "author": "Patato-H",
   "category": "脚本增强",
   "tags": [
    "签到",
@@ -133,7 +293,7 @@
  {
   "name": "PingMe签到 · 可配置版",
   "slug": "pingme-3",
-  "author": "Patato-H · 上游 TG@ZenMoFiShi",
+  "author": "Patato-H",
   "category": "脚本增强",
   "tags": [
    "签到",
@@ -148,7 +308,7 @@
  {
   "name": "WeTalk签到 · 可配置版",
   "slug": "wetalk",
-  "author": "Patato-H · 上游 TG@ZenMoFiShi",
+  "author": "Patato-H",
   "category": "脚本增强",
   "tags": [
    "签到",
@@ -163,7 +323,7 @@
  {
   "name": "锅圈食汇签到 · 可配置版",
   "slug": "guoquan",
-  "author": "Patato-H · 上游 TG@ZenMoFiShi",
+  "author": "Patato-H",
   "category": "脚本增强",
   "tags": [
    "签到",
@@ -235,24 +395,6 @@
   "description": "在本机用两条 WireGuard 隧道（127.0.0.1 互连）把 10.7.0.1 回环到设备自身服务，无需 VPS、不额外开 VPN。装完打开面板点刷新：自动检查配置，缺隧道则生成密钥并写入当前配置的 [WireGuard local-loop-a] / [WireGuard local-loop-b] 段。",
   "repositoryUrl": "https://github.com/Hellow2026/Network",
   "page": "https://son.zhiaon.top/modules/surge-wgloopback"
- },
- {
-  "name": "广告拦截&净化合集（去美团）",
-  "slug": "blockads-no-meituan",
-  "author": "奶思[https://github.com/fmz200]",
-  "category": "应用净化",
-  "tags": [
-   "电商",
-   "视频",
-   "音乐",
-   "社交",
-   "出行"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T09:02:05Z",
-  "description": "(支持约730款APP/小程序，移除美团)奶思原版去美团版：删除美团 REJECT 规则、URL 重写与 MITM 主机名，避免美团众包冷启动断联；其余规则与原版一致。原作者奶思 fmz200，修改：三七 2026-11-20。",
-  "repositoryUrl": "https://github.com/sanqi37777/Surge-Modules",
-  "page": "https://son.zhiaon.top/modules/blockads-no-meituan"
  },
  {
   "name": "𝓦𝓖𝓛𝓸𝓸𝓹𝓫𝓪𝓬𝓴",
@@ -1434,20 +1576,6 @@
   "description": "移除内容的水印编号（2026-12-16 11:01:30 更新）（2026-12-17 21:33 更新）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/unnooquan-remove-watermark"
- },
- {
-  "name": "VPS流量监控",
-  "slug": "vps-traffic",
-  "author": "Servant9527",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T07:00:01Z",
-  "description": "显示VPS本月上下行流量, 数据每2分钟更新, LA01主/CN01备, 更新: 2026-12-16 15:52:00（2026-12-17 21:33 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/vps-traffic"
  },
  {
   "name": "VVebo时间线修复",
@@ -4619,24 +4747,6 @@
   "page": "https://son.zhiaon.top/modules/module-36"
  },
  {
-  "name": "2.去除小程序和其他应用广告",
-  "slug": "official",
-  "author": "Kefat",
-  "category": "广告拦截",
-  "tags": [
-   "电商",
-   "视频",
-   "社交",
-   "出行",
-   "银行支付"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T06:59:23Z",
-  "description": "仅做整理整合，作者：RuCu6，ZenmoFeiShi，可莉等",
-  "repositoryUrl": "https://github.com/Kefat/Scripts",
-  "page": "https://son.zhiaon.top/modules/official"
- },
- {
   "name": "爱奇艺去广告",
   "slug": "beta",
   "author": "RuCu6[https://github.com/RuCu6]",
@@ -4781,38 +4891,6 @@
   "description": "播放器解锁去广告，自用11.3.8",
   "repositoryUrl": "https://github.com/Kefat/Scripts",
   "page": "https://son.zhiaon.top/modules/kuwo-2"
- },
- {
-  "name": "Apple WLOC 定位修改",
-  "slug": "wloc",
-  "author": "Yu9191 Rewrite",
-  "category": "Apple 服务",
-  "tags": [
-   "视频"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T06:59:22Z",
-  "description": "修改 Apple 网络定位返回坐标(经纬度+精度+海拔) | 选点页面: 请使用自建 wloc-geo Worker",
-  "repositoryUrl": "https://github.com/Kefat/Scripts",
-  "page": "https://son.zhiaon.top/modules/wloc"
- },
- {
-  "name": "微博净化",
-  "slug": "weibo-5",
-  "author": "Kefat",
-  "category": "脚本增强",
-  "tags": [
-   "社交",
-   "签到",
-   "去广告",
-   "解锁",
-   "定时任务"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T06:59:21Z",
-  "description": "微博官方APP净化",
-  "repositoryUrl": "https://github.com/Kefat/Scripts",
-  "page": "https://son.zhiaon.top/modules/weibo-5"
  },
  {
   "name": "12306去广告",
@@ -16518,37 +16596,6 @@
   "page": "https://son.zhiaon.top/modules/memory-traffic"
  },
  {
-  "name": "打断连接 (MCP)",
-  "slug": "kill-active-mcp-v10",
-  "author": "mickeu",
-  "category": "网络工具",
-  "tags": [
-   "面板",
-   "DNS",
-   "定时任务"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-08T15:28:17Z",
-  "description": "通过 Surge 内置 MCP 管理连接：定时/面板/请求/网络变化四种打断，外加链路卡住自动重连。支持 RULE、EXCLUDE、POLICY 三层筛选，DRY 试跑，MAX 上限，分场景通知",
-  "repositoryUrl": "https://github.com/mickeu/surge",
-  "page": "https://son.zhiaon.top/modules/kill-active-mcp-v10"
- },
- {
-  "name": "Reloc Anti-Snapback",
-  "slug": "reloc-antisnapback",
-  "author": "mickeu",
-  "category": "广告拦截",
-  "tags": [
-   "出行",
-   "地图导航"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-08T15:28:16Z",
-  "description": "Block Apple / AMap Wi-Fi+Cell location verification (gs-loc, gsp-ssl, bluedot) so long-distance virtual GPS stays put without breaking Apple Maps.",
-  "repositoryUrl": "https://github.com/mickeu/surge",
-  "page": "https://son.zhiaon.top/modules/reloc-antisnapback"
- },
- {
   "name": "Soul 自动签到",
   "slug": "soulcheckin",
   "author": "mickeu",
@@ -16563,20 +16610,6 @@
   "description": "捕获一次真实签到请求后每日自动重放；含面板手动执行",
   "repositoryUrl": "https://github.com/mickeu/surge",
   "page": "https://son.zhiaon.top/modules/soulcheckin"
- },
- {
-  "name": "内存流量Tailscale实时监控",
-  "slug": "memorytraffic",
-  "author": "mickeu",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-05T02:00:57Z",
-  "description": "内存 + 流量 + Tailscale 状态卡：会话状态、本机、DERP、出口、流量（TCP/UDP 连接数）、设备在线数与直连中继分布、设备列表。入站设备自动识别，参数页无需填写任何设备",
-  "repositoryUrl": "https://github.com/mickeu/surge",
-  "page": "https://son.zhiaon.top/modules/memorytraffic"
  },
  {
   "name": "网上国网账单",
@@ -16700,35 +16733,6 @@
   "description": "检测指定策略组节点的出口 IP 纯净度（Scamalytics 真实评分+黑名单/代理检测，无 key 降级 ip-api 估算），并检测流媒体与 AI 服务该节点是否能解锁。规则法：模块 RULE-SET 把全部检测域名导向所选策略组。",
   "repositoryUrl": "https://github.com/mickeu/surge",
   "page": "https://son.zhiaon.top/modules/ip-quality"
- },
- {
-  "name": "蛋蛋不语VIP解锁",
-  "slug": "module-21",
-  "author": "mickeu",
-  "category": "应用解锁",
-  "tags": [
-   "解锁",
-   "DNS"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-28T14:00:53Z",
-  "description": "蛋蛋不语 - 解锁会员（1.0.2 起主后端改用 https://supabase.opengl.top/，备用 sb.danboxingqiu.cn，故同时覆盖 IP 与两个域名）",
-  "repositoryUrl": "https://github.com/mickeu/surge",
-  "page": "https://son.zhiaon.top/modules/module-21"
- },
- {
-  "name": "内存流量Tailscale实时监控",
-  "slug": "memorytraffic-nx",
-  "author": "mickeu",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-28T01:55:31Z",
-  "description": "内存 + 流量 + Tailscale 状态卡：会话状态、本机、DERP、出口、流量（TCP/UDP 连接数）、设备在线数与直连中继分布、设备列表。入站设备自动识别，参数页无需填写任何设备",
-  "repositoryUrl": "https://github.com/mickeu/surge",
-  "page": "https://son.zhiaon.top/modules/memorytraffic-nx"
  },
  {
   "name": "YouTube 去广告",
@@ -17411,18 +17415,6 @@
   "page": "https://son.zhiaon.top/modules/unicom-panel"
  },
  {
-  "name": "Local Device Loopback",
-  "slug": "localdeviceloopback",
-  "author": "mickeu",
-  "category": "广告拦截",
-  "tags": [],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-25T00:00:58Z",
-  "description": "Reflect 10.7.0.1 back to this device for on-device developer tools. Surge 5.102.0+ [IP Rewrite] 官方示例：让 Surge 充当 LocalDevVPN。支持 coredevice-toolkit (cdtk) 免电脑 CoreDevice RSD 极客工具链",
-  "repositoryUrl": "https://github.com/mickeu/surge",
-  "page": "https://son.zhiaon.top/modules/localdeviceloopback"
- },
- {
   "name": "打断请求",
   "slug": "module-17",
   "author": "mickeu",
@@ -17436,20 +17428,6 @@
   "description": "支持定时/WiFi 断开时执行.点击面板按钮或请求 kill-active-requests.com 手动打断请求. 请求支持通过 URL 参数传入正则匹配参数 REQ_RULE",
   "repositoryUrl": "https://github.com/mickeu/surge",
   "page": "https://son.zhiaon.top/modules/module-17"
- },
- {
-  "name": "机场流量信息面板",
-  "slug": "module-18",
-  "author": "mickeu",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-24T21:00:57Z",
-  "description": "直接填写订阅链接，编辑页保留 10 组参数，面板仅显示已填写的订阅",
-  "repositoryUrl": "https://github.com/mickeu/surge",
-  "page": "https://son.zhiaon.top/modules/module-18"
  },
  {
   "name": "面板合集v3",
@@ -18443,21 +18421,6 @@
   "description": "打开 t.me 链接直接跳转至你选择的 Telegram 客户端。模块参数里填客户端名即可切换",
   "repositoryUrl": "https://github.com/mickeu/surge",
   "page": "https://son.zhiaon.top/modules/tg"
- },
- {
-  "name": "Youtube (Music) Enhance",
-  "slug": "youtube-enhance-2",
-  "author": "mickeu",
-  "category": "流媒体",
-  "tags": [
-   "视频",
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-17T12:36:07Z",
-  "description": "适用于 Youtube & Youtube Music（mickeu 修改版：exit node/tailnet 入站设备放行，避免 UDP REJECT 导致 tailnet 设备打不开 YouTube）",
-  "repositoryUrl": "https://github.com/mickeu/surge",
-  "page": "https://son.zhiaon.top/modules/youtube-enhance-2"
  },
  {
   "name": "断线重连与定时巡检",
