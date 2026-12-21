@@ -1,17 +1,14 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1874 个模块，最后同步：2026-12-20 21:38 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1871 个模块，最后同步：2026-12-21 05:43 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
-| [𝔖𝔲𝔯𝔤𝔢 𝔐𝔬𝔫𝔦𝔱𝔬𝔯 · 𝔗𝔞𝔦𝔩𝔰𝔠𝔞𝔩𝔢 · 𝔚𝔊](https://son.zhiaon.top/modules/surge-monitor) | Hellow2026 | 网络工具 | 1.0.0 | 2026-12-20 |
-| [𝔖𝔲𝔯𝔤𝔢 𝔐𝔬𝔫𝔦𝔱𝔬𝔯 · 𝔗𝔞𝔦𝔩𝔰𝔠𝔞𝔩𝔢 · 𝔚𝔊](https://son.zhiaon.top/modules/surge-panel) | Hellow2026 | 网络工具 | 1.0.0 | 2026-12-20 |
-| [𝔖𝔲𝔯𝔤𝔢 𝔐𝔬𝔫𝔦𝔱𝔬𝔯 · 𝔗𝔞𝔦𝔩𝔰𝔠𝔞𝔩𝔢 · 𝔚𝔊](https://son.zhiaon.top/modules/monitor-panel) | Hellow2026 | 网络工具 | 1.0.0 | 2026-12-20 |
-| [𝔖𝔲𝔯𝔤𝔢 𝔐𝔬𝔫𝔦𝔱𝔬𝔯 · 𝔗𝔞𝔦𝔩𝔰𝔠𝔞𝔩𝔢 · 𝔚𝔊](https://son.zhiaon.top/modules/monitor) | Hellow2026 | 网络工具 | 1.0.0 | 2026-12-20 |
-| [𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢](https://son.zhiaon.top/modules/surge-monitor-ts-wg) | Hellow2026 | 网络工具 | 1.0.0 | 2026-12-20 |
+| [[顶部]DNS防泄露](https://son.zhiaon.top/modules/dns-4) | Servant9527 | 网络工具 | 1.0.0 | 2026-12-21 |
+| [𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢](https://son.zhiaon.top/modules/surgemonitor-2) | Hellow2026 | 网络工具 | 1.0.0 | 2026-12-21 |
 | [百度贴吧去广告](https://son.zhiaon.top/modules/module-33) | Kefat | 广告拦截 | 1.0.0 | 2026-12-20 |
 | [𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 𝐿𝑜𝑜𝓅𝒷𝒶𝒸𝓀](https://son.zhiaon.top/modules/surge-wgloopback) | Hellow2026 | 网络工具 | 1.0.0 | 2026-12-20 |
 | [Surge 运行状态面板](https://son.zhiaon.top/modules/surge-memory-panel) | vfelix7 | 网络工具 | 1.0.0 | 2026-12-20 |
@@ -20,6 +17,7 @@
 | [Claude Login Reset](https://son.zhiaon.top/modules/claude-cookiecleaner) | Codex | 广告拦截 | 1.0.0 | 2026-12-20 |
 | [虎扑去广告·纯净版](https://son.zhiaon.top/modules/module-36) | LHC | 广告拦截 | 1.0.0 | 2026-12-20 |
 | [哔哩哔哩增强 (28c47d9)](https://son.zhiaon.top/modules/bilibili-11) | neeko8 | 广告拦截 | 1.0.0 | 2026-12-20 |
+| [Spotify](https://son.zhiaon.top/modules/spotify-2) | 奶思 | 流媒体 | 1.0.0 | 2026-12-20 |
 | [Hey腾讯视频！](https://son.zhiaon.top/modules/tencentvideoadblock) | Hey-sayiwanna | 流媒体 | 1.0.0 | 2026-12-20 |
 | [Hey腾讯视频HD！](https://son.zhiaon.top/modules/tencentvideohd-ipad) | Hey-sayiwanna | 流媒体 | 1.0.0 | 2026-12-20 |
 | [机场流量信息面板](https://son.zhiaon.top/modules/module-18) | mickeu | 网络工具 | 1.0.0 | 2026-12-20 |
@@ -57,6 +55,8 @@
 | [得间小说去广告](https://son.zhiaon.top/modules/ireaderdejian-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-19 |
 | [掌阅去广告](https://son.zhiaon.top/modules/ireader-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-19 |
 | [最美壁纸去广告](https://son.zhiaon.top/modules/iwallbizhi-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-19 |
+| [凤凰新闻去广告](https://son.zhiaon.top/modules/ifengnews-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-19 |
+| [loon插件查看](https://son.zhiaon.top/modules/loon-plugin-viewer) | Muse AI | 广告拦截 | 1.0.0 | 2026-12-19 |
 
 ## 广告拦截（1267）
 
@@ -1330,15 +1330,12 @@
 | [SRSS](https://son.zhiaon.top/modules/srss) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 | [URL Rewrite](https://son.zhiaon.top/modules/urlrewrite) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 
-## 网络工具（197）
+## 网络工具（193）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
-| [𝔖𝔲𝔯𝔤𝔢 𝔐𝔬𝔫𝔦𝔱𝔬𝔯 · 𝔗𝔞𝔦𝔩𝔰𝔠𝔞𝔩𝔢 · 𝔚𝔊](https://son.zhiaon.top/modules/surge-monitor) | Hellow2026 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hellow2026/Network) |
-| [𝔖𝔲𝔯𝔤𝔢 𝔐𝔬𝔫𝔦𝔱𝔬𝔯 · 𝔗𝔞𝔦𝔩𝔰𝔠𝔞𝔩𝔢 · 𝔚𝔊](https://son.zhiaon.top/modules/surge-panel) | Hellow2026 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hellow2026/Network) |
-| [𝔖𝔲𝔯𝔤𝔢 𝔐𝔬𝔫𝔦𝔱𝔬𝔯 · 𝔗𝔞𝔦𝔩𝔰𝔠𝔞𝔩𝔢 · 𝔚𝔊](https://son.zhiaon.top/modules/monitor-panel) | Hellow2026 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hellow2026/Network) |
-| [𝔖𝔲𝔯𝔤𝔢 𝔐𝔬𝔫𝔦𝔱𝔬𝔯 · 𝔗𝔞𝔦𝔩𝔰𝔠𝔞𝔩𝔢 · 𝔚𝔊](https://son.zhiaon.top/modules/monitor) | Hellow2026 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hellow2026/Network) |
-| [𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢](https://son.zhiaon.top/modules/surge-monitor-ts-wg) | Hellow2026 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hellow2026/Network) |
+| [[顶部]DNS防泄露](https://son.zhiaon.top/modules/dns-4) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
+| [𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢](https://son.zhiaon.top/modules/surgemonitor-2) | Hellow2026 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Hellow2026/Network) |
 | [𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 𝐿𝑜𝑜𝓅𝒷𝒶𝒸𝓀](https://son.zhiaon.top/modules/surge-wgloopback) | Hellow2026 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hellow2026/Network) |
 | [Surge 运行状态面板](https://son.zhiaon.top/modules/surge-memory-panel) | vfelix7 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/vfelix7/rule_module_script) |
 | [🍟 Fries: 🌐 DNS (定制)](https://son.zhiaon.top/modules/fries-dns) | VirgilClyne (upstream), adapted | 1.0.0 | 2026-12-20 | [仓库](https://github.com/WenJunDuan/Rlues) |
@@ -1350,7 +1347,6 @@
 | [𝓦𝓖𝓛𝓸𝓸𝓹𝓫𝓪𝓬𝓴](https://son.zhiaon.top/modules/surge-self-loopback) | Hellow2026 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Hellow2026/Network) |
 | [网络面板合集](https://son.zhiaon.top/modules/module-37) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [天气预报去广告](https://son.zhiaon.top/modules/ireadercityweather-remove-ads) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
-| [[顶部]DNS防泄露](https://son.zhiaon.top/modules/dns-4) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [中国天气去广告](https://son.zhiaon.top/modules/weatherchina-remove-ads) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [天气通去广告](https://son.zhiaon.top/modules/tianqitong-remove-ads) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [节假日信息](https://son.zhiaon.top/modules/timecard-3) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
@@ -1778,10 +1774,11 @@
 | [TestFlight区域限制解除](https://son.zhiaon.top/modules/testflight) | NobyDa | 1.0.0 | 2026-11-10 | [仓库](https://github.com/Rabbit-Spec/Surge) |
 | [TestFlight账户管理](https://son.zhiaon.top/modules/testflightaccount) | NobyDa | 1.0.0 | 2026-11-10 | [仓库](https://github.com/NobyDa/Script) |
 
-## 流媒体（66）
+## 流媒体（67）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [Spotify](https://son.zhiaon.top/modules/spotify-2) | 奶思 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [Hey腾讯视频！](https://son.zhiaon.top/modules/tencentvideoadblock) | Hey-sayiwanna | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Hey腾讯视频HD！](https://son.zhiaon.top/modules/tencentvideohd-ipad) | Hey-sayiwanna | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Youtube (Music) Enhance](https://son.zhiaon.top/modules/youtube-enhance-2) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
