@@ -1,12 +1,14 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1867 个模块，最后同步：2026-12-21 15:27 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1867 个模块，最后同步：2026-12-22 00:39 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
+| [YouTube（music）增强](https://son.zhiaon.top/modules/youtube-enhance-3) | Servant9527 | 流媒体 | 1.0.0 | 2026-12-21 |
+| [Hey News！](https://son.zhiaon.top/modules/applenewsbilingual) | Hey-sayiwanna | 广告拦截 | 4 | 2026-12-21 |
 | [ iRingo: 📰 News.sgmodule](https://son.zhiaon.top/modules/iringo-news-2) | VirgilClyne[https://github.com/VirgilClyne] | Apple 服务 | 3.2.1 | 2026-12-21 |
 | [ iRingo: 📍 LocationService.sgmodule](https://son.zhiaon.top/modules/iringo-locationservice) | VirgilClyne[https://github.com/VirgilClyne] | Apple 服务 | 1.0.1 | 2026-12-21 |
 | [🍟 Fries: 🌐 General (Apple 分流)](https://son.zhiaon.top/modules/fries-general) | VirgilClyne (upstream), adapted | Apple 服务 | 1.0.0 | 2026-12-21 |
@@ -55,13 +57,12 @@
 | [内存流量Tailscale实时监控](https://son.zhiaon.top/modules/memorytraffic) | mickeu | 网络工具 | 1.0.0 | 2026-12-20 |
 | [内存流量Tailscale实时监控](https://son.zhiaon.top/modules/memorytraffic-nx) | mickeu | 网络工具 | 1.0.0 | 2026-12-20 |
 | [Local Device Loopback](https://son.zhiaon.top/modules/localdeviceloopback) | mickeu | 广告拦截 | 1.0.0 | 2026-12-20 |
-| [VPS流量监控](https://son.zhiaon.top/modules/vps-traffic) | Servant9527 | 网络工具 | 1.0.0 | 2026-12-19 |
-| [Hey小蚕霸王餐！](https://son.zhiaon.top/modules/xiaocanpure) | Hey-sayiwanna | 广告拦截 | 12 | 2026-12-19 |
 
 ## 广告拦截（1263）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [Hey News！](https://son.zhiaon.top/modules/applenewsbilingual) | Hey-sayiwanna | 4 | 2026-12-21 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Claude Login Reset](https://son.zhiaon.top/modules/claude-cookiecleaner) | Codex | 1.0.0 | 2026-12-21 | [仓库](https://github.com/WenJunDuan/Rlues) |
 | [Traffic Routing Rules](https://son.zhiaon.top/modules/routing-rules) | Siriusrry | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Siriusrry/Surge) |
 | [跳过代理列表](https://son.zhiaon.top/modules/skip-proxy-lists-2) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
@@ -349,7 +350,6 @@
 | [Telegram302](https://son.zhiaon.top/modules/telegram302) | pandaX (Upstream) / Orion | 1.0.0 | 2026-12-19 | [仓库](https://github.com/OrionG-hub/Script-Lib) |
 | [ipv6開關模塊](https://son.zhiaon.top/modules/ipv6-2) | ConsHorGod | 1.0.0 | 2026-12-19 | [仓库](https://github.com/ConsHorGod/Surge) |
 | [Telegram优化Pro v2](https://son.zhiaon.top/modules/telegram-7) | ConsHorGod | 1.0.0 | 2026-12-19 | [仓库](https://github.com/ConsHorGod/Surge) |
-| [Hey News！](https://son.zhiaon.top/modules/applenewsbilingual) | Hey-sayiwanna | 3 | 2026-12-18 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Hey淘宝闪购！](https://son.zhiaon.top/modules/taobaoflashpure-2) | Hey-sayiwanna | 29 | 2026-12-17 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Hey公考雷达！](https://son.zhiaon.top/modules/gongkaoleidapure) | Hey-sayiwanna | 1.0.0 | 2026-12-17 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Hey高德地图！](https://son.zhiaon.top/modules/amappure) | Hey-sayiwanna | 4 | 2026-12-13 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
@@ -1774,11 +1774,11 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [YouTube（music）增强](https://son.zhiaon.top/modules/youtube-enhance-3) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [Spotify](https://son.zhiaon.top/modules/spotify-2) | 奶思 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [Hey腾讯视频！](https://son.zhiaon.top/modules/tencentvideoadblock) | Hey-sayiwanna | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Hey腾讯视频HD！](https://son.zhiaon.top/modules/tencentvideohd-ipad) | Hey-sayiwanna | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Youtube (Music) Enhance](https://son.zhiaon.top/modules/youtube-enhance-2) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
-| [YouTube（music）增强](https://son.zhiaon.top/modules/youtube-enhance-3) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [Spotify歌词增强](https://son.zhiaon.top/modules/spotify-lyrics-translation) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [喜马拉雅去顶部直播](https://son.zhiaon.top/modules/ads) | 网络收集 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Kefat/Scripts) |
 | [网易云音乐](https://son.zhiaon.top/modules/neteasecloudmusic) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
