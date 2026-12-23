@@ -1,5 +1,51 @@
 [
  {
+  "name": "Hey News！",
+  "slug": "applenewsbilingual",
+  "author": "Hey-sayiwanna",
+  "category": "广告拦截",
+  "tags": [
+   "去广告"
+  ],
+  "version": "5",
+  "updatedAt": "2026-12-23T17:01:51Z",
+  "description": "支持 Apple News（iOS / iPadOS / macOS，含普通新闻稿与 News+ 杂志）。主要功能：去除文章内广告，正文原生双语。提速：Surge 默认改用 jsc 引擎，图片不再排队等脚本，文章翻译照旧；修复模块参数没生效。自定义：模块参数（繁体中文、翻译引擎、出口策略、译文样式、脚本引擎）。",
+  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+  "page": "https://son.zhiaon.top/modules/applenewsbilingual"
+ },
+ {
+  "name": "哔哩哔哩合集",
+  "slug": "bilibili-10",
+  "author": "Servant9527",
+  "category": "广告拦截",
+  "tags": [
+   "视频",
+   "去广告",
+   "解锁",
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T15:02:21Z",
+  "description": "哔哩哔哩合集：1.Biliverse增强（自定义首页标签/顶栏/底栏、分区、我的页面）；2.去广告（开屏/信息流/青少年弹窗/空降助手跳广告）；3.屏蔽PCDN（封PCDN节点与HTTPDNS，只走官方节点改善直播缓冲）。三合一（2026-12-23 13:39 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/bilibili-10"
+ },
+ {
+  "name": "拼多多去广告",
+  "slug": "pinduoduo-remove-ads",
+  "author": "Servant9527",
+  "category": "广告拦截",
+  "tags": [
+   "电商",
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T15:02:21Z",
+  "description": "移除开屏广告、底栏多多视频、会场入口、聊天页面精选推荐及推广，精简首页和个人中心。（2026-12-16 10:08:29 更新）（2026-12-23 14:05 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/pinduoduo-remove-ads"
+ },
+ {
   "name": "网易云音乐去广告",
   "slug": "neteasecloudmusic-remove-ads",
   "author": "Servant9527",
@@ -64,18 +110,6 @@
   "page": "https://son.zhiaon.top/modules/ithome-remove-ads"
  },
  {
-  "name": "BoxJs",
-  "slug": "boxjs-4",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-23T12:02:12Z",
-  "description": "[脚本已镜像自仓] JavaScript数据管理器，用于管理脚本储存的数据。使用前请在本插件的详情页面为[PROXY]项分配代理策略。（2026-12-16 09:48:23 更新）（2026-12-17 21:33 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/boxjs-4"
- },
- {
   "name": "彩云天气去广告",
   "slug": "colorfulclouds-remove-ads",
   "author": "Servant9527",
@@ -88,23 +122,6 @@
   "description": "移除首页推广、弹窗、悬浮窗、底栏天气助手和工具箱入口，移除我的页面广告横幅。（2026-12-16 09:49:59 更新）（2026-12-17 21:33 更新）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/colorfulclouds-remove-ads"
- },
- {
-  "name": "哔哩哔哩合集",
-  "slug": "bilibili-10",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [
-   "视频",
-   "去广告",
-   "解锁",
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-23T12:02:11Z",
-  "description": "哔哩哔哩合集：1.Biliverse增强（自定义首页标签/顶栏/底栏、分区、我的页面）；2.去广告（开屏/信息流/青少年弹窗/空降助手跳广告）；3.屏蔽PCDN（封PCDN节点与HTTPDNS，只走官方节点改善直播缓冲）。三合一（2026-12-23 13:39 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/bilibili-10"
  },
  {
   "name": "百度网盘去广告",
@@ -201,21 +218,6 @@
   "description": "微信合集：1.外部链接解锁（跳过中间界面，支付宝链接/被封禁链接弹窗跳转，微信中快照显示被封禁链接）；2.公众号去广告（过滤公众号文章广告）；3.小程序去广告（常用小程序去广告）。三合一（2026-12-23 14:20 更新）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/weixin"
- },
- {
-  "name": "拼多多去广告",
-  "slug": "pinduoduo-remove-ads",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [
-   "电商",
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-23T07:01:55Z",
-  "description": "移除开屏广告、底栏多多视频、会场入口、聊天页面精选推荐及推广，精简首页和个人中心。（2026-12-16 10:08:29 更新）（2026-12-23 14:05 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/pinduoduo-remove-ads"
  },
  {
   "name": "网络诊断雷达",
@@ -429,20 +431,6 @@
   "description": "(MitM) 流媒体平台字幕增强及双语模块，如需恢复TV完整支持，请配合“ iRingo: 📺 TV app”使用",
   "repositoryUrl": "https://github.com/DualSubs/Universal",
   "page": "https://son.zhiaon.top/modules/dualsubs-universal-mitm"
- },
- {
-  "name": "Hey News！",
-  "slug": "applenewsbilingual",
-  "author": "Hey-sayiwanna",
-  "category": "广告拦截",
-  "tags": [
-   "去广告"
-  ],
-  "version": "4",
-  "updatedAt": "2026-12-21T16:02:01Z",
-  "description": "支持 Apple News（iOS / iPadOS / macOS，含普通新闻稿与 News+ 杂志）。修复：补传 Loon 插件脚本参数，使繁体中文、翻译引擎、出口策略与译文样式设置正常生效。自定义：模块参数（可切换繁体中文）。",
-  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
-  "page": "https://son.zhiaon.top/modules/applenewsbilingual"
  },
  {
   "name": " iRingo: 📰 News.sgmodule",
