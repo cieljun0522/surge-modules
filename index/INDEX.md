@@ -1,23 +1,35 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1867 个模块，最后同步：2026-12-22 23:09 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1868 个模块，最后同步：2026-12-23 06:03 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
-| [YouTube（music）增强](https://son.zhiaon.top/modules/youtube-enhance-3) | Servant9527 | 流媒体 | 1.0.0 | 2026-12-21 |
+| [网络诊断雷达](https://son.zhiaon.top/modules/network-radar) | 三仔 | 网络工具 | 1.0.0 | 2026-12-23 |
+| [蜂鸟商城话费红包自动抢购](https://son.zhiaon.top/modules/fengniao-mall-rush) | sanqi37777 | 脚本增强 | 1.0.0 | 2026-12-23 |
+| [三七去广告](https://son.zhiaon.top/modules/sanqi-adblock) | 阿紫 | 广告拦截 | 1.0.0 | 2026-12-23 |
+| [中国联通首页签到](https://son.zhiaon.top/modules/unicom-checkin) | sanqi37777 | 脚本增强 | 1.0.0 | 2026-12-23 |
+| [🐻 IQOO社区【兑换】](https://son.zhiaon.top/modules/iqoo-2) | sanqi37777 | 脚本增强 | 1.0.0 | 2026-12-23 |
+| [Rokid每日任务](https://son.zhiaon.top/modules/rokid) | sanqi37777 | 脚本增强 | 1.0.0 | 2026-12-23 |
+| [ iRingo: 📍 LocationService.sgmodule](https://son.zhiaon.top/modules/iringo-locationservice) | VirgilClyne[https://github.com/VirgilClyne] | Apple 服务 | 1.0.1 | 2026-12-23 |
+| [[底部]APP启动页去广告ultra+](https://son.zhiaon.top/modules/adultraplus) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
+| [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
+| [VPS流量监控](https://son.zhiaon.top/modules/vps-traffic) | Servant9527 | 网络工具 | 1.0.0 | 2026-12-23 |
+| [YouTube（music）增强](https://son.zhiaon.top/modules/youtube-enhance-3) | Servant9527 | 流媒体 | 1.0.0 | 2026-12-23 |
+| [虎扑去广告·纯净版](https://son.zhiaon.top/modules/module-36) | LHC | 广告拦截 | 1.0.0 | 2026-12-23 |
+| [懂球帝去广告](https://son.zhiaon.top/modules/module-21) | #!category=去广告 | 广告拦截 | 1.0.0 | 2026-12-23 |
+| [自用去开屏广告](https://son.zhiaon.top/modules/module-39) | #!category=去广告 | 应用净化 | 1.0.0 | 2026-12-23 |
+| [🍿️ DualSubs: 🎦 Universal 🔓](https://son.zhiaon.top/modules/dualsubs-universal-mitm) | VirgilClyne | 字幕翻译 | 1.0.0 | 2026-12-23 |
 | [Hey News！](https://son.zhiaon.top/modules/applenewsbilingual) | Hey-sayiwanna | 广告拦截 | 4 | 2026-12-21 |
 | [ iRingo: 📰 News.sgmodule](https://son.zhiaon.top/modules/iringo-news-2) | VirgilClyne[https://github.com/VirgilClyne] | Apple 服务 | 3.2.1 | 2026-12-21 |
-| [ iRingo: 📍 LocationService.sgmodule](https://son.zhiaon.top/modules/iringo-locationservice) | VirgilClyne[https://github.com/VirgilClyne] | Apple 服务 | 1.0.1 | 2026-12-21 |
 | [🍟 Fries: 🌐 General (Apple 分流)](https://son.zhiaon.top/modules/fries-general) | VirgilClyne (upstream), adapted | Apple 服务 | 1.0.0 | 2026-12-21 |
 | [自己收藏脚本](https://son.zhiaon.top/modules/task-3) | WenJunDuan | 脚本增强 | 1.0.0 | 2026-12-21 |
 | [🍟 Fries: 🌐 DNS (定制)](https://son.zhiaon.top/modules/fries-dns) | VirgilClyne (upstream), adapted | 网络工具 | 1.0.0 | 2026-12-21 |
 | [Claude Login Reset](https://son.zhiaon.top/modules/claude-cookiecleaner) | Codex | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [Traffic Routing Rules](https://son.zhiaon.top/modules/routing-rules) | Siriusrry | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [跳过代理列表](https://son.zhiaon.top/modules/skip-proxy-lists-2) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [[顶部]DNS防泄露](https://son.zhiaon.top/modules/dns-4) | Servant9527 | 网络工具 | 1.0.0 | 2026-12-21 |
 | [广告拦截&净化合集](https://son.zhiaon.top/modules/blockads-2) | 奶思[https://github.com/fmz200] | 应用净化 | 1.0.0 | 2026-12-21 |
 | [优酷视频去广告](https://son.zhiaon.top/modules/youku-video-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [纵横小说去广告](https://son.zhiaon.top/modules/zongheng-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
@@ -29,7 +41,6 @@
 | [朴朴超市去广告](https://son.zhiaon.top/modules/pupumall-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [新浪财经去广告](https://son.zhiaon.top/modules/sinastock-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [网易新闻去广告](https://son.zhiaon.top/modules/neteasenews-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [DNS防泄露](https://son.zhiaon.top/modules/prevent-dns-leaks) | Servant9527 | 网络工具 | 1.0.0 | 2026-12-21 |
 | [芒果TV去广告](https://son.zhiaon.top/modules/mangotv-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [漫客栈去广告](https://son.zhiaon.top/modules/mkz-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [帆书去广告](https://son.zhiaon.top/modules/kebidadushu-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
@@ -38,30 +49,24 @@
 | [虎扑去广告](https://son.zhiaon.top/modules/hupu-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [财新去广告](https://son.zhiaon.top/modules/caixinmedia-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [得物去广告](https://son.zhiaon.top/modules/dewu-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [阿里云盘去广告](https://son.zhiaon.top/modules/aliyundrive-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [哔哩哔哩漫画去广告](https://son.zhiaon.top/modules/bilicomic-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢](https://son.zhiaon.top/modules/surgemonitor-2) | Hellow2026 | 网络工具 | 1.0.0 | 2026-12-21 |
 | [百度贴吧去广告](https://son.zhiaon.top/modules/module-33) | Kefat | 广告拦截 | 1.0.0 | 2026-12-20 |
 | [𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 𝐿𝑜𝑜𝓅𝒷𝒶𝒸𝓀](https://son.zhiaon.top/modules/surge-wgloopback) | Hellow2026 | 网络工具 | 1.0.0 | 2026-12-20 |
 | [Surge 运行状态面板](https://son.zhiaon.top/modules/surge-memory-panel) | vfelix7 | 网络工具 | 1.0.0 | 2026-12-20 |
-| [虎扑去广告·纯净版](https://son.zhiaon.top/modules/module-36) | LHC | 广告拦截 | 1.0.0 | 2026-12-20 |
 | [哔哩哔哩增强 (28c47d9)](https://son.zhiaon.top/modules/bilibili-11) | neeko8 | 广告拦截 | 1.0.0 | 2026-12-20 |
 | [Spotify](https://son.zhiaon.top/modules/spotify-2) | 奶思 | 流媒体 | 1.0.0 | 2026-12-20 |
-| [Hey腾讯视频！](https://son.zhiaon.top/modules/tencentvideoadblock) | Hey-sayiwanna | 流媒体 | 1.0.0 | 2026-12-20 |
-| [Hey腾讯视频HD！](https://son.zhiaon.top/modules/tencentvideohd-ipad) | Hey-sayiwanna | 流媒体 | 1.0.0 | 2026-12-20 |
-| [机场流量信息面板](https://son.zhiaon.top/modules/module-18) | mickeu | 网络工具 | 1.0.0 | 2026-12-20 |
-| [打断连接 (MCP)](https://son.zhiaon.top/modules/kill-active-mcp-v10) | mickeu | 网络工具 | 1.0.0 | 2026-12-20 |
-| [Youtube (Music) Enhance](https://son.zhiaon.top/modules/youtube-enhance-2) | mickeu | 流媒体 | 1.0.0 | 2026-12-20 |
-| [Reloc Anti-Snapback](https://son.zhiaon.top/modules/reloc-antisnapback) | mickeu | 广告拦截 | 1.0.0 | 2026-12-20 |
-| [内存流量Tailscale实时监控](https://son.zhiaon.top/modules/memorytraffic) | mickeu | 网络工具 | 1.0.0 | 2026-12-20 |
-| [内存流量Tailscale实时监控](https://son.zhiaon.top/modules/memorytraffic-nx) | mickeu | 网络工具 | 1.0.0 | 2026-12-20 |
-| [Local Device Loopback](https://son.zhiaon.top/modules/localdeviceloopback) | mickeu | 广告拦截 | 1.0.0 | 2026-12-20 |
 
-## 广告拦截（1263）
+## 广告拦截（1264）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [三七去广告](https://son.zhiaon.top/modules/sanqi-adblock) | 阿紫 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
+| [[底部]APP启动页去广告ultra+](https://son.zhiaon.top/modules/adultraplus) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
+| [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
+| [虎扑去广告·纯净版](https://son.zhiaon.top/modules/module-36) | LHC | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Masamisuki/Tool) |
+| [懂球帝去广告](https://son.zhiaon.top/modules/module-21) | #!category=去广告 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Masamisuki/Tool) |
 | [Hey News！](https://son.zhiaon.top/modules/applenewsbilingual) | Hey-sayiwanna | 4 | 2026-12-21 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Claude Login Reset](https://son.zhiaon.top/modules/claude-cookiecleaner) | Codex | 1.0.0 | 2026-12-21 | [仓库](https://github.com/WenJunDuan/Rlues) |
 | [Traffic Routing Rules](https://son.zhiaon.top/modules/routing-rules) | Siriusrry | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Siriusrry/Surge) |
@@ -82,11 +87,9 @@
 | [虎扑去广告](https://son.zhiaon.top/modules/hupu-remove-ads) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [财新去广告](https://son.zhiaon.top/modules/caixinmedia-remove-ads) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [得物去广告](https://son.zhiaon.top/modules/dewu-remove-ads) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
-| [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [阿里云盘去广告](https://son.zhiaon.top/modules/aliyundrive-remove-ads) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [哔哩哔哩漫画去广告](https://son.zhiaon.top/modules/bilicomic-remove-ads) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [百度贴吧去广告](https://son.zhiaon.top/modules/module-33) | Kefat | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Kefat/Scripts) |
-| [虎扑去广告·纯净版](https://son.zhiaon.top/modules/module-36) | LHC | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Masamisuki/Tool) |
 | [哔哩哔哩增强 (28c47d9)](https://son.zhiaon.top/modules/bilibili-11) | neeko8 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/neeko8/Surge) |
 | [Reloc Anti-Snapback](https://son.zhiaon.top/modules/reloc-antisnapback) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
 | [Local Device Loopback](https://son.zhiaon.top/modules/localdeviceloopback) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
@@ -108,7 +111,6 @@
 | [爱奇艺去广告](https://son.zhiaon.top/modules/iqiyi-video-remove-ads) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [转转去广告](https://son.zhiaon.top/modules/zhuanzhuan-remove-ads) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [最右去广告](https://son.zhiaon.top/modules/zuiyou-remove-ads) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
-| [[底部]APP启动页去广告ultra+](https://son.zhiaon.top/modules/adultraplus) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [阅友去广告](https://son.zhiaon.top/modules/yueyou-remove-ads) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [好轻去广告](https://son.zhiaon.top/modules/yunmaiscale-remove-ads) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [ZAKER去广告](https://son.zhiaon.top/modules/zaker-remove-ads) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
@@ -342,7 +344,6 @@
 | [美团安全数据捕获（瘦身版）](https://son.zhiaon.top/modules/datareport-slim) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [美团录音上传盯梢](https://son.zhiaon.top/modules/s3plus-watch) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [中国联通 去广告](https://son.zhiaon.top/modules/unicom-adblock) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
-| [三七去广告](https://son.zhiaon.top/modules/sanqi-adblock) | 阿紫 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [美团App去广告](https://son.zhiaon.top/modules/meituan-adblock) | TG@ZenMoFiShi | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [BoxJs](https://son.zhiaon.top/modules/boxjs-3) | chavyleung | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [谷歌中国重定向](https://son.zhiaon.top/modules/google307) | Orion | 1.0.0 | 2026-12-19 | [仓库](https://github.com/OrionG-hub/Script-Lib) |
@@ -1326,13 +1327,13 @@
 | [SRSS](https://son.zhiaon.top/modules/srss) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 | [URL Rewrite](https://son.zhiaon.top/modules/urlrewrite) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 
-## 网络工具（193）
+## 网络工具（192）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [网络诊断雷达](https://son.zhiaon.top/modules/network-radar) | 三仔 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
+| [VPS流量监控](https://son.zhiaon.top/modules/vps-traffic) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
 | [🍟 Fries: 🌐 DNS (定制)](https://son.zhiaon.top/modules/fries-dns) | VirgilClyne (upstream), adapted | 1.0.0 | 2026-12-21 | [仓库](https://github.com/WenJunDuan/Rlues) |
-| [[顶部]DNS防泄露](https://son.zhiaon.top/modules/dns-4) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
-| [DNS防泄露](https://son.zhiaon.top/modules/prevent-dns-leaks) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢](https://son.zhiaon.top/modules/surgemonitor-2) | Hellow2026 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Hellow2026/Network) |
 | [𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 𝐿𝑜𝑜𝓅𝒷𝒶𝒸𝓀](https://son.zhiaon.top/modules/surge-wgloopback) | Hellow2026 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hellow2026/Network) |
 | [Surge 运行状态面板](https://son.zhiaon.top/modules/surge-memory-panel) | vfelix7 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/vfelix7/rule_module_script) |
@@ -1340,7 +1341,6 @@
 | [打断连接 (MCP)](https://son.zhiaon.top/modules/kill-active-mcp-v10) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
 | [内存流量Tailscale实时监控](https://son.zhiaon.top/modules/memorytraffic) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
 | [内存流量Tailscale实时监控](https://son.zhiaon.top/modules/memorytraffic-nx) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
-| [VPS流量监控](https://son.zhiaon.top/modules/vps-traffic) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [𝓦𝓖𝓛𝓸𝓸𝓹𝓫𝓪𝓬𝓴](https://son.zhiaon.top/modules/surge-self-loopback) | Hellow2026 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Hellow2026/Network) |
 | [网络面板合集](https://son.zhiaon.top/modules/module-37) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [天气预报去广告](https://son.zhiaon.top/modules/ireadercityweather-remove-ads) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
@@ -1528,6 +1528,10 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [蜂鸟商城话费红包自动抢购](https://son.zhiaon.top/modules/fengniao-mall-rush) | sanqi37777 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
+| [中国联通首页签到](https://son.zhiaon.top/modules/unicom-checkin) | sanqi37777 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
+| [🐻 IQOO社区【兑换】](https://son.zhiaon.top/modules/iqoo-2) | sanqi37777 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
+| [Rokid每日任务](https://son.zhiaon.top/modules/rokid) | sanqi37777 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [自己收藏脚本](https://son.zhiaon.top/modules/task-3) | WenJunDuan | 1.0.0 | 2026-12-21 | [仓库](https://github.com/WenJunDuan/Rlues) |
 | [拼多多打卡（自动获取 CK）](https://son.zhiaon.top/modules/module-38) | TG@ZenMoFiShi（QX 原版）/ mickeu（Surge 移植） | 1.0.0 | 2026-12-19 | [仓库](https://github.com/mickeu/surge) |
 | [拼多多打卡积分](https://son.zhiaon.top/modules/pdd-checkin-points) | zhiaon | v1.0.1 | 2026-12-19 | [仓库](https://github.com/zhiaon/Modules) |
@@ -1549,20 +1553,16 @@
 | [Paperclip · 网上国网签到](https://son.zhiaon.top/modules/sgcc) | MaYIHEI；三七/三仔维护 Surge 模块 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [什么值得买签到（抓包试点）](https://son.zhiaon.top/modules/smzdm-4) | Muse (审计自 DM-1107/smzdm-checkin 与 hex-ci/smzdm_script) | 0.1.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [Paperclip · 中国联通签到](https://son.zhiaon.top/modules/unicom-2) | MaYIHEI；三七/三仔维护 Surge 模块 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
-| [中国联通首页签到](https://son.zhiaon.top/modules/unicom-checkin) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [Paperclip · NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-2) | MaYIHEI；三七/三仔维护 Surge 模块 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [PingMe 签到](https://son.zhiaon.top/modules/pingme-2) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [Paperclip · QQ音乐签到](https://son.zhiaon.top/modules/qqmusic-2) | MaYIHEI；三七/三仔维护 Surge 模块 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [夸克网盘每日签到](https://son.zhiaon.top/modules/quark-2) | Muse (移植自 LDP924/auto-checkin) | 1.1.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [蜂鸟众包自动签到（正式版）](https://son.zhiaon.top/modules/fengniao-checkin) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
-| [蜂鸟商城话费红包自动抢购](https://son.zhiaon.top/modules/fengniao-mall-rush) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [Paperclip · 龙湖天街签到](https://son.zhiaon.top/modules/lhtj) | MaYIHEI；三七/三仔维护 Surge 模块 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [Paperclip · 小米商城签到](https://son.zhiaon.top/modules/mishop) | MaYIHEI；三七/三仔维护 Surge 模块 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [AgentRouter 每日签到](https://son.zhiaon.top/modules/agentrouter) | Muse | 1.2.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [Paperclip · 高德地图签到](https://son.zhiaon.top/modules/amap-3) | MaYIHEI；三七/三仔维护 Surge 模块 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [🐻 IQOO社区【签到】](https://son.zhiaon.top/modules/iqoo) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
-| [🐻 IQOO社区【兑换】](https://son.zhiaon.top/modules/iqoo-2) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
-| [Rokid每日任务](https://son.zhiaon.top/modules/rokid) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [Sub-Store](https://son.zhiaon.top/modules/sub-store-2) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [🐻 百度贴吧 [签到] (重写版)](https://son.zhiaon.top/modules/tieba-5) | sanqi37777 (重写) / sazs34, NobyDa (原脚本) | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [🏍️ 春风摩托【每日任务】](https://son.zhiaon.top/modules/cfmoto) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
@@ -1685,8 +1685,8 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [ iRingo: 📍 LocationService.sgmodule](https://son.zhiaon.top/modules/iringo-locationservice) | VirgilClyne[https://github.com/VirgilClyne] | 1.0.1 | 2026-12-23 | [仓库](https://github.com/WenJunDuan/Rlues) |
 | [ iRingo: 📰 News.sgmodule](https://son.zhiaon.top/modules/iringo-news-2) | VirgilClyne[https://github.com/VirgilClyne] | 3.2.1 | 2026-12-21 | [仓库](https://github.com/WenJunDuan/Rlues) |
-| [ iRingo: 📍 LocationService.sgmodule](https://son.zhiaon.top/modules/iringo-locationservice) | VirgilClyne[https://github.com/VirgilClyne] | 1.0.1 | 2026-12-21 | [仓库](https://github.com/WenJunDuan/Rlues) |
 | [🍟 Fries: 🌐 General (Apple 分流)](https://son.zhiaon.top/modules/fries-general) | VirgilClyne (upstream), adapted | 1.0.0 | 2026-12-21 | [仓库](https://github.com/WenJunDuan/Rlues) |
 | [TestFlight直连](https://son.zhiaon.top/modules/testflightdownload-2) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [TestFlight地区解锁](https://son.zhiaon.top/modules/testflightregionunlock) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
@@ -1774,7 +1774,7 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
-| [YouTube（music）增强](https://son.zhiaon.top/modules/youtube-enhance-3) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
+| [YouTube（music）增强](https://son.zhiaon.top/modules/youtube-enhance-3) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
 | [Spotify](https://son.zhiaon.top/modules/spotify-2) | 奶思 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [Hey腾讯视频！](https://son.zhiaon.top/modules/tencentvideoadblock) | Hey-sayiwanna | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Hey腾讯视频HD！](https://son.zhiaon.top/modules/tencentvideohd-ipad) | Hey-sayiwanna | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
@@ -1925,6 +1925,7 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [🍿️ DualSubs: 🎦 Universal 🔓](https://son.zhiaon.top/modules/dualsubs-universal-mitm) | VirgilClyne | 1.0.0 | 2026-12-23 | [仓库](https://github.com/DualSubs/Universal) |
 | [YouTube双语翻译](https://son.zhiaon.top/modules/youtubesubtitlestranslation) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [有道翻译官去广告](https://son.zhiaon.top/modules/youdaotrans-remove-ads) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [百度翻译去广告](https://son.zhiaon.top/modules/baidutranslate-remove-ads) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
@@ -1937,7 +1938,6 @@
 | [YouTube · LLM 翻译字幕](https://son.zhiaon.top/modules/youtube-llm-captions) | nuvora-f44c84 | 0.1.0 | 2026-11-17 | [仓库](https://github.com/nuvora-f44c84/surge-modules) |
 | [🍿️ DualSubs: ▶️ YouTube 🔓](https://son.zhiaon.top/modules/dualsubs-youtube-mitm) | VirgilClyne[https://github.com/VirgilClyne] | 1.0.0 | 2026-11-14 | [仓库](https://github.com/DualSubs/YouTube) |
 | [🍿️ DualSubs: 🎦 Streaming Media](https://son.zhiaon.top/modules/dualsubs) | VirgilClyne | 1.0.0 | 2026-11-14 | [仓库](https://github.com/DualSubs/Universal) |
-| [🍿️ DualSubs: 🎦 Universal 🔓](https://son.zhiaon.top/modules/dualsubs-universal-mitm) | VirgilClyne | 1.0.0 | 2026-11-14 | [仓库](https://github.com/DualSubs/Universal) |
 | [🍿️ DualSubs: 🎦 Streaming Media 🔓](https://son.zhiaon.top/modules/dualsubs-mitm) | VirgilClyne | 1.0.0 | 2026-11-14 | [仓库](https://github.com/DualSubs/Universal) |
 | [🍿️ DualSubs: TV & Fitness 兼容模式](https://son.zhiaon.top/modules/dualsubs-apple) | VirgilClyne | 1.0.0 | 2026-11-14 | [仓库](https://github.com/DualSubs/Universal) |
 | [🍿️ DualSubs: TV & Fitness 兼容模式 β](https://son.zhiaon.top/modules/dualsubs-apple-beta) | VirgilClyne | 1.0.0 | 2026-11-14 | [仓库](https://github.com/DualSubs/Universal) |
@@ -1949,10 +1949,11 @@
 | [Bob 系统翻译](https://son.zhiaon.top/modules/bobtranslate) | funnyzak | 1.0.0 | 2026-11-10 | [仓库](https://github.com/funnyzak/network-rules) |
 | [macOS翻译](https://son.zhiaon.top/modules/macos-translate) | Rabbit-Spec | 1.0.0 | 2026-11-10 | [仓库](https://github.com/Rabbit-Spec/Surge) |
 
-## 应用净化（16）
+## 应用净化（17）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [自用去开屏广告](https://son.zhiaon.top/modules/module-39) | #!category=去广告 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Masamisuki/Tool) |
 | [广告拦截&净化合集](https://son.zhiaon.top/modules/blockads-2) | 奶思[https://github.com/fmz200] | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [Hey拼多多！](https://son.zhiaon.top/modules/pddpure) | Hey-sayiwanna | 19 | 2026-12-17 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Hey京东！](https://son.zhiaon.top/modules/jdpure) | Hey-sayiwanna | 22 | 2026-12-17 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
