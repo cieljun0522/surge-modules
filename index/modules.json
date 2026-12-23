@@ -1,5 +1,223 @@
 [
  {
+  "name": "网易云音乐去广告",
+  "slug": "neteasecloudmusic-remove-ads",
+  "author": "Servant9527",
+  "category": "广告拦截",
+  "tags": [
+   "音乐",
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T12:02:14Z",
+  "description": "过滤网易云音乐广告，并允许自定义界面。（2026-12-16 09:47:38 更新）（2026-12-17 21:33 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/neteasecloudmusic-remove-ads"
+ },
+ {
+  "name": "Spotify会员解锁(>=iOS15)",
+  "slug": "spotify-ios15",
+  "author": "Servant9527",
+  "category": "应用解锁",
+  "tags": [
+   "音乐",
+   "去广告",
+   "解锁",
+   "重写"
+  ],
+  "version": "2026.12.03",
+  "updatedAt": "2026-12-23T12:02:14Z",
+  "description": "2026.12.03 适配 Spotify 9.1.98 Nebula/Remote Config 接口，会员配置、首页与播放页去广告，集成歌词补全和双语翻译（2026-12-21 12:33 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/spotify-ios15"
+ },
+ {
+  "name": "百度贴吧去广告",
+  "slug": "tieba-6",
+  "author": "Servant9527",
+  "category": "广告拦截",
+  "tags": [
+   "社交",
+   "去广告",
+   "解锁",
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T12:02:14Z",
+  "description": "移除开屏广告、信息流广告和帖内广告，精简侧拉抽屉及我的页面。（2026-12-16 10:28:33 更新）（2026-12-17 21:33 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/tieba-6"
+ },
+ {
+  "name": "IT之家去广告",
+  "slug": "ithome-remove-ads",
+  "author": "Servant9527",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T12:02:13Z",
+  "description": "过滤IT之家信息流广告和文末广告，自定义移除置顶和轮播图，自定义移除项需在插件配置。（2026-12-16 09:48:23 更新）（2026-12-17 21:33 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/ithome-remove-ads"
+ },
+ {
+  "name": "BoxJs",
+  "slug": "boxjs-4",
+  "author": "Servant9527",
+  "category": "广告拦截",
+  "tags": [],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T12:02:12Z",
+  "description": "[脚本已镜像自仓] JavaScript数据管理器，用于管理脚本储存的数据。使用前请在本插件的详情页面为[PROXY]项分配代理策略。（2026-12-16 09:48:23 更新）（2026-12-17 21:33 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/boxjs-4"
+ },
+ {
+  "name": "彩云天气去广告",
+  "slug": "colorfulclouds-remove-ads",
+  "author": "Servant9527",
+  "category": "网络工具",
+  "tags": [
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T12:02:12Z",
+  "description": "移除首页推广、弹窗、悬浮窗、底栏天气助手和工具箱入口，移除我的页面广告横幅。（2026-12-16 09:49:59 更新）（2026-12-17 21:33 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/colorfulclouds-remove-ads"
+ },
+ {
+  "name": "哔哩哔哩合集",
+  "slug": "bilibili-10",
+  "author": "Servant9527",
+  "category": "广告拦截",
+  "tags": [
+   "视频",
+   "去广告",
+   "解锁",
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T12:02:11Z",
+  "description": "哔哩哔哩合集：1.Biliverse增强（自定义首页标签/顶栏/底栏、分区、我的页面）；2.去广告（开屏/信息流/青少年弹窗/空降助手跳广告）；3.屏蔽PCDN（封PCDN节点与HTTPDNS，只走官方节点改善直播缓冲）。三合一（2026-12-23 13:39 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/bilibili-10"
+ },
+ {
+  "name": "百度网盘去广告",
+  "slug": "baidunetdisk-remove-ads",
+  "author": "Servant9527",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T12:02:10Z",
+  "description": "移除开屏广告、首页卡片广告、传输页面广告、各类弹窗，精简侧拉抽屉和我的页面。（2026-12-11 更新）（2026-12-17 21:33 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/baidunetdisk-remove-ads"
+ },
+ {
+  "name": "拼多多打卡 · 可配置版",
+  "slug": "pdddk",
+  "author": "TG@ZenMoFiShi / Patato-H",
+  "category": "脚本增强",
+  "tags": [
+   "电商",
+   "签到",
+   "解锁",
+   "定时任务"
+  ],
+  "version": "v1.2.0",
+  "updatedAt": "2026-12-23T12:02:09Z",
+  "description": "百亿补贴会员打卡和消费券进度。每 6 小时检查适配脚本更新。可独立查询、提醒兑换，在 App 内完成浏览后提示点亮结果。",
+  "repositoryUrl": "https://github.com/Patato-H/rules",
+  "page": "https://son.zhiaon.top/modules/pdddk"
+ },
+ {
+  "name": "汽车之家去广告",
+  "slug": "autohome-remove-ads",
+  "author": "Servant9527",
+  "category": "广告拦截",
+  "tags": [
+   "银行支付",
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T11:02:01Z",
+  "description": "移除开屏广告、各类广告横幅、各类信息流广告、各类弹窗推广、各类浮窗、我的页面广告。（2026-12-16 09:48:23 更新）（2026-12-17 21:33 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/autohome-remove-ads"
+ },
+ {
+  "name": "YouTube去广告",
+  "slug": "youtube-remove-ads",
+  "author": "Servant9527",
+  "category": "广告拦截",
+  "tags": [
+   "视频",
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T07:01:57Z",
+  "description": "移除YouTube视频、瀑布流、搜索和Shorts中的广告，移除底栏的Shorts按钮和上传按钮，增加画中画及字幕翻译功能。移除YouTube Music底栏的上传、选段和升级按钮，增加歌词翻译，支持二者的后台播放。此插件需要启用MitM over HTTP/2和QUIC回退保护。支持Premium订阅用户使用，不支持tvOS设备。（2026-12-16 09:48:23 更新）勿与 YouTube.Enhance 同装，装机只用 Enhance。（2026-12-23 14:05 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/youtube-remove-ads"
+ },
+ {
+  "name": "Talkatone分流及去广告",
+  "slug": "talkatone-2",
+  "author": "Servant9527",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "反追踪",
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T07:01:56Z",
+  "description": "Talkatone 日常使用模块，需进入参数编辑详细设置（2026-12-23 14:17 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/talkatone-2"
+ },
+ {
+  "name": "微信合集",
+  "slug": "weixin",
+  "author": "Servant9527",
+  "category": "应用解锁",
+  "tags": [
+   "电商",
+   "视频",
+   "社交",
+   "出行",
+   "银行支付"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T07:01:56Z",
+  "description": "微信合集：1.外部链接解锁（跳过中间界面，支付宝链接/被封禁链接弹窗跳转，微信中快照显示被封禁链接）；2.公众号去广告（过滤公众号文章广告）；3.小程序去广告（常用小程序去广告）。三合一（2026-12-23 14:20 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/weixin"
+ },
+ {
+  "name": "拼多多去广告",
+  "slug": "pinduoduo-remove-ads",
+  "author": "Servant9527",
+  "category": "广告拦截",
+  "tags": [
+   "电商",
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T07:01:55Z",
+  "description": "移除开屏广告、底栏多多视频、会场入口、聊天页面精选推荐及推广，精简首页和个人中心。（2026-12-16 10:08:29 更新）（2026-12-23 14:05 更新）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/pinduoduo-remove-ads"
+ },
+ {
   "name": "网络诊断雷达",
   "slug": "network-radar",
   "author": "三仔",
@@ -120,23 +338,6 @@
   "description": "APP启动页去广告ultra+与广告过滤器合一（2026-12-23 13:36 更新）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/adultraplus"
- },
- {
-  "name": "哔哩哔哩合集",
-  "slug": "bilibili-10",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [
-   "视频",
-   "去广告",
-   "解锁",
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-23T05:59:34Z",
-  "description": "哔哩哔哩合集：1.Biliverse增强（自定义首页标签/顶栏/底栏、分区、我的页面）；2.去广告（开屏/信息流/青少年弹窗/空降助手跳广告）；3.屏蔽PCDN（封PCDN节点与HTTPDNS，只走官方节点改善直播缓冲）。三合一（2026-12-23 13:39 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/bilibili-10"
  },
  {
   "name": "VPS流量监控",
@@ -432,39 +633,6 @@
   "description": "TestFlight 相关域名直连，解决开 Surge 时 TestFlight 无法加载/地区不可用问题（2026-12-21 12:28 更新）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/testflightdownload-2"
- },
- {
-  "name": "Spotify会员解锁(>=iOS15)",
-  "slug": "spotify-ios15",
-  "author": "Servant9527",
-  "category": "应用解锁",
-  "tags": [
-   "音乐",
-   "去广告",
-   "解锁",
-   "重写"
-  ],
-  "version": "2026.12.03",
-  "updatedAt": "2026-12-21T13:04:35Z",
-  "description": "2026.12.03 适配 Spotify 9.1.98 Nebula/Remote Config 接口，会员配置、首页与播放页去广告，集成歌词补全和双语翻译（2026-12-21 12:33 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/spotify-ios15"
- },
- {
-  "name": "Talkatone分流及去广告",
-  "slug": "talkatone-2",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "反追踪",
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-21T13:04:35Z",
-  "description": "Talkatone 日常使用模块，需进入参数编辑详细设置（2026-12-21 12:38 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/talkatone-2"
  },
  {
   "name": "朴朴超市去广告",
@@ -937,23 +1105,6 @@
   "page": "https://son.zhiaon.top/modules/pdd-checkin-points"
  },
  {
-  "name": "拼多多打卡 · 可配置版",
-  "slug": "pdddk",
-  "author": "TG@ZenMoFiShi / Patato-H",
-  "category": "脚本增强",
-  "tags": [
-   "电商",
-   "签到",
-   "解锁",
-   "定时任务"
-  ],
-  "version": "v1.4.0",
-  "updatedAt": "2026-12-19T12:15:58Z",
-  "description": "百亿补贴会员打卡。可运行「拼多多-手动打卡」查看结果。可修改定时和 Token 获取开关。首次使用或登录失效时才需要开启获取。",
-  "repositoryUrl": "https://github.com/Patato-H/rules",
-  "page": "https://son.zhiaon.top/modules/pdddk"
- },
- {
   "name": "老娘舅签到 · 可配置版",
   "slug": "laoniangjiu",
   "author": "Patato-H",
@@ -1132,23 +1283,6 @@
   "description": "移除开屏广告、信息流广告、各类横幅广告、搜索页广告、文章内广告，移除活动皮肤、精简我的页面。（2026-12-16 11:01:30 更新）（2026-12-17 21:33 更新）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/smzdm-remove-ads"
- },
- {
-  "name": "百度贴吧去广告",
-  "slug": "tieba-6",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [
-   "社交",
-   "去广告",
-   "解锁",
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T07:00:12Z",
-  "description": "移除开屏广告、信息流广告和帖内广告，精简侧拉抽屉及我的页面。（2026-12-16 10:28:33 更新）（2026-12-17 21:33 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/tieba-6"
  },
  {
   "name": "网络面板合集",
@@ -1440,21 +1574,6 @@
   "page": "https://son.zhiaon.top/modules/youtubesubtitlestranslation"
  },
  {
-  "name": "YouTube去广告",
-  "slug": "youtube-remove-ads",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [
-   "视频",
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T07:00:07Z",
-  "description": "移除YouTube视频、瀑布流、搜索和Shorts中的广告，移除底栏的Shorts按钮和上传按钮，增加画中画及字幕翻译功能。移除YouTube Music底栏的上传、选段和升级按钮，增加歌词翻译，支持二者的后台播放。此插件需要启用MitM over HTTP/2和QUIC回退保护。支持Premium订阅用户使用，不支持tvOS设备。（2026-12-16 09:48:23 更新）（2026-12-17 21:33 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/youtube-remove-ads"
- },
- {
   "name": "网易有道词典去广告",
   "slug": "youdaodict-remove-ads",
   "author": "Servant9527",
@@ -1699,24 +1818,6 @@
   "description": "移除开屏广告、聊天页横幅提示及发现页面的横幅广告。（2026-12-10 更新）（2026-12-17 21:33 更新）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/weimai-remove-ads"
- },
- {
-  "name": "微信合集",
-  "slug": "weixin",
-  "author": "Servant9527",
-  "category": "应用解锁",
-  "tags": [
-   "电商",
-   "视频",
-   "社交",
-   "出行",
-   "银行支付"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T07:00:04Z",
-  "description": "微信合集：1.外部链接解锁（跳过中间界面，支付宝链接/被封禁链接弹窗跳转，微信中快照显示被封禁链接）；2.公众号去广告（过滤公众号文章广告）；3.小程序去广告（常用小程序去广告）。三合一（2026-12-17 22:07 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/weixin"
  },
  {
   "name": "无他相机去广告",
@@ -2881,21 +2982,6 @@
   "page": "https://son.zhiaon.top/modules/pipixia-remove-ads"
  },
  {
-  "name": "拼多多去广告",
-  "slug": "pinduoduo-remove-ads",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [
-   "电商",
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T06:59:51Z",
-  "description": "移除开屏广告、底栏多多视频、会场入口、聊天页面精选推荐及推广，精简首页和个人中心。（2026-12-16 10:08:29 更新）（2026-12-17 21:33 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/pinduoduo-remove-ads"
- },
- {
   "name": "Pinterest去广告",
   "slug": "pinterest-remove-ads",
   "author": "Servant9527",
@@ -2908,21 +2994,6 @@
   "description": "移除瀑布流、更多探索内容中的广告（2026-12-10 更新）（2026-12-17 21:33 更新）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/pinterest-remove-ads"
- },
- {
-  "name": "网易云音乐去广告",
-  "slug": "neteasecloudmusic-remove-ads",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [
-   "音乐",
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T06:59:50Z",
-  "description": "过滤网易云音乐广告，并允许自定义界面。（2026-12-16 09:47:38 更新）（2026-12-17 21:33 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/neteasecloudmusic-remove-ads"
  },
  {
   "name": "代理链路检测",
@@ -3526,21 +3597,6 @@
   "description": "这是IPA工具箱的辅助插件，用于下载IPA包和应用降级。IPA工具箱是运行在Scripting应用中的脚本，需要购买Scripting的Pro版本才能运行。（2026-12-16 09:48:23 更新）（2026-12-17 21:33 更新）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/ipatool-3"
- },
- {
-  "name": "IT之家去广告",
-  "slug": "ithome-remove-ads",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T06:59:43Z",
-  "description": "过滤IT之家信息流广告和文末广告，自定义移除置顶和轮播图，自定义移除项需在插件配置。（2026-12-16 09:48:23 更新）（2026-12-17 21:33 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/ithome-remove-ads"
  },
  {
   "name": "京东外卖去广告",
@@ -4292,20 +4348,6 @@
   "page": "https://son.zhiaon.top/modules/chuzhan-remove-ads"
  },
  {
-  "name": "彩云天气去广告",
-  "slug": "colorfulclouds-remove-ads",
-  "author": "Servant9527",
-  "category": "网络工具",
-  "tags": [
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T06:59:35Z",
-  "description": "移除首页推广、弹窗、悬浮窗、底栏天气助手和工具箱入口，移除我的页面广告横幅。（2026-12-16 09:49:59 更新）（2026-12-17 21:33 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/colorfulclouds-remove-ads"
- },
- {
   "name": "薄荷健康去广告",
   "slug": "boohee-remove-ads",
   "author": "Servant9527",
@@ -4319,18 +4361,6 @@
   "description": "移除记录页大家都在看、移除各类弹窗，移除广场横幅推广，精简代谢中心页面。（2026-12-16 10:08:29 更新）（2026-12-17 21:33 更新）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/boohee-remove-ads"
- },
- {
-  "name": "BoxJs",
-  "slug": "boxjs-4",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T06:59:34Z",
-  "description": "JavaScript数据管理器，用于管理脚本储存的数据。使用前请在本插件的详情页面为[PROXY]项分配代理策略。（2026-12-16 09:48:23 更新）（2026-12-17 21:33 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/boxjs-4"
  },
  {
   "name": "CC直播去广告",
@@ -4455,21 +4485,6 @@
   "page": "https://son.zhiaon.top/modules/bodianmusic-remove-ads"
  },
  {
-  "name": "百度网盘去广告",
-  "slug": "baidunetdisk-remove-ads",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T06:59:32Z",
-  "description": "移除开屏广告、首页卡片广告、传输页面广告、各类弹窗，精简侧拉抽屉和我的页面。（2026-12-11 更新）（2026-12-17 21:33 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/baidunetdisk-remove-ads"
- },
- {
   "name": "一刻相册去广告",
   "slug": "baiduphoto-remove-ads",
   "author": "Servant9527",
@@ -4585,21 +4600,6 @@
   "description": "解锁Apple天气的全部功能、替换空气质量数据源、添加下一小时降水数据、添加天气数据。（2026-12-16 09:48:23 更新）（2026-12-17 21:33 更新）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/appleweatherenhancer"
- },
- {
-  "name": "汽车之家去广告",
-  "slug": "autohome-remove-ads",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [
-   "银行支付",
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T06:59:31Z",
-  "description": "移除开屏广告、各类广告横幅、各类信息流广告、各类弹窗推广、各类浮窗、我的页面广告。（2026-12-16 09:48:23 更新）（2026-12-17 21:33 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/autohome-remove-ads"
  },
  {
   "name": "自动加入TestFlight",
