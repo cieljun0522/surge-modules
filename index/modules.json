@@ -1,5 +1,21 @@
 [
  {
+  "name": "NodeSeek签到",
+  "slug": "nodeseek-checkin",
+  "author": "zhiaon",
+  "category": "脚本增强",
+  "tags": [
+   "社交",
+   "签到",
+   "定时任务"
+  ],
+  "version": "v2.0.0",
+  "updatedAt": "2026-12-24T13:19:55Z",
+  "description": "自动抓取或手动填写 Cookie，支持多账号、固定/随机签到、每日一至两次定时与补签、Cookie 到期提醒及 Telegram Bot 详细推送。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/nodeseek-checkin"
+ },
+ {
   "name": "Hey News！",
   "slug": "applenewsbilingual",
   "author": "Hey-sayiwanna",
@@ -7,9 +23,9 @@
   "tags": [
    "去广告"
   ],
-  "version": "5",
-  "updatedAt": "2026-12-23T17:01:51Z",
-  "description": "支持 Apple News（iOS / iPadOS / macOS，含普通新闻稿与 News+ 杂志）。主要功能：去除文章内广告，正文原生双语。提速：Surge 默认改用 jsc 引擎，图片不再排队等脚本，文章翻译照旧；修复模块参数没生效。自定义：模块参数（繁体中文、翻译引擎、出口策略、译文样式、脚本引擎）。",
+  "version": "7",
+  "updatedAt": "2026-12-24T08:02:05Z",
+  "description": "支持 Apple News（iOS / iPadOS / macOS，含普通新闻稿与 News+ 杂志）。修复：大图不再触发「响应超过上限」警告。自定义：模块参数（繁体中文、翻译引擎、出口策略、译文样式、脚本引擎）。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/applenewsbilingual"
  },
@@ -1167,22 +1183,6 @@
   "description": "签到、积分和任务页检查。只访问商家返回的官方网页，不代报浏览完成。首次使用请开启 capture，进入锅圈小程序的会员或任务中心。",
   "repositoryUrl": "https://github.com/Patato-H/rules",
   "page": "https://son.zhiaon.top/modules/guoquan"
- },
- {
-  "name": "NodeSeek签到",
-  "slug": "nodeseek-checkin",
-  "author": "zhiaon",
-  "category": "脚本增强",
-  "tags": [
-   "社交",
-   "签到",
-   "定时任务"
-  ],
-  "version": "v1.9.4",
-  "updatedAt": "2026-12-19T11:21:23Z",
-  "description": "自动抓取或手动填写 Cookie，每日定时随机领取 NodeSeek 鸡腿；无面板，支持自动签到、Cookie 抓取、失败通知及 Telegram Bot 详细推送与 Cookie 到期提醒。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/nodeseek-checkin"
  },
  {
   "name": "Hey闲鱼！",

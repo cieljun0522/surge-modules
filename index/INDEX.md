@@ -1,13 +1,14 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1867 个模块，最后同步：2026-12-24 06:08 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1867 个模块，最后同步：2026-12-24 13:56 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
-| [Hey News！](https://son.zhiaon.top/modules/applenewsbilingual) | Hey-sayiwanna | 广告拦截 | 5 | 2026-12-23 |
+| [NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-checkin) | zhiaon | 脚本增强 | v2.0.0 | 2026-12-24 |
+| [Hey News！](https://son.zhiaon.top/modules/applenewsbilingual) | Hey-sayiwanna | 广告拦截 | 7 | 2026-12-24 |
 | [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
 | [拼多多去广告](https://son.zhiaon.top/modules/pinduoduo-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
 | [网易云音乐去广告](https://son.zhiaon.top/modules/neteasecloudmusic-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
@@ -56,13 +57,12 @@
 | [帆书去广告](https://son.zhiaon.top/modules/kebidadushu-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [快看漫画去广告](https://son.zhiaon.top/modules/kuaikancomic-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [盖得排行去广告](https://son.zhiaon.top/modules/guiderank-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [虎扑去广告](https://son.zhiaon.top/modules/hupu-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 
 ## 广告拦截（1263）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
-| [Hey News！](https://son.zhiaon.top/modules/applenewsbilingual) | Hey-sayiwanna | 5 | 2026-12-23 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
+| [Hey News！](https://son.zhiaon.top/modules/applenewsbilingual) | Hey-sayiwanna | 7 | 2026-12-24 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
 | [拼多多去广告](https://son.zhiaon.top/modules/pinduoduo-remove-ads) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
 | [网易云音乐去广告](https://son.zhiaon.top/modules/neteasecloudmusic-remove-ads) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
@@ -1527,6 +1527,7 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-checkin) | zhiaon | v2.0.0 | 2026-12-24 | [仓库](https://github.com/zhiaon/Modules) |
 | [拼多多打卡 · 可配置版](https://son.zhiaon.top/modules/pdddk) | TG@ZenMoFiShi / Patato-H | v1.2.0 | 2026-12-23 | [仓库](https://github.com/Patato-H/rules) |
 | [蜂鸟商城话费红包自动抢购](https://son.zhiaon.top/modules/fengniao-mall-rush) | sanqi37777 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [中国联通首页签到](https://son.zhiaon.top/modules/unicom-checkin) | sanqi37777 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
@@ -1540,7 +1541,6 @@
 | [PingMe签到 · 可配置版](https://son.zhiaon.top/modules/pingme-3) | Patato-H | v1.0.0 | 2026-12-19 | [仓库](https://github.com/Patato-H/rules) |
 | [WeTalk签到 · 可配置版](https://son.zhiaon.top/modules/wetalk) | Patato-H | v1.2.0 | 2026-12-19 | [仓库](https://github.com/Patato-H/rules) |
 | [锅圈食汇签到 · 可配置版](https://son.zhiaon.top/modules/guoquan) | Patato-H | v1.0.0 | 2026-12-19 | [仓库](https://github.com/Patato-H/rules) |
-| [NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-checkin) | zhiaon | v1.9.4 | 2026-12-19 | [仓库](https://github.com/zhiaon/Modules) |
 | [WPS每日签到](https://son.zhiaon.top/modules/wps-checkin) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [Sub-Store](https://son.zhiaon.top/modules/sub-store-3) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [代理链路检测](https://son.zhiaon.top/modules/nodelinkcheck) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
