@@ -1,12 +1,15 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1867 个模块，最后同步：2026-12-24 13:56 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1869 个模块，最后同步：2026-12-24 22:57 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
+| [网络IP信息](https://son.zhiaon.top/modules/ipinfo-panel) | 许舟 | 网络工具 | v1.2.1 | 2026-12-24 |
+| [国内外DNS分流](https://son.zhiaon.top/modules/dns-split-cn) | zhiaon | 网络工具 | v1.1.1 | 2026-12-24 |
+| [百度贴吧去广告](https://son.zhiaon.top/modules/module-33) | Kefat | 广告拦截 | 1.0.0 | 2026-12-24 |
 | [NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-checkin) | zhiaon | 脚本增强 | v2.0.0 | 2026-12-24 |
 | [Hey News！](https://son.zhiaon.top/modules/applenewsbilingual) | Hey-sayiwanna | 广告拦截 | 7 | 2026-12-24 |
 | [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
@@ -54,14 +57,12 @@
 | [网易新闻去广告](https://son.zhiaon.top/modules/neteasenews-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [芒果TV去广告](https://son.zhiaon.top/modules/mangotv-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 | [漫客栈去广告](https://son.zhiaon.top/modules/mkz-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [帆书去广告](https://son.zhiaon.top/modules/kebidadushu-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [快看漫画去广告](https://son.zhiaon.top/modules/kuaikancomic-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [盖得排行去广告](https://son.zhiaon.top/modules/guiderank-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 
 ## 广告拦截（1263）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [百度贴吧去广告](https://son.zhiaon.top/modules/module-33) | Kefat | 1.0.0 | 2026-12-24 | [仓库](https://github.com/Kefat/Scripts) |
 | [Hey News！](https://son.zhiaon.top/modules/applenewsbilingual) | Hey-sayiwanna | 7 | 2026-12-24 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
 | [拼多多去广告](https://son.zhiaon.top/modules/pinduoduo-remove-ads) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
@@ -96,7 +97,6 @@
 | [得物去广告](https://son.zhiaon.top/modules/dewu-remove-ads) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [阿里云盘去广告](https://son.zhiaon.top/modules/aliyundrive-remove-ads) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [哔哩哔哩漫画去广告](https://son.zhiaon.top/modules/bilicomic-remove-ads) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
-| [百度贴吧去广告](https://son.zhiaon.top/modules/module-33) | Kefat | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Kefat/Scripts) |
 | [哔哩哔哩增强 (28c47d9)](https://son.zhiaon.top/modules/bilibili-11) | neeko8 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/neeko8/Surge) |
 | [Reloc Anti-Snapback](https://son.zhiaon.top/modules/reloc-antisnapback) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
 | [Local Device Loopback](https://son.zhiaon.top/modules/localdeviceloopback) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
@@ -1326,10 +1326,12 @@
 | [SRSS](https://son.zhiaon.top/modules/srss) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 | [URL Rewrite](https://son.zhiaon.top/modules/urlrewrite) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 
-## 网络工具（192）
+## 网络工具（194）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [网络IP信息](https://son.zhiaon.top/modules/ipinfo-panel) | 许舟 | v1.2.1 | 2026-12-24 | [仓库](https://github.com/blankmagic/Surge) |
+| [国内外DNS分流](https://son.zhiaon.top/modules/dns-split-cn) | zhiaon | v1.1.1 | 2026-12-24 | [仓库](https://github.com/zhiaon/Modules) |
 | [彩云天气去广告](https://son.zhiaon.top/modules/colorfulclouds-remove-ads) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
 | [网络诊断雷达](https://son.zhiaon.top/modules/network-radar) | 三仔 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [VPS流量监控](https://son.zhiaon.top/modules/vps-traffic) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |

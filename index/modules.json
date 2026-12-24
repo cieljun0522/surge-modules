@@ -1,5 +1,49 @@
 [
  {
+  "name": "网络IP信息",
+  "slug": "ipinfo-panel",
+  "author": "许舟",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "v1.2.1",
+  "updatedAt": "2026-12-24T15:01:40Z",
+  "description": "网络 IP 信息面板：首行显示当前 Wi-Fi 名称，下方依次展示本机公网 IP、各策略组的入口 IP 与节点落地 IP，并标注位置与运营商。兜底组常驻显示，不受参数影响。",
+  "repositoryUrl": "https://github.com/blankmagic/Surge",
+  "page": "https://son.zhiaon.top/modules/ipinfo-panel"
+ },
+ {
+  "name": "国内外DNS分流",
+  "slug": "dns-split-cn",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "DNS"
+  ],
+  "version": "v1.1.1",
+  "updatedAt": "2026-12-24T14:39:25Z",
+  "description": "国内外 DNS 分流：公共 DoH 引导地址置顶；使用 Sukka 规则集与 Loyalsoldier direct 列表将国内域名指向阿里/腾讯 DoH，局域网与联网认证走系统解析，其余海外域名由「海外DNS」参数指定的加密 DNS 解析。纯 [Host] 映射，无脚本、无 MITM、不改代理规则。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/dns-split-cn"
+ },
+ {
+  "name": "百度贴吧去广告",
+  "slug": "module-33",
+  "author": "Kefat",
+  "category": "广告拦截",
+  "tags": [
+   "社交",
+   "去广告",
+   "解锁"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-24T14:01:55Z",
+  "description": "移除开屏广告、信息流广告和帖内广告，自用",
+  "repositoryUrl": "https://github.com/Kefat/Scripts",
+  "page": "https://son.zhiaon.top/modules/module-33"
+ },
+ {
   "name": "NodeSeek签到",
   "slug": "nodeseek-checkin",
   "author": "zhiaon",
@@ -846,22 +890,6 @@
   "description": "𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 / 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 合并面板",
   "repositoryUrl": "https://github.com/Hellow2026/Network",
   "page": "https://son.zhiaon.top/modules/surgemonitor-2"
- },
- {
-  "name": "百度贴吧去广告",
-  "slug": "module-33",
-  "author": "Kefat",
-  "category": "广告拦截",
-  "tags": [
-   "社交",
-   "去广告",
-   "解锁"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-20T15:01:45Z",
-  "description": "移除开屏广告、信息流广告和帖内广告，自用",
-  "repositoryUrl": "https://github.com/Kefat/Scripts",
-  "page": "https://son.zhiaon.top/modules/module-33"
  },
  {
   "name": "𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 𝐿𝑜𝑜𝓅𝒷𝒶𝒸𝓀",
