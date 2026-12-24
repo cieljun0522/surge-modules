@@ -1,6 +1,6 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1867 个模块，最后同步：2026-12-23 22:58 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1867 个模块，最后同步：2026-12-24 06:08 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
