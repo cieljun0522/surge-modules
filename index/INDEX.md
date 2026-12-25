@@ -1,67 +1,80 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1869 个模块，最后同步：2026-12-24 22:57 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1869 个模块，最后同步：2026-12-25 06:03 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
+| [小红书去广告](https://son.zhiaon.top/modules/xiaohongshu-adblock) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
+| [YouTube 去广告](https://son.zhiaon.top/modules/youtube-adblock) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
+| [小黑盒签到](https://son.zhiaon.top/modules/xiaoheihe-checkin) | zhiaon | 脚本增强 | v1.0.0 | 2026-12-25 |
+| [WeTalk 自动助手](https://son.zhiaon.top/modules/wetalk-auto) | zhiaon | 脚本增强 | v1.0.0 | 2026-12-25 |
+| [Trakt 中文与播放器跳转](https://son.zhiaon.top/modules/trakt-zh-redirect) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
+| [TestFlight 多链接名额监控](https://son.zhiaon.top/modules/tf-monitor) | zhiaon | Apple 服务 | v1.0.2 | 2026-12-25 |
+| [淘宝去广告](https://son.zhiaon.top/modules/taobao) | zhiaon | 广告拦截 | v1.0.1 | 2026-12-25 |
+| [Spotify 增强](https://son.zhiaon.top/modules/spotify-enhance) | zhiaon | 流媒体 | v1.0.0 | 2026-12-25 |
+| [PingMe 自动助手](https://son.zhiaon.top/modules/pingme-auto) | zhiaon | 脚本增强 | v1.0.2 | 2026-12-25 |
+| [网络信息 𝕏](https://son.zhiaon.top/modules/network-info-2) | zhiaon | 网络工具 | v1.0.0 | 2026-12-25 |
+| [PAKO 自用去广告](https://son.zhiaon.top/modules/pako-adblock) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
+| [猫眼票房与影讯](https://son.zhiaon.top/modules/maoyan-2) | zhiaon | 网络工具 | v1.0.2 | 2026-12-25 |
+| [iKuuu 每日签到](https://son.zhiaon.top/modules/ikuuu) | zhiaon | 脚本增强 | v1.3.1 | 2026-12-25 |
+| [黑料不打烊净化](https://son.zhiaon.top/modules/heiliao-adblock) | zhiaon | 应用净化 | v1.0.0 | 2026-12-25 |
+| [GitHub 429 繁中修复](https://son.zhiaon.top/modules/github-429-zh-hant) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
+| [地震速报（中国地震台网）](https://son.zhiaon.top/modules/earthquake-alert) | zhiaon | 网络工具 | v1.2.2 | 2026-12-25 |
+| [酷安去广告](https://son.zhiaon.top/modules/coolapk-3) | zhiaon | 广告拦截 | v1.0.1 | 2026-12-25 |
+| [CF IP 优选工具](https://son.zhiaon.top/modules/cf-ip-optimizer) | zhiaon | 网络工具 | v3.7.3 | 2026-12-25 |
+| [彩云天气VIP解锁](https://son.zhiaon.top/modules/caiyun-weather) | zhiaon | 网络工具 | v1.0.1 | 2026-12-25 |
+| [百度贴吧签到](https://son.zhiaon.top/modules/baidu-tieba-checkin) | zhiaon | 脚本增强 | v1.0.5 | 2026-12-25 |
+| [Apple 推送代理](https://son.zhiaon.top/modules/apple-push-proxy) | zhiaon | 规则分流 | v1.0.0 | 2026-12-25 |
+| [AdGuard Safari 扩展解锁](https://son.zhiaon.top/modules/adguard-safari-unlock) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
+| [Surge域名规则采集器](https://son.zhiaon.top/modules/domaincollector) | zhiaon | 网络工具 | v0.1.1 | 2026-12-25 |
+| [虎牙开屏广告屏蔽](https://son.zhiaon.top/modules/huya-splash-adblock) | Muse | 应用净化 | 1.0.0 | 2026-12-25 |
+| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 广告拦截 | 1.0.0 | 2026-12-25 |
+| [Surge 运行监控](https://son.zhiaon.top/modules/surge-runtime) | zhiaon | 网络工具 | v1.2.1 | 2026-12-25 |
+| [流媒体解锁](https://son.zhiaon.top/modules/streaming) | zhiaon | 网络工具 | v1.3.1 | 2026-12-25 |
+| [今日入账](https://son.zhiaon.top/modules/salary-widget) | zhiaon | 网络工具 | v1.3.1 | 2026-12-25 |
+| [RSS订阅](https://son.zhiaon.top/modules/rss-reader) | zhiaon | 网络工具 | v1.0.1 | 2026-12-25 |
+| [七猫小说去广告](https://son.zhiaon.top/modules/qimao) | zhiaon | 广告拦截 | v1.1.6 | 2026-12-25 |
+| [版本更新雷达](https://son.zhiaon.top/modules/release-radar) | zhiaon | 网络工具 | v1.0.1 | 2026-12-25 |
+| [拼多多去广告](https://son.zhiaon.top/modules/pinduoduo-2) | zhiaon | 广告拦截 | v1.0.1 | 2026-12-25 |
+| [内存流量Tailscale实时监控](https://son.zhiaon.top/modules/memory-traffic) | zhiaon | 网络工具 | v2.2.0 | 2026-12-25 |
+| [机场流量](https://son.zhiaon.top/modules/jichang) | zhiaon | 网络工具 | v1.1.1 | 2026-12-25 |
+| [IP纯净度](https://son.zhiaon.top/modules/ippurity) | zhiaon | 网络工具 | v1.1.1 | 2026-12-25 |
+| [网络IP信息](https://son.zhiaon.top/modules/ipinfo) | zhiaon | 网络工具 | v1.2.1 | 2026-12-25 |
+| [红果短剧去广告](https://son.zhiaon.top/modules/hongguo) | zhiaon | 广告拦截 | v1.4.1 | 2026-12-25 |
+| [出门天气卡](https://son.zhiaon.top/modules/going-out-weather) | zhiaon | 网络工具 | v1.1.1 | 2026-12-25 |
+| [番茄小说去广告](https://son.zhiaon.top/modules/fanqie) | zhiaon | 广告拦截 | v1.27.2 | 2026-12-25 |
+| [汇率显示面板](https://son.zhiaon.top/modules/exchange-rates) | zhiaon | 网络工具 | v1.1.1 | 2026-12-25 |
+| [双出口 IP 面板](https://son.zhiaon.top/modules/dual-ip) | zhiaon | 网络工具 | v1.1.1 | 2026-12-25 |
+| [追更提醒](https://son.zhiaon.top/modules/episode-watch) | zhiaon | 网络工具 | v1.4.1 | 2026-12-25 |
+| [DNS 清理缓存](https://son.zhiaon.top/modules/dnsrefresh) | zhiaon | 网络工具 | v1.0.1 | 2026-12-25 |
+| [App Store降价提醒](https://son.zhiaon.top/modules/appstore-price-alert) | zhiaon | Apple 服务 | v1.0.1 | 2026-12-25 |
+| [API余额总览](https://son.zhiaon.top/modules/api-balance-overview) | zhiaon | 网络工具 | v1.0.1 | 2026-12-25 |
 | [网络IP信息](https://son.zhiaon.top/modules/ipinfo-panel) | 许舟 | 网络工具 | v1.2.1 | 2026-12-24 |
 | [国内外DNS分流](https://son.zhiaon.top/modules/dns-split-cn) | zhiaon | 网络工具 | v1.1.1 | 2026-12-24 |
 | [百度贴吧去广告](https://son.zhiaon.top/modules/module-33) | Kefat | 广告拦截 | 1.0.0 | 2026-12-24 |
 | [NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-checkin) | zhiaon | 脚本增强 | v2.0.0 | 2026-12-24 |
 | [Hey News！](https://son.zhiaon.top/modules/applenewsbilingual) | Hey-sayiwanna | 广告拦截 | 7 | 2026-12-24 |
-| [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
-| [拼多多去广告](https://son.zhiaon.top/modules/pinduoduo-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
-| [网易云音乐去广告](https://son.zhiaon.top/modules/neteasecloudmusic-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
-| [Spotify会员解锁(>=iOS15)](https://son.zhiaon.top/modules/spotify-ios15) | Servant9527 | 应用解锁 | 2026.12.03 | 2026-12-23 |
-| [百度贴吧去广告](https://son.zhiaon.top/modules/tieba-6) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
-| [IT之家去广告](https://son.zhiaon.top/modules/ithome-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
-| [彩云天气去广告](https://son.zhiaon.top/modules/colorfulclouds-remove-ads) | Servant9527 | 网络工具 | 1.0.0 | 2026-12-23 |
-| [百度网盘去广告](https://son.zhiaon.top/modules/baidunetdisk-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
-| [拼多多打卡 · 可配置版](https://son.zhiaon.top/modules/pdddk) | TG@ZenMoFiShi / Patato-H | 脚本增强 | v1.2.0 | 2026-12-23 |
-| [汽车之家去广告](https://son.zhiaon.top/modules/autohome-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
-| [YouTube去广告](https://son.zhiaon.top/modules/youtube-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
-| [Talkatone分流及去广告](https://son.zhiaon.top/modules/talkatone-2) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
-| [微信合集](https://son.zhiaon.top/modules/weixin) | Servant9527 | 应用解锁 | 1.0.0 | 2026-12-23 |
-| [网络诊断雷达](https://son.zhiaon.top/modules/network-radar) | 三仔 | 网络工具 | 1.0.0 | 2026-12-23 |
-| [蜂鸟商城话费红包自动抢购](https://son.zhiaon.top/modules/fengniao-mall-rush) | sanqi37777 | 脚本增强 | 1.0.0 | 2026-12-23 |
-| [三七去广告](https://son.zhiaon.top/modules/sanqi-adblock) | 阿紫 | 广告拦截 | 1.0.0 | 2026-12-23 |
-| [中国联通首页签到](https://son.zhiaon.top/modules/unicom-checkin) | sanqi37777 | 脚本增强 | 1.0.0 | 2026-12-23 |
-| [🐻 IQOO社区【兑换】](https://son.zhiaon.top/modules/iqoo-2) | sanqi37777 | 脚本增强 | 1.0.0 | 2026-12-23 |
-| [Rokid每日任务](https://son.zhiaon.top/modules/rokid) | sanqi37777 | 脚本增强 | 1.0.0 | 2026-12-23 |
-| [ iRingo: 📍 LocationService.sgmodule](https://son.zhiaon.top/modules/iringo-locationservice) | VirgilClyne[https://github.com/VirgilClyne] | Apple 服务 | 1.0.1 | 2026-12-23 |
-| [[底部]APP启动页去广告ultra+](https://son.zhiaon.top/modules/adultraplus) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-23 |
-| [VPS流量监控](https://son.zhiaon.top/modules/vps-traffic) | Servant9527 | 网络工具 | 1.0.0 | 2026-12-23 |
-| [YouTube（music）增强](https://son.zhiaon.top/modules/youtube-enhance-3) | Servant9527 | 流媒体 | 1.0.0 | 2026-12-23 |
-| [虎扑去广告·纯净版](https://son.zhiaon.top/modules/module-36) | LHC | 广告拦截 | 1.0.0 | 2026-12-23 |
-| [懂球帝去广告](https://son.zhiaon.top/modules/module-21) | #!category=去广告 | 广告拦截 | 1.0.0 | 2026-12-23 |
-| [自用去开屏广告](https://son.zhiaon.top/modules/module-39) | #!category=去广告 | 应用净化 | 1.0.0 | 2026-12-23 |
-| [🍿️ DualSubs: 🎦 Universal 🔓](https://son.zhiaon.top/modules/dualsubs-universal-mitm) | VirgilClyne | 字幕翻译 | 1.0.0 | 2026-12-23 |
-| [ iRingo: 📰 News.sgmodule](https://son.zhiaon.top/modules/iringo-news-2) | VirgilClyne[https://github.com/VirgilClyne] | Apple 服务 | 3.2.1 | 2026-12-21 |
-| [🍟 Fries: 🌐 General (Apple 分流)](https://son.zhiaon.top/modules/fries-general) | VirgilClyne (upstream), adapted | Apple 服务 | 1.0.0 | 2026-12-21 |
-| [自己收藏脚本](https://son.zhiaon.top/modules/task-3) | WenJunDuan | 脚本增强 | 1.0.0 | 2026-12-21 |
-| [🍟 Fries: 🌐 DNS (定制)](https://son.zhiaon.top/modules/fries-dns) | VirgilClyne (upstream), adapted | 网络工具 | 1.0.0 | 2026-12-21 |
-| [Claude Login Reset](https://son.zhiaon.top/modules/claude-cookiecleaner) | Codex | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [Traffic Routing Rules](https://son.zhiaon.top/modules/routing-rules) | Siriusrry | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [跳过代理列表](https://son.zhiaon.top/modules/skip-proxy-lists-2) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [广告拦截&净化合集](https://son.zhiaon.top/modules/blockads-2) | 奶思[https://github.com/fmz200] | 应用净化 | 1.0.0 | 2026-12-21 |
-| [优酷视频去广告](https://son.zhiaon.top/modules/youku-video-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [纵横小说去广告](https://son.zhiaon.top/modules/zongheng-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [VVebo时间线修复](https://son.zhiaon.top/modules/vvebo-repair-2) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [微店去广告](https://son.zhiaon.top/modules/weidian-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [TestFlight直连](https://son.zhiaon.top/modules/testflightdownload-2) | Servant9527 | Apple 服务 | 1.0.0 | 2026-12-21 |
-| [朴朴超市去广告](https://son.zhiaon.top/modules/pupumall-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [新浪财经去广告](https://son.zhiaon.top/modules/sinastock-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [网易新闻去广告](https://son.zhiaon.top/modules/neteasenews-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [芒果TV去广告](https://son.zhiaon.top/modules/mangotv-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
-| [漫客栈去广告](https://son.zhiaon.top/modules/mkz-remove-ads) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-21 |
 
 ## 广告拦截（1263）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [小红书去广告](https://son.zhiaon.top/modules/xiaohongshu-adblock) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [YouTube 去广告](https://son.zhiaon.top/modules/youtube-adblock) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [Trakt 中文与播放器跳转](https://son.zhiaon.top/modules/trakt-zh-redirect) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [淘宝去广告](https://son.zhiaon.top/modules/taobao) | zhiaon | v1.0.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [PAKO 自用去广告](https://son.zhiaon.top/modules/pako-adblock) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [GitHub 429 繁中修复](https://son.zhiaon.top/modules/github-429-zh-hant) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [酷安去广告](https://son.zhiaon.top/modules/coolapk-3) | zhiaon | v1.0.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [AdGuard Safari 扩展解锁](https://son.zhiaon.top/modules/adguard-safari-unlock) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 1.0.0 | 2026-12-25 | [仓库](https://github.com/Masamisuki/Tool) |
+| [七猫小说去广告](https://son.zhiaon.top/modules/qimao) | zhiaon | v1.1.6 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [拼多多去广告](https://son.zhiaon.top/modules/pinduoduo-2) | zhiaon | v1.0.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [红果短剧去广告](https://son.zhiaon.top/modules/hongguo) | zhiaon | v1.4.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [番茄小说去广告](https://son.zhiaon.top/modules/fanqie) | zhiaon | v1.27.2 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [百度贴吧去广告](https://son.zhiaon.top/modules/module-33) | Kefat | 1.0.0 | 2026-12-24 | [仓库](https://github.com/Kefat/Scripts) |
 | [Hey News！](https://son.zhiaon.top/modules/applenewsbilingual) | Hey-sayiwanna | 7 | 2026-12-24 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
@@ -76,7 +89,6 @@
 | [三七去广告](https://son.zhiaon.top/modules/sanqi-adblock) | 阿紫 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [[底部]APP启动页去广告ultra+](https://son.zhiaon.top/modules/adultraplus) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
 | [虎扑去广告·纯净版](https://son.zhiaon.top/modules/module-36) | LHC | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Masamisuki/Tool) |
-| [懂球帝去广告](https://son.zhiaon.top/modules/module-21) | #!category=去广告 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Masamisuki/Tool) |
 | [Claude Login Reset](https://son.zhiaon.top/modules/claude-cookiecleaner) | Codex | 1.0.0 | 2026-12-21 | [仓库](https://github.com/WenJunDuan/Rlues) |
 | [Traffic Routing Rules](https://son.zhiaon.top/modules/routing-rules) | Siriusrry | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Siriusrry/Surge) |
 | [跳过代理列表](https://son.zhiaon.top/modules/skip-proxy-lists-2) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
@@ -1048,18 +1060,6 @@
 | [Quantumult X转换为Surge适用的格式](https://son.zhiaon.top/modules/qx-surge) | bunizao | 1.0.0 | 2026-12-09 | [仓库](https://github.com/bunizao/TutuBetterRules) |
 | [本模块已经迁移至 SurgePro.sgmodule](https://son.zhiaon.top/modules/funscript) | @hututu0 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/bunizao/TutuBetterRules) |
 | [毒奶特供(2026年12月01日更新)](https://son.zhiaon.top/modules/adblock4limbo) | elnfnoosm | 1.0.0 | 2026-12-01 | [仓库](https://github.com/elnfnoosm/iOS_network) |
-| [番茄小说去广告](https://son.zhiaon.top/modules/fanqie) | 许舟 | v1.27.2 | 2026-12-01 | [仓库](https://github.com/zhiaon/Modules) |
-| [YouTube 去广告](https://son.zhiaon.top/modules/youtube-adblock) | devchristian1337 (Minis 转换) | v1.0.0 | 2026-11-28 | [仓库](https://github.com/zhiaon/Modules) |
-| [Trakt 中文与播放器跳转](https://son.zhiaon.top/modules/trakt-zh-redirect) | 6otho (Minis 转换) | v1.0.0 | 2026-11-28 | [仓库](https://github.com/zhiaon/Modules) |
-| [小红书去广告](https://son.zhiaon.top/modules/xiaohongshu-adblock) | 未注明 (Minis 转换) | v1.0.0 | 2026-11-28 | [仓库](https://github.com/zhiaon/Modules) |
-| [PAKO 自用去广告](https://son.zhiaon.top/modules/pako-adblock) | 未提供（Minis 转换） | v1.0.0 | 2026-11-28 | [仓库](https://github.com/zhiaon/Modules) |
-| [AdGuard Safari 扩展解锁](https://son.zhiaon.top/modules/adguard-safari-unlock) | chxm1023 (Minis 转换) | v1.0.0 | 2026-11-28 | [仓库](https://github.com/zhiaon/Modules) |
-| [GitHub 429 繁中修复](https://son.zhiaon.top/modules/github-429-zh-hant) | 6otho（Minis 转换） | v1.0.0 | 2026-11-28 | [仓库](https://github.com/zhiaon/Modules) |
-| [淘宝去广告](https://son.zhiaon.top/modules/taobao) | Minis | v1.0.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [七猫小说去广告](https://son.zhiaon.top/modules/qimao) | 许舟 | v1.1.6 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [拼多多去广告](https://son.zhiaon.top/modules/pinduoduo-2) | 许舟 | v1.0.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [红果短剧去广告](https://son.zhiaon.top/modules/hongguo) | 许舟 | v1.4.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [酷安去广告](https://son.zhiaon.top/modules/coolapk-3) | zhiaon | v1.0.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
 | [京东比价](https://son.zhiaon.top/modules/module-29) | wf021325, githubdulong, mw418（原作者）；mickeu（脚本自托管） | 1.0.0 | 2026-11-25 | [仓库](https://github.com/mickeu/surge) |
 | [网络速度优化Pro](https://son.zhiaon.top/modules/pro-2) | ty7817 | 1.0.0 | 2026-11-17 | [仓库](https://github.com/ty7817/surge-scripts) |
 | [全局速度优化Pro v6](https://son.zhiaon.top/modules/pro) | ty7817 | 1.0.0 | 2026-11-17 | [仓库](https://github.com/ty7817/surge-scripts) |
@@ -1330,6 +1330,27 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [网络信息 𝕏](https://son.zhiaon.top/modules/network-info-2) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [猫眼票房与影讯](https://son.zhiaon.top/modules/maoyan-2) | zhiaon | v1.0.2 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [地震速报（中国地震台网）](https://son.zhiaon.top/modules/earthquake-alert) | zhiaon | v1.2.2 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [CF IP 优选工具](https://son.zhiaon.top/modules/cf-ip-optimizer) | zhiaon | v3.7.3 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [彩云天气VIP解锁](https://son.zhiaon.top/modules/caiyun-weather) | zhiaon | v1.0.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [Surge域名规则采集器](https://son.zhiaon.top/modules/domaincollector) | zhiaon | v0.1.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [Surge 运行监控](https://son.zhiaon.top/modules/surge-runtime) | zhiaon | v1.2.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [流媒体解锁](https://son.zhiaon.top/modules/streaming) | zhiaon | v1.3.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [今日入账](https://son.zhiaon.top/modules/salary-widget) | zhiaon | v1.3.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [RSS订阅](https://son.zhiaon.top/modules/rss-reader) | zhiaon | v1.0.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [版本更新雷达](https://son.zhiaon.top/modules/release-radar) | zhiaon | v1.0.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [内存流量Tailscale实时监控](https://son.zhiaon.top/modules/memory-traffic) | zhiaon | v2.2.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [机场流量](https://son.zhiaon.top/modules/jichang) | zhiaon | v1.1.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [IP纯净度](https://son.zhiaon.top/modules/ippurity) | zhiaon | v1.1.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [网络IP信息](https://son.zhiaon.top/modules/ipinfo) | zhiaon | v1.2.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [出门天气卡](https://son.zhiaon.top/modules/going-out-weather) | zhiaon | v1.1.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [汇率显示面板](https://son.zhiaon.top/modules/exchange-rates) | zhiaon | v1.1.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [双出口 IP 面板](https://son.zhiaon.top/modules/dual-ip) | zhiaon | v1.1.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [追更提醒](https://son.zhiaon.top/modules/episode-watch) | zhiaon | v1.4.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [DNS 清理缓存](https://son.zhiaon.top/modules/dnsrefresh) | zhiaon | v1.0.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [API余额总览](https://son.zhiaon.top/modules/api-balance-overview) | zhiaon | v1.0.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [网络IP信息](https://son.zhiaon.top/modules/ipinfo-panel) | 许舟 | v1.2.1 | 2026-12-24 | [仓库](https://github.com/blankmagic/Surge) |
 | [国内外DNS分流](https://son.zhiaon.top/modules/dns-split-cn) | zhiaon | v1.1.1 | 2026-12-24 | [仓库](https://github.com/zhiaon/Modules) |
 | [彩云天气去广告](https://son.zhiaon.top/modules/colorfulclouds-remove-ads) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
@@ -1365,29 +1386,8 @@
 | [2345天气王](https://son.zhiaon.top/modules/2345weatherking) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [🌐Fix T-mobile Wifi-Calling via DNS](https://son.zhiaon.top/modules/t-mobile) | @hututu0 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/bunizao/TutuBetterRules) |
 | [彩云天气Notification🥳](https://son.zhiaon.top/modules/caiyunweather-2) | bunizao | 1.0.0 | 2026-12-09 | [仓库](https://github.com/bunizao/TutuBetterRules) |
-| [内存流量Tailscale实时监控](https://son.zhiaon.top/modules/memory-traffic) | 许舟 | v2.2.0 | 2026-12-08 | [仓库](https://github.com/zhiaon/Modules) |
-| [猫眼票房与影讯](https://son.zhiaon.top/modules/maoyan-2) | Minis | v1.0.2 | 2026-12-03 | [仓库](https://github.com/zhiaon/Modules) |
 | [Sub-Sync 订阅同步](https://son.zhiaon.top/modules/sub-sync) | Rabbit-Spec | 1.0.0 | 2026-12-02 | [仓库](https://github.com/Rabbit-Spec/Surge) |
 | [IP纯净度，AI流媒体解锁](https://son.zhiaon.top/modules/ip-quality) | mickeu | 1.0.0 | 2026-11-30 | [仓库](https://github.com/mickeu/surge) |
-| [网络信息 𝕏](https://son.zhiaon.top/modules/network-info-2) | 6otho / xream (Minis 转换) | v1.0.0 | 2026-11-28 | [仓库](https://github.com/zhiaon/Modules) |
-| [彩云天气VIP解锁](https://son.zhiaon.top/modules/caiyun-weather) | Minis (移植自 6otho/Loon_tool + chxm1023/Rewrite) | v1.0.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [流媒体解锁](https://son.zhiaon.top/modules/streaming) | 许舟 | v1.3.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [Surge 运行监控](https://son.zhiaon.top/modules/surge-runtime) | 许舟 | v1.2.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [今日入账](https://son.zhiaon.top/modules/salary-widget) | 许舟 | v1.3.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [版本更新雷达](https://son.zhiaon.top/modules/release-radar) | 许舟 | v1.0.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [RSS订阅](https://son.zhiaon.top/modules/rss-reader) | 许舟 | v1.0.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [网络IP信息](https://son.zhiaon.top/modules/ipinfo) | 许舟 | v1.2.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [机场流量](https://son.zhiaon.top/modules/jichang) | 许舟 | v1.1.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [IP纯净度](https://son.zhiaon.top/modules/ippurity) | 许舟 | v1.1.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [出门天气卡](https://son.zhiaon.top/modules/going-out-weather) | 许舟 | v1.1.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [汇率显示面板](https://son.zhiaon.top/modules/exchange-rates) | 许舟 | v1.1.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [DNS 清理缓存](https://son.zhiaon.top/modules/dnsrefresh) | 许舟 | v1.0.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [双出口 IP 面板](https://son.zhiaon.top/modules/dual-ip) | 许舟 | v1.1.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [追更提醒](https://son.zhiaon.top/modules/episode-watch) | 许舟 | v1.4.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [地震速报（中国地震台网）](https://son.zhiaon.top/modules/earthquake-alert) | Minis | v1.2.2 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [CF IP 优选工具](https://son.zhiaon.top/modules/cf-ip-optimizer) | zhiaon | v3.7.3 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [API余额总览](https://son.zhiaon.top/modules/api-balance-overview) | 许舟 | v1.0.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [Surge域名规则采集器](https://son.zhiaon.top/modules/domaincollector) | zhiaon | v0.1.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
 | [PingMe 签到整合版](https://son.zhiaon.top/modules/pingme) | mickeu | 1.0.0 | 2026-11-25 | [仓库](https://github.com/mickeu/surge) |
 | [实时油价](https://son.zhiaon.top/modules/module-16) | mickeu | 1.0.0 | 2026-11-25 | [仓库](https://github.com/mickeu/surge) |
 | [节假日信息](https://son.zhiaon.top/modules/module-20) | mickeu | 1.0.0 | 2026-11-25 | [仓库](https://github.com/mickeu/surge) |
@@ -1529,6 +1529,11 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [小黑盒签到](https://son.zhiaon.top/modules/xiaoheihe-checkin) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [WeTalk 自动助手](https://son.zhiaon.top/modules/wetalk-auto) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [PingMe 自动助手](https://son.zhiaon.top/modules/pingme-auto) | zhiaon | v1.0.2 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [iKuuu 每日签到](https://son.zhiaon.top/modules/ikuuu) | zhiaon | v1.3.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [百度贴吧签到](https://son.zhiaon.top/modules/baidu-tieba-checkin) | zhiaon | v1.0.5 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-checkin) | zhiaon | v2.0.0 | 2026-12-24 | [仓库](https://github.com/zhiaon/Modules) |
 | [拼多多打卡 · 可配置版](https://son.zhiaon.top/modules/pdddk) | TG@ZenMoFiShi / Patato-H | v1.2.0 | 2026-12-23 | [仓库](https://github.com/Patato-H/rules) |
 | [蜂鸟商城话费红包自动抢购](https://son.zhiaon.top/modules/fengniao-mall-rush) | sanqi37777 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
@@ -1576,11 +1581,6 @@
 | [每日优鲜](https://son.zhiaon.top/modules/meiriyouxian) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [每日精选](https://son.zhiaon.top/modules/meirijingxuan) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [Sub-Store](https://son.zhiaon.top/modules/substore-2) | tickmao | 1.0.0 | 2026-12-09 | [仓库](https://github.com/tickmao/Rules) |
-| [百度贴吧签到](https://son.zhiaon.top/modules/baidu-tieba-checkin) | Minis | v1.0.5 | 2026-12-02 | [仓库](https://github.com/zhiaon/Modules) |
-| [WeTalk 自动助手](https://son.zhiaon.top/modules/wetalk-auto) | 6otho (Minis 转换) | v1.0.0 | 2026-11-28 | [仓库](https://github.com/zhiaon/Modules) |
-| [小黑盒签到](https://son.zhiaon.top/modules/xiaoheihe-checkin) | 6otho (Minis 转换) | v1.0.0 | 2026-11-28 | [仓库](https://github.com/zhiaon/Modules) |
-| [PingMe 自动助手](https://son.zhiaon.top/modules/pingme-auto) | 6otho | v1.0.2 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [iKuuu 每日签到](https://son.zhiaon.top/modules/ikuuu) | Yjwj205 / 许舟（Surge 移植） | v1.3.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
 | [流媒体智能选点_优化版](https://son.zhiaon.top/modules/module-25) | 综合优化版 v3.0 定制版 | 1.0.0 | 2026-11-17 | [仓库](https://github.com/ty7817/surge-scripts) |
 | [地区节点综合排名](https://son.zhiaon.top/modules/module-24) | 定制版 v1.3 | 1.0.0 | 2026-11-17 | [仓库](https://github.com/ty7817/surge-scripts) |
 | [Telegram访问增强_自动优化版](https://son.zhiaon.top/modules/telegram-5) | 综合优化版 v6.1 流量触发版 | 1.0.0 | 2026-11-17 | [仓库](https://github.com/ty7817/surge-scripts) |
@@ -1686,6 +1686,8 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [TestFlight 多链接名额监控](https://son.zhiaon.top/modules/tf-monitor) | zhiaon | v1.0.2 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [App Store降价提醒](https://son.zhiaon.top/modules/appstore-price-alert) | zhiaon | v1.0.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [ iRingo: 📍 LocationService.sgmodule](https://son.zhiaon.top/modules/iringo-locationservice) | VirgilClyne[https://github.com/VirgilClyne] | 1.0.1 | 2026-12-23 | [仓库](https://github.com/WenJunDuan/Rlues) |
 | [ iRingo: 📰 News.sgmodule](https://son.zhiaon.top/modules/iringo-news-2) | VirgilClyne[https://github.com/VirgilClyne] | 3.2.1 | 2026-12-21 | [仓库](https://github.com/WenJunDuan/Rlues) |
 | [🍟 Fries: 🌐 General (Apple 分流)](https://son.zhiaon.top/modules/fries-general) | VirgilClyne (upstream), adapted | 1.0.0 | 2026-12-21 | [仓库](https://github.com/WenJunDuan/Rlues) |
@@ -1695,8 +1697,6 @@
 | [Hey苹果直连！](https://son.zhiaon.top/modules/appledirect) | Hey-sayiwanna | 1.0.0 | 2026-12-18 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Siri 大模型](https://son.zhiaon.top/modules/siri-llm) | baby | 1.6.0 | 2026-12-15 | [仓库](https://github.com/Rabbit-Spec/Surge) |
 | [ iRingo: 📺 TVKit](https://son.zhiaon.top/modules/iringo-tv) | VirgilClyne[https://github.com/VirgilClyne] | 4.0.0 | 2026-12-12 | [仓库](https://github.com/NSRingo/TVKit) |
-| [TestFlight 多链接名额监控](https://son.zhiaon.top/modules/tf-monitor) | zhiaon | v1.0.2 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
-| [App Store降价提醒](https://son.zhiaon.top/modules/appstore-price-alert) | 许舟 | v1.0.1 | 2026-11-27 | [仓库](https://github.com/zhiaon/Modules) |
 | [Siri 与聚焦搜索（iRingo）](https://son.zhiaon.top/modules/iringo-siri-spotlight) | VirgilClyne[https://github.com/VirgilClyne] | 0.1.1 | 2026-11-17 | [仓库](https://github.com/nuvora-f44c84/surge-modules) |
 | [TestFlight · 区域与通用应用（iRingo）](https://son.zhiaon.top/modules/iringo-testflight-2) | VirgilClyne[https://github.com/VirgilClyne] | 0.1.1 | 2026-11-17 | [仓库](https://github.com/nuvora-f44c84/surge-modules) |
 | [天气 · 美标 AQI（iRingo）](https://son.zhiaon.top/modules/iringo-weatherkit-us) | VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM | 0.1.1 | 2026-11-17 | [仓库](https://github.com/nuvora-f44c84/surge-modules) |
@@ -1775,6 +1775,7 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [Spotify 增强](https://son.zhiaon.top/modules/spotify-enhance) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [YouTube（music）增强](https://son.zhiaon.top/modules/youtube-enhance-3) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
 | [Spotify](https://son.zhiaon.top/modules/spotify-2) | 奶思 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [Hey腾讯视频！](https://son.zhiaon.top/modules/tencentvideoadblock) | Hey-sayiwanna | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
@@ -1806,7 +1807,6 @@
 | [True Surge PRO](https://son.zhiaon.top/modules/surgepro-3) | @hututu0 & @bunizao | 1.0.0 | 2026-12-09 | [仓库](https://github.com/bunizao/TutuBetterRules) |
 | [AD ByeBye+ 2.x](https://son.zhiaon.top/modules/all-in-one-2-x) | @hututu0 & Everyone in the community | 1.0.0 | 2026-12-09 | [仓库](https://github.com/bunizao/TutuBetterRules) |
 | [🚫AD ByeBye 1.x](https://son.zhiaon.top/modules/all-in-one) | bunizao | 1.0.0 | 2026-12-09 | [仓库](https://github.com/bunizao/TutuBetterRules) |
-| [Spotify 增强](https://son.zhiaon.top/modules/spotify-enhance) | 6otho, app2smile, 001ProMax (Minis 转换) | v1.0.0 | 2026-11-28 | [仓库](https://github.com/zhiaon/Modules) |
 | [Netflix-Ratings](https://son.zhiaon.top/modules/netflix-ratings) | Siriusrry | 1.0.0 | 2026-11-17 | [仓库](https://github.com/Siriusrry/Surge) |
 | [YouTube Shorts Cleanup](https://son.zhiaon.top/modules/youtube-shorts-cleanup) | Cyberenchanter | 1.0.0 | 2026-11-17 | [仓库](https://github.com/Cyberenchanter/surge-scripts) |
 | [YouTube Shorts Cleanup (iOS app)](https://son.zhiaon.top/modules/youtube-shorts-cleanup-mobile) | Cyberenchanter | 1.0.0 | 2026-11-17 | [仓库](https://github.com/Cyberenchanter/surge-scripts) |
@@ -1896,13 +1896,13 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [Apple 推送代理](https://son.zhiaon.top/modules/apple-push-proxy) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [Emby 公益服直连](https://son.zhiaon.top/modules/emby-direct) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [网盘追剧 & 玩偶资源站直连](https://son.zhiaon.top/modules/panvod) | eulac-dev | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [WiFi直连](https://son.zhiaon.top/modules/wifi) | ConsHorGod | 1.0.0 | 2026-12-19 | [仓库](https://github.com/ConsHorGod/Surge) |
 | [網絡接管模式+系统通知](https://son.zhiaon.top/modules/module-30) | ConsHorGod | 1.0.0 | 2026-12-19 | [仓库](https://github.com/ConsHorGod/Surge) |
 | [路由器接管模式](https://son.zhiaon.top/modules/module-31) | ConsHorGod | 1.0.0 | 2026-12-19 | [仓库](https://github.com/ConsHorGod/Surge) |
 | [Twitter最高畫質](https://son.zhiaon.top/modules/twitter-3) | 综合优化版 v1.0 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/ConsHorGod/Surge) |
-| [Apple 推送代理](https://son.zhiaon.top/modules/apple-push-proxy) | 未提供（Minis 转换） | v1.0.0 | 2026-11-28 | [仓库](https://github.com/zhiaon/Modules) |
 | [Twitter(X)画质增强_优化版](https://son.zhiaon.top/modules/twitter-2) | 综合优化版 v1.0 | 1.0.0 | 2026-11-17 | [仓库](https://github.com/ty7817/surge-scripts) |
 | [Telegram访问增强_媒体加速版](https://son.zhiaon.top/modules/telegram-2) | 综合优化版 v4 媒体加速版 | 1.0.0 | 2026-11-17 | [仓库](https://github.com/ty7817/surge-scripts) |
 | [Telegram访问增强_稳定版](https://son.zhiaon.top/modules/telegram-3) | 综合优化版 v2 稳定版 | 1.0.0 | 2026-11-17 | [仓库](https://github.com/ty7817/surge-scripts) |
@@ -1954,14 +1954,14 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
-| [自用去开屏广告](https://son.zhiaon.top/modules/module-39) | #!category=去广告 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Masamisuki/Tool) |
+| [黑料不打烊净化](https://son.zhiaon.top/modules/heiliao-adblock) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
+| [虎牙开屏广告屏蔽](https://son.zhiaon.top/modules/huya-splash-adblock) | Muse | 1.0.0 | 2026-12-25 | [仓库](https://github.com/neeko8/Surge) |
 | [广告拦截&净化合集](https://son.zhiaon.top/modules/blockads-2) | 奶思[https://github.com/fmz200] | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [Hey拼多多！](https://son.zhiaon.top/modules/pddpure) | Hey-sayiwanna | 19 | 2026-12-17 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Hey京东！](https://son.zhiaon.top/modules/jdpure) | Hey-sayiwanna | 22 | 2026-12-17 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Hey微博！](https://son.zhiaon.top/modules/weibopure) | Hey-sayiwanna | 28 | 2026-12-15 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [微博去广告&净化](https://son.zhiaon.top/modules/weibo-4) | 奶思[https://github.com/fmz200] | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [亚朵开屏](https://son.zhiaon.top/modules/atoursplash) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
-| [黑料不打烊净化](https://son.zhiaon.top/modules/heiliao-adblock) | 怎么肥事 (Minis 转换) | v1.0.0 | 2026-11-28 | [仓库](https://github.com/zhiaon/Modules) |
 | [豆瓣开屏广告过滤](https://son.zhiaon.top/modules/douban-splash-adblock) | nuvora-f44c84 | 0.2.0 | 2026-11-17 | [仓库](https://github.com/nuvora-f44c84/surge-modules) |
 | [盒马 · 广告与页面精简](https://son.zhiaon.top/modules/freshippo-adblock-lite) | nuvora-f44c84 | 0.1.0 | 2026-11-17 | [仓库](https://github.com/nuvora-f44c84/surge-modules) |
 | [腾讯视频净化](https://son.zhiaon.top/modules/module-13) | TG@ZenMoFiShi | 1.0.0 | 2026-11-17 | [仓库](https://github.com/MeChenCC/Surge-sgmodule) |

@@ -1,5 +1,669 @@
 [
  {
+  "name": "小红书去广告",
+  "slug": "xiaohongshu-adblock",
+  "author": "zhiaon",
+  "category": "广告拦截",
+  "tags": [
+   "电商",
+   "去广告"
+  ],
+  "version": "v1.0.0",
+  "updatedAt": "2026-12-25T04:39:19Z",
+  "description": "拦截小红书 QUIC 流量，替换惊喜弹窗与信息流推广接口为空响应，清除评论区图片水印，并对搜索、开屏、详情、信息流与水印接口应用净化脚本。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/xiaohongshu-adblock"
+ },
+ {
+  "name": "YouTube 去广告",
+  "slug": "youtube-adblock",
+  "author": "zhiaon",
+  "category": "广告拦截",
+  "tags": [
+   "视频",
+   "去广告"
+  ],
+  "version": "v1.0.0",
+  "updatedAt": "2026-12-25T04:39:19Z",
+  "description": "拦截 YouTube 播放与信息流接口的广告配置，提供后台播放、字幕目标语言与日志记录开关；依赖当前 YouTube 接口协议与 MITM。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/youtube-adblock"
+ },
+ {
+  "name": "小黑盒签到",
+  "slug": "xiaoheihe-checkin",
+  "author": "zhiaon",
+  "category": "脚本增强",
+  "tags": [
+   "签到",
+   "定时任务"
+  ],
+  "version": "v1.0.0",
+  "updatedAt": "2026-12-25T04:39:18Z",
+  "description": "打开小黑盒App自动获取Cookie与签名参数，按设定时间每日定时发起签到；凭据仅保存在本机，通知内容脱敏。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/xiaoheihe-checkin"
+ },
+ {
+  "name": "WeTalk 自动助手",
+  "slug": "wetalk-auto",
+  "author": "zhiaon",
+  "category": "脚本增强",
+  "tags": [
+   "签到",
+   "解锁",
+   "定时任务"
+  ],
+  "version": "v1.0.0",
+  "updatedAt": "2026-12-25T04:39:16Z",
+  "description": "自动抓取账号凭据并按定时执行签到与刷视频奖励；运行后输出每个账号的余额、签到与视频结果，到结算时间推送当日汇总。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/wetalk-auto"
+ },
+ {
+  "name": "Trakt 中文与播放器跳转",
+  "slug": "trakt-zh-redirect",
+  "author": "zhiaon",
+  "category": "广告拦截",
+  "tags": [],
+  "version": "v1.0.0",
+  "updatedAt": "2026-12-25T04:39:15Z",
+  "description": "为 Trakt 电影、剧集与单集详情补全简体中文标题和简介，并在简介中添加 Infuse、Forward 与 Rex 搜索跳转链接。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/trakt-zh-redirect"
+ },
+ {
+  "name": "TestFlight 多链接名额监控",
+  "slug": "tf-monitor",
+  "author": "zhiaon",
+  "category": "Apple 服务",
+  "tags": [
+   "定时任务"
+  ],
+  "version": "v1.0.2",
+  "updatedAt": "2026-12-25T04:39:14Z",
+  "description": "TestFlight 名额监控：按分钟步进检查多个公开 TF 链接，名额重新开放或状态变化时通知；多链接独立去重，不强制唤醒，不自动报名。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/tf-monitor"
+ },
+ {
+  "name": "淘宝去广告",
+  "slug": "taobao",
+  "author": "zhiaon",
+  "category": "广告拦截",
+  "tags": [
+   "电商",
+   "去广告"
+  ],
+  "version": "v1.0.1",
+  "updatedAt": "2026-12-25T04:39:13Z",
+  "description": "淘宝开屏净化：仅处理开屏接口中明确标记的广告容器，关闭开屏控制字段并清空广告素材地址；商品、搜索、购物车、订单与支付数据原样保留。需开启脚本与 MITM 并信任 Surge CA。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/taobao"
+ },
+ {
+  "name": "Spotify 增强",
+  "slug": "spotify-enhance",
+  "author": "zhiaon",
+  "category": "流媒体",
+  "tags": [
+   "音乐",
+   "去广告",
+   "重写"
+  ],
+  "version": "v1.0.0",
+  "updatedAt": "2026-12-25T04:39:12Z",
+  "description": "移除音频广告并恢复歌手列表正常展示，可选移除底栏创建按钮、关闭 Apple 设备接力；通过百度翻译 API 将非中文歌词汉化。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/spotify-enhance"
+ },
+ {
+  "name": "PingMe 自动助手",
+  "slug": "pingme-auto",
+  "author": "zhiaon",
+  "category": "脚本增强",
+  "tags": [
+   "签到",
+   "解锁",
+   "定时任务"
+  ],
+  "version": "v1.0.2",
+  "updatedAt": "2026-12-25T04:39:10Z",
+  "description": "自动抓取多个账号凭据并按定时执行签到与视频奖励；运行后输出每个账号的余额、签到与视频结果，到结算时间推送当日汇总。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/pingme-auto"
+ },
+ {
+  "name": "网络信息 𝕏",
+  "slug": "network-info-2",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "v1.0.0",
+  "updatedAt": "2026-12-25T04:39:09Z",
+  "description": "查询并展示当前网络信息：直连与落地 IP、运营商与位置、代理策略、SSID 与局域网地址；支持通知推送与 Surge 面板定时刷新显示。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/network-info-2"
+ },
+ {
+  "name": "PAKO 自用去广告",
+  "slug": "pako-adblock",
+  "author": "zhiaon",
+  "category": "广告拦截",
+  "tags": [
+   "运营商",
+   "去广告",
+   "重写"
+  ],
+  "version": "v1.0.0",
+  "updatedAt": "2026-12-25T04:39:09Z",
+  "description": "拦截插件中列出的开屏广告、广告接口及相关广告资源请求。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/pako-adblock"
+ },
+ {
+  "name": "猫眼票房与影讯",
+  "slug": "maoyan-2",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板",
+   "定时任务"
+  ],
+  "version": "v1.0.2",
+  "updatedAt": "2026-12-25T04:39:08Z",
+  "description": "查看实时票房、热映和待映影片；可填写活动名称、开售时间及猫眼购票链接，开启开售前提醒，并从通知直达官方页面。自动下单未接入；auto_ticket仅作默认关闭的状态标记，不会提交订单或支付。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/maoyan-2"
+ },
+ {
+  "name": "iKuuu 每日签到",
+  "slug": "ikuuu",
+  "author": "zhiaon",
+  "category": "脚本增强",
+  "tags": [
+   "签到",
+   "定时任务"
+  ],
+  "version": "v1.3.1",
+  "updatedAt": "2026-12-25T04:39:06Z",
+  "description": "iKuuu 每日签到：按设定时间签到，另有每 10 分钟本地补签检查；Cookie 失效时等待重新登录，当天成功后不重复提交，可选通知服务器回执与剩余流量。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/ikuuu"
+ },
+ {
+  "name": "黑料不打烊净化",
+  "slug": "heiliao-adblock",
+  "author": "zhiaon",
+  "category": "应用净化",
+  "tags": [
+   "去广告",
+   "重写"
+  ],
+  "version": "v1.0.0",
+  "updatedAt": "2026-12-25T04:39:06Z",
+  "description": "拦截黑料网各线路的统计与广告域名请求，并覆盖网页请求的 Accept-Encoding 头，避免响应被压缩后无法处理。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/heiliao-adblock"
+ },
+ {
+  "name": "GitHub 429 繁中修复",
+  "slug": "github-429-zh-hant",
+  "author": "zhiaon",
+  "category": "广告拦截",
+  "tags": [],
+  "version": "v1.0.0",
+  "updatedAt": "2026-12-25T04:39:05Z",
+  "description": "将 GitHubusercontent 请求的 Accept-Language 覆盖为 zh-Hant。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/github-429-zh-hant"
+ },
+ {
+  "name": "地震速报（中国地震台网）",
+  "slug": "earthquake-alert",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板",
+   "定时任务"
+  ],
+  "version": "v1.2.2",
+  "updatedAt": "2026-12-25T04:39:04Z",
+  "description": "中国地震台网速报提醒：按手动填写的位置与半径筛选地震事件，为新事件发送带系统声音的通知。这是震后速报，不是震前预警；脚本不能读取手机 GPS。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/earthquake-alert"
+ },
+ {
+  "name": "酷安去广告",
+  "slug": "coolapk-3",
+  "author": "zhiaon",
+  "category": "广告拦截",
+  "tags": [
+   "去广告"
+  ],
+  "version": "v1.0.1",
+  "updatedAt": "2026-12-25T04:39:04Z",
+  "description": "清理酷安三个列表接口中明确标记为 sponsorCard 的推广卡片；普通推荐、热帖与未知结构原样放行，全广告页为避免分页异常保留原响应。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/coolapk-3"
+ },
+ {
+  "name": "CF IP 优选工具",
+  "slug": "cf-ip-optimizer",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板",
+   "DNS"
+  ],
+  "version": "v3.7.3",
+  "updatedAt": "2026-12-25T04:39:03Z",
+  "description": "Cloudflare 官方 IP 段优选：以 DIRECT 直连测速，扫描期间仅 speed.cloudflare.com 走固定地址并直连，结束后恢复；结果在网页工作台查看与调整。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/cf-ip-optimizer"
+ },
+ {
+  "name": "彩云天气VIP解锁",
+  "slug": "caiyun-weather",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "去广告",
+   "解锁"
+  ],
+  "version": "v1.0.1",
+  "updatedAt": "2026-12-25T04:39:02Z",
+  "description": "彩云天气净化与会员解锁：拦截广告请求，清空首页活动与推荐位，改写会员接口返回长期 SVIP，为卫星云图与 48 小时预报请求补充鉴权头。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/caiyun-weather"
+ },
+ {
+  "name": "百度贴吧签到",
+  "slug": "baidu-tieba-checkin",
+  "author": "zhiaon",
+  "category": "脚本增强",
+  "tags": [
+   "社交",
+   "签到",
+   "定时任务"
+  ],
+  "version": "v1.0.5",
+  "updatedAt": "2026-12-25T04:39:01Z",
+  "description": "百度贴吧每日签到：自动捕获登录 Cookie，按设定时间调度签到，关闭自动签到后仍可手动运行；账号信息仅保存在本机。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/baidu-tieba-checkin"
+ },
+ {
+  "name": "Apple 推送代理",
+  "slug": "apple-push-proxy",
+  "author": "zhiaon",
+  "category": "规则分流",
+  "tags": [],
+  "version": "v1.0.0",
+  "updatedAt": "2026-12-25T04:39:01Z",
+  "description": "将 Apple Push 与相关 CDN 域名及 IP 网段流量分流至 Proxy 策略组。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/apple-push-proxy"
+ },
+ {
+  "name": "AdGuard Safari 扩展解锁",
+  "slug": "adguard-safari-unlock",
+  "author": "zhiaon",
+  "category": "广告拦截",
+  "tags": [
+   "解锁"
+  ],
+  "version": "v1.0.0",
+  "updatedAt": "2026-12-25T04:39:00Z",
+  "description": "修改 AdGuard Safari 扩展收据校验响应，将产品状态设为 ACTIVE 以解锁高级功能",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/adguard-safari-unlock"
+ },
+ {
+  "name": "Surge域名规则采集器",
+  "slug": "domaincollector",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "v0.1.1",
+  "updatedAt": "2026-12-25T04:38:59Z",
+  "description": "本地采集命中域名并生成分流规则候选：按 60 秒合并同一域名的命中次数，提供管理页面查看与导出。无需 MITM；无法覆盖 IP 直连、预匹配或更早终结的规则，采集规则需放在普通规则最前，不会自动写入配置。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/domaincollector"
+ },
+ {
+  "name": "虎牙开屏广告屏蔽",
+  "slug": "huya-splash-adblock",
+  "author": "Muse",
+  "category": "应用净化",
+  "tags": [
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-25T03:02:05Z",
+  "description": "基于 2026-12-25 虎牙(kiwi)启动抓包:拦截广点通(GDT/AMS)与穿山甲(Pangle)开屏广告的素材、配置与上报请求。REJECT 快速失败,避免开屏等超时。",
+  "repositoryUrl": "https://github.com/neeko8/Surge",
+  "page": "https://son.zhiaon.top/modules/huya-splash-adblock"
+ },
+ {
+  "name": "自用去广告合集",
+  "slug": "module-40",
+  "author": "#!category=去广告",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "反追踪"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-25T02:01:56Z",
+  "description": "去除开屏与信息流广告",
+  "repositoryUrl": "https://github.com/Masamisuki/Tool",
+  "page": "https://son.zhiaon.top/modules/module-40"
+ },
+ {
+  "name": "Surge 运行监控",
+  "slug": "surge-runtime",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "v1.2.1",
+  "updatedAt": "2026-12-25T01:07:43Z",
+  "description": "Surge 运行监控卡片：显示运行时长、启动时间、配置重载、物理内存、采样峰值与活动连接；20 秒内连点两次刷新才会重启引擎。需 Surge iOS 6 以上并开启 http-api-mcp。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/surge-runtime"
+ },
+ {
+  "name": "流媒体解锁",
+  "slug": "streaming",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "视频",
+   "音乐",
+   "面板",
+   "解锁"
+  ],
+  "version": "v1.3.1",
+  "updatedAt": "2026-12-25T01:07:42Z",
+  "description": "流媒体解锁检测：对每个策略组发真实请求，逐平台显示 Netflix、Disney+、YouTube、Prime Video、Spotify、HBO Max、Hulu、Paramount+、Peacock、Viu、Abema、巴哈动画疯、B站港澳台与 ChatGPT、Claude、Gemini 的实际可见地区。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/streaming"
+ },
+ {
+  "name": "今日入账",
+  "slug": "salary-widget",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "v1.3.1",
+  "updatedAt": "2026-12-25T01:07:42Z",
+  "description": "今日入账面板：显示今日收入、预计总额、计薪工时、工作进度、两段用餐休息与下班倒计时，以及本月累计与含本班合计；纯本地计算，每 60 秒刷新。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/salary-widget"
+ },
+ {
+  "name": "RSS订阅",
+  "slug": "rss-reader",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板",
+   "定时任务"
+  ],
+  "version": "v1.0.1",
+  "updatedAt": "2026-12-25T01:07:41Z",
+  "description": "RSS 订阅面板：订阅 RSS 与 Atom 源并列出最新条目，首次只建立基线，之后出现新内容才通知。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/rss-reader"
+ },
+ {
+  "name": "七猫小说去广告",
+  "slug": "qimao",
+  "author": "zhiaon",
+  "category": "广告拦截",
+  "tags": [
+   "电商",
+   "去广告",
+   "解锁",
+   "重写"
+  ],
+  "version": "v1.1.6",
+  "updatedAt": "2026-12-25T01:07:40Z",
+  "description": "七猫小说去广告：拦截广告 SDK、广告素材与统计回传域名，保留正文与书籍数据。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/qimao"
+ },
+ {
+  "name": "版本更新雷达",
+  "slug": "release-radar",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板",
+   "定时任务"
+  ],
+  "version": "v1.0.1",
+  "updatedAt": "2026-12-25T01:07:40Z",
+  "description": "版本更新雷达：监测指定 GitHub 仓库的 Release，首次静默建立基线，之后出现新版本才通知并在面板列出。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/release-radar"
+ },
+ {
+  "name": "拼多多去广告",
+  "slug": "pinduoduo-2",
+  "author": "zhiaon",
+  "category": "广告拦截",
+  "tags": [
+   "电商",
+   "去广告"
+  ],
+  "version": "v1.0.1",
+  "updatedAt": "2026-12-25T01:07:39Z",
+  "description": "拼多多去广告：过滤首页接口中明确标记的推广商品，开屏接口返回已观察到的空结果；未知结构与全广告页原样放行。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/pinduoduo-2"
+ },
+ {
+  "name": "内存流量Tailscale实时监控",
+  "slug": "memory-traffic",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "v2.2.0",
+  "updatedAt": "2026-12-25T01:07:38Z",
+  "description": "分区显示 Surge 内存与50 MiB参考条、精确运行时长及估算启动时间、非回环接口速率与计数明细；自动识别 Tailscale 策略，展示 IPv4/IPv6、DERP连接统计、出口、TCP/UDP、设备在线/离线/未知及路由/延迟/有单位的最近活动。内置 MCP 只读，无需端口或密钥；进入面板时检查刷新（间隔10秒）。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/memory-traffic"
+ },
+ {
+  "name": "机场流量",
+  "slug": "jichang",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "v1.1.1",
+  "updatedAt": "2026-12-25T01:07:37Z",
+  "description": "机场流量面板：填写机场名、订阅链接与每月重置日，显示各机场已用与剩余流量；不用的组留空即可。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/jichang"
+ },
+ {
+  "name": "IP纯净度",
+  "slug": "ippurity",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "v1.1.1",
+  "updatedAt": "2026-12-25T01:07:36Z",
+  "description": "出口风险面板：显示 IP、位置、ASN、风险分与 VPN/代理/Tor/机房标签，可点击刷新，每 30 分钟自动刷新。风险分不是纯净度百分比，未匹配不代表安全。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/ippurity"
+ },
+ {
+  "name": "网络IP信息",
+  "slug": "ipinfo",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "v1.2.1",
+  "updatedAt": "2026-12-25T01:07:35Z",
+  "description": "网络 IP 信息面板：显示本机公网 IP，以及各策略组的真实入口 IP 与节点落地 IP、位置与运营商；兜底组常驻不受参数影响，首行显示 Wi-Fi 名。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/ipinfo"
+ },
+ {
+  "name": "红果短剧去广告",
+  "slug": "hongguo",
+  "author": "zhiaon",
+  "category": "广告拦截",
+  "tags": [
+   "签到",
+   "去广告",
+   "DNS",
+   "重写"
+  ],
+  "version": "v1.4.1",
+  "updatedAt": "2026-12-25T01:07:33Z",
+  "description": "红果短剧去广告：域名与广告 SDK 规则，并对正常业务域内的 /api/ad/ 请求返回空 JSON。接口内下发的广告需该响应改写才能拦截，需开启 MITM；若遇证书固定导致异常可停用本模块。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/hongguo"
+ },
+ {
+  "name": "出门天气卡",
+  "slug": "going-out-weather",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板",
+   "定时任务"
+  ],
+  "version": "v1.1.1",
+  "updatedAt": "2026-12-25T01:07:33Z",
+  "description": "出门天气卡：显示当前天气与体感、今日高低温、降水概率与雨量、湿度风力、紫外线、空气质量、日出日落、气压能见度阵风及未来 6 小时逐时预报，并给出雨伞、穿衣、运动、体感四项出门指数；每天 07:30 推送摘要。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/going-out-weather"
+ },
+ {
+  "name": "番茄小说去广告",
+  "slug": "fanqie",
+  "author": "zhiaon",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "重写"
+  ],
+  "version": "v1.27.2",
+  "updatedAt": "2026-12-25T01:07:32Z",
+  "description": "番茄小说去广告：拦截广告素材、广告 SDK 与统计回传域名，保留正文、书架与抖音商城等共享电商链路。番茄存在证书固定，模块以域名与规则集为主，不依赖脚本改写接口。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/fanqie"
+ },
+ {
+  "name": "汇率显示面板",
+  "slug": "exchange-rates",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "v1.1.1",
+  "updatedAt": "2026-12-25T01:07:31Z",
+  "description": "汇率面板：显示 1 单位外币等于多少基准货币，小面值币种自动按 100 或 1000 单位显示，并标注数据更新时间。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/exchange-rates"
+ },
+ {
+  "name": "双出口 IP 面板",
+  "slug": "dual-ip",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "v1.1.1",
+  "updatedAt": "2026-12-25T01:07:30Z",
+  "description": "双出口面板：分别显示两路出口的 IP、IPv4/IPv6、国家省市、运营商、ASN、时区与每路查询耗时，右上角可立即刷新。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/dual-ip"
+ },
+ {
+  "name": "追更提醒",
+  "slug": "episode-watch",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板",
+   "解锁",
+   "定时任务"
+  ],
+  "version": "v1.4.1",
+  "updatedAt": "2026-12-25T01:07:30Z",
+  "description": "追更提醒：从 360 影视、优酷、腾讯视频搜索中文剧，Bangumi 与 TVmaze 补充信息，仅匹配精确的正片更新标记，首次静默、跨源去重后通知。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/episode-watch"
+ },
+ {
+  "name": "DNS 清理缓存",
+  "slug": "dnsrefresh",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板",
+   "DNS"
+  ],
+  "version": "v1.0.1",
+  "updatedAt": "2026-12-25T01:07:29Z",
+  "description": "一键刷新 Surge DNS 缓存：卡片显示缓存条目数与上次刷新时间，点击后执行刷新并回读条目数核对，成功、未生效或失败都如实显示。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/dnsrefresh"
+ },
+ {
+  "name": "App Store降价提醒",
+  "slug": "appstore-price-alert",
+  "author": "zhiaon",
+  "category": "Apple 服务",
+  "tags": [
+   "面板",
+   "定时任务"
+  ],
+  "version": "v1.0.1",
+  "updatedAt": "2026-12-25T01:07:28Z",
+  "description": "监测指定应用在指定地区的 App Store 本体价格：首次静默建立基线，之后降价才通知，面板显示当前价格与更新时间。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/appstore-price-alert"
+ },
+ {
+  "name": "API余额总览",
+  "slug": "api-balance-overview",
+  "author": "zhiaon",
+  "category": "网络工具",
+  "tags": [
+   "面板",
+   "定时任务"
+  ],
+  "version": "v1.0.1",
+  "updatedAt": "2026-12-25T01:07:27Z",
+  "description": "汇总 OpenAI / One API / New API 风格账户的余额，面板显示各账户余额与更新时间，余额跌破阈值时通知。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/api-balance-overview"
+ },
+ {
   "name": "网络IP信息",
   "slug": "ipinfo-panel",
   "author": "许舟",
@@ -445,36 +1109,6 @@
   "description": "移除虎扑开屏/插屏广告、激励免广告弹窗、信息流广告位；清理「我的」页广告卡、推广九宫格与「评分插眼/播客订阅」入口；删除所有专区顶部运营横幅、新闻流「AI工坊」伪装帖、比赛详情页的「比赛预测/情报/指数/游戏」tab；首页赛程下方游戏运营位（球星卡/皮卡丘）与各频道游戏推广入口（电竞工坊/冠军经理/足球游戏/AI工坊/NBA游戏），并将「主队」调到「数据/积分榜」之前；以及搜索栏「大家都在搜」提示词、搜索页影视榜/游戏榜等榜单（保留「大家都在搜」热词与话题榜）、首页推荐流「AI工坊」游戏帖（如李赔光模拟器）。已剔除对界面无效的会员卡规则。",
   "repositoryUrl": "https://github.com/Masamisuki/Tool",
   "page": "https://son.zhiaon.top/modules/module-36"
- },
- {
-  "name": "懂球帝去广告",
-  "slug": "module-21",
-  "author": "#!category=去广告",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "反追踪"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-23T05:59:29Z",
-  "description": "移除懂球帝开屏广告（plat/v4）、信息流广告（plat/v3）及 anythink 聚合的美团等第三方信息流广告；比赛详情页仅保留「赛况/阵容」tab；拦截第三方广告与统计 SDK。基于抓包分析编写。",
-  "repositoryUrl": "https://github.com/Masamisuki/Tool",
-  "page": "https://son.zhiaon.top/modules/module-21"
- },
- {
-  "name": "自用去开屏广告",
-  "slug": "module-39",
-  "author": "#!category=去广告",
-  "category": "应用净化",
-  "tags": [
-   "去广告",
-   "反追踪"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-23T05:59:29Z",
-  "description": "去除下厨房 App 开屏广告：清空开屏广告接口 ads/bidding_ads，并拦截第三方广告 SDK 请求。",
-  "repositoryUrl": "https://github.com/Masamisuki/Tool",
-  "page": "https://son.zhiaon.top/modules/module-39"
  },
  {
   "name": "🍿️ DualSubs: 🎦 Universal 🔓",
@@ -16604,35 +17238,6 @@
   "page": "https://son.zhiaon.top/modules/funscript"
  },
  {
-  "name": "内存流量Tailscale实时监控",
-  "slug": "memory-traffic",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "v2.2.0",
-  "updatedAt": "2026-12-08T15:28:19Z",
-  "description": "分区显示 Surge 内存与50 MiB参考条、精确运行时长及估算启动时间、非回环接口速率与计数明细；自动识别 Tailscale 策略，展示 IPv4/IPv6、DERP连接统计、出口、TCP/UDP、设备在线/离线/未知及路由/延迟/有单位的最近活动。内置 MCP 只读，无需端口或密钥；进入面板时检查刷新（间隔10秒）。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/memory-traffic"
- },
- {
-  "name": "猫眼票房与影讯",
-  "slug": "maoyan-2",
-  "author": "Minis",
-  "category": "网络工具",
-  "tags": [
-   "面板",
-   "定时任务"
-  ],
-  "version": "v1.0.2",
-  "updatedAt": "2026-12-03T10:38:16Z",
-  "description": "查看实时票房、热映和待映影片；可填写活动名称、开售时间及猫眼购票链接，开启开售前提醒，并从通知直达官方页面。自动下单未接入；auto_ticket仅作默认关闭的状态标记，不会提交订单或支付。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/maoyan-2"
- },
- {
   "name": "Sub-Sync 订阅同步",
   "slug": "sub-sync",
   "author": "Rabbit-Spec",
@@ -16645,22 +17250,6 @@
   "description": "填入机场 Surge 托管链接 (/nodes.list) 与 DoH/Host 模块 (/module.sgmodule)",
   "repositoryUrl": "https://github.com/Rabbit-Spec/Surge",
   "page": "https://son.zhiaon.top/modules/sub-sync"
- },
- {
-  "name": "百度贴吧签到",
-  "slug": "baidu-tieba-checkin",
-  "author": "Minis",
-  "category": "脚本增强",
-  "tags": [
-   "社交",
-   "签到",
-   "定时任务"
-  ],
-  "version": "v1.0.5",
-  "updatedAt": "2026-12-02T00:09:44Z",
-  "description": "百度贴吧每日签到：自动捕获登录 Cookie，按设定时间调度签到，关闭自动签到后仍可手动运行；账号信息仅保存在本机。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/baidu-tieba-checkin"
  },
  {
   "name": "毒奶特供(2026年12月01日更新)",
@@ -16681,21 +17270,6 @@
   "page": "https://son.zhiaon.top/modules/adblock4limbo"
  },
  {
-  "name": "番茄小说去广告",
-  "slug": "fanqie",
-  "author": "许舟",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "重写"
-  ],
-  "version": "v1.27.2",
-  "updatedAt": "2026-12-01T00:56:09Z",
-  "description": "番茄小说去广告：拦截广告素材、广告 SDK 与统计回传域名，保留正文、书架与抖音商城等共享电商链路。番茄存在证书固定，模块以域名与规则集为主，不依赖脚本改写接口。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/fanqie"
- },
- {
   "name": "IP纯净度，AI流媒体解锁",
   "slug": "ip-quality",
   "author": "mickeu",
@@ -16709,581 +17283,6 @@
   "description": "检测指定策略组节点的出口 IP 纯净度（Scamalytics 真实评分+黑名单/代理检测，无 key 降级 ip-api 估算），并检测流媒体与 AI 服务该节点是否能解锁。规则法：模块 RULE-SET 把全部检测域名导向所选策略组。",
   "repositoryUrl": "https://github.com/mickeu/surge",
   "page": "https://son.zhiaon.top/modules/ip-quality"
- },
- {
-  "name": "YouTube 去广告",
-  "slug": "youtube-adblock",
-  "author": "devchristian1337 (Minis 转换)",
-  "category": "广告拦截",
-  "tags": [
-   "视频",
-   "去广告"
-  ],
-  "version": "v1.0.0",
-  "updatedAt": "2026-11-28T01:10:58Z",
-  "description": "拦截 YouTube 播放与信息流接口的广告配置，提供后台播放、字幕目标语言与日志记录开关；依赖当前 YouTube 接口协议与 MITM。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/youtube-adblock"
- },
- {
-  "name": "Trakt 中文与播放器跳转",
-  "slug": "trakt-zh-redirect",
-  "author": "6otho (Minis 转换)",
-  "category": "广告拦截",
-  "tags": [],
-  "version": "v1.0.0",
-  "updatedAt": "2026-11-28T01:10:57Z",
-  "description": "为 Trakt 电影、剧集与单集详情补全简体中文标题和简介，并在简介中添加 Infuse、Forward 与 Rex 搜索跳转链接。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/trakt-zh-redirect"
- },
- {
-  "name": "WeTalk 自动助手",
-  "slug": "wetalk-auto",
-  "author": "6otho (Minis 转换)",
-  "category": "脚本增强",
-  "tags": [
-   "签到",
-   "解锁",
-   "定时任务"
-  ],
-  "version": "v1.0.0",
-  "updatedAt": "2026-11-28T01:10:57Z",
-  "description": "自动抓取账号凭据并按定时执行签到与刷视频奖励；运行后输出每个账号的余额、签到与视频结果，到结算时间推送当日汇总。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/wetalk-auto"
- },
- {
-  "name": "小黑盒签到",
-  "slug": "xiaoheihe-checkin",
-  "author": "6otho (Minis 转换)",
-  "category": "脚本增强",
-  "tags": [
-   "签到",
-   "定时任务"
-  ],
-  "version": "v1.0.0",
-  "updatedAt": "2026-11-28T01:10:57Z",
-  "description": "打开小黑盒App自动获取Cookie与签名参数，按设定时间每日定时发起签到；凭据仅保存在本机，通知内容脱敏。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/xiaoheihe-checkin"
- },
- {
-  "name": "小红书去广告",
-  "slug": "xiaohongshu-adblock",
-  "author": "未注明 (Minis 转换)",
-  "category": "广告拦截",
-  "tags": [
-   "电商",
-   "去广告"
-  ],
-  "version": "v1.0.0",
-  "updatedAt": "2026-11-28T01:10:57Z",
-  "description": "拦截小红书 QUIC 流量，替换惊喜弹窗与信息流推广接口为空响应，清除评论区图片水印，并对搜索、开屏、详情、信息流与水印接口应用净化脚本。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/xiaohongshu-adblock"
- },
- {
-  "name": "黑料不打烊净化",
-  "slug": "heiliao-adblock",
-  "author": "怎么肥事 (Minis 转换)",
-  "category": "应用净化",
-  "tags": [
-   "去广告",
-   "重写"
-  ],
-  "version": "v1.0.0",
-  "updatedAt": "2026-11-28T01:10:56Z",
-  "description": "拦截黑料网各线路的统计与广告域名请求，并覆盖网页请求的 Accept-Encoding 头，避免响应被压缩后无法处理。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/heiliao-adblock"
- },
- {
-  "name": "网络信息 𝕏",
-  "slug": "network-info-2",
-  "author": "6otho / xream (Minis 转换)",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "v1.0.0",
-  "updatedAt": "2026-11-28T01:10:56Z",
-  "description": "查询并展示当前网络信息：直连与落地 IP、运营商与位置、代理策略、SSID 与局域网地址；支持通知推送与 Surge 面板定时刷新显示。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/network-info-2"
- },
- {
-  "name": "PAKO 自用去广告",
-  "slug": "pako-adblock",
-  "author": "未提供（Minis 转换）",
-  "category": "广告拦截",
-  "tags": [
-   "运营商",
-   "去广告",
-   "重写"
-  ],
-  "version": "v1.0.0",
-  "updatedAt": "2026-11-28T01:10:56Z",
-  "description": "拦截插件中列出的开屏广告、广告接口及相关广告资源请求。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/pako-adblock"
- },
- {
-  "name": "Spotify 增强",
-  "slug": "spotify-enhance",
-  "author": "6otho, app2smile, 001ProMax (Minis 转换)",
-  "category": "流媒体",
-  "tags": [
-   "音乐",
-   "去广告",
-   "重写"
-  ],
-  "version": "v1.0.0",
-  "updatedAt": "2026-11-28T01:10:56Z",
-  "description": "移除音频广告并恢复歌手列表正常展示，可选移除底栏创建按钮、关闭 Apple 设备接力；通过百度翻译 API 将非中文歌词汉化。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/spotify-enhance"
- },
- {
-  "name": "AdGuard Safari 扩展解锁",
-  "slug": "adguard-safari-unlock",
-  "author": "chxm1023 (Minis 转换)",
-  "category": "广告拦截",
-  "tags": [
-   "解锁"
-  ],
-  "version": "v1.0.0",
-  "updatedAt": "2026-11-28T01:10:55Z",
-  "description": "修改 AdGuard Safari 扩展收据校验响应，将产品状态设为 ACTIVE 以解锁高级功能",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/adguard-safari-unlock"
- },
- {
-  "name": "Apple 推送代理",
-  "slug": "apple-push-proxy",
-  "author": "未提供（Minis 转换）",
-  "category": "规则分流",
-  "tags": [],
-  "version": "v1.0.0",
-  "updatedAt": "2026-11-28T01:10:55Z",
-  "description": "将 Apple Push 与相关 CDN 域名及 IP 网段流量分流至 Proxy 策略组。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/apple-push-proxy"
- },
- {
-  "name": "GitHub 429 繁中修复",
-  "slug": "github-429-zh-hant",
-  "author": "6otho（Minis 转换）",
-  "category": "广告拦截",
-  "tags": [],
-  "version": "v1.0.0",
-  "updatedAt": "2026-11-28T01:10:55Z",
-  "description": "将 GitHubusercontent 请求的 Accept-Language 覆盖为 zh-Hant。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/github-429-zh-hant"
- },
- {
-  "name": "彩云天气VIP解锁",
-  "slug": "caiyun-weather",
-  "author": "Minis (移植自 6otho/Loon_tool + chxm1023/Rewrite)",
-  "category": "网络工具",
-  "tags": [
-   "去广告",
-   "解锁"
-  ],
-  "version": "v1.0.1",
-  "updatedAt": "2026-11-27T23:43:32Z",
-  "description": "彩云天气净化与会员解锁：拦截广告请求，清空首页活动与推荐位，改写会员接口返回长期 SVIP，为卫星云图与 48 小时预报请求补充鉴权头。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/caiyun-weather"
- },
- {
-  "name": "PingMe 自动助手",
-  "slug": "pingme-auto",
-  "author": "6otho",
-  "category": "脚本增强",
-  "tags": [
-   "签到",
-   "解锁",
-   "定时任务"
-  ],
-  "version": "v1.0.2",
-  "updatedAt": "2026-11-27T11:24:01Z",
-  "description": "自动抓取多个账号凭据并按定时执行签到与视频奖励；运行后输出每个账号的余额、签到与视频结果，到结算时间推送当日汇总。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/pingme-auto"
- },
- {
-  "name": "流媒体解锁",
-  "slug": "streaming",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "视频",
-   "音乐",
-   "面板",
-   "解锁"
-  ],
-  "version": "v1.3.1",
-  "updatedAt": "2026-11-27T05:49:11Z",
-  "description": "流媒体解锁检测：对每个策略组发真实请求，逐平台显示 Netflix、Disney+、YouTube、Prime Video、Spotify、HBO Max、Hulu、Paramount+、Peacock、Viu、Abema、巴哈动画疯、B站港澳台与 ChatGPT、Claude、Gemini 的实际可见地区。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/streaming"
- },
- {
-  "name": "Surge 运行监控",
-  "slug": "surge-runtime",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "v1.2.1",
-  "updatedAt": "2026-11-27T05:49:11Z",
-  "description": "Surge 运行监控卡片：显示运行时长、启动时间、配置重载、物理内存、采样峰值与活动连接；20 秒内连点两次刷新才会重启引擎。需 Surge iOS 6 以上并开启 http-api-mcp。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/surge-runtime"
- },
- {
-  "name": "淘宝去广告",
-  "slug": "taobao",
-  "author": "Minis",
-  "category": "广告拦截",
-  "tags": [
-   "电商",
-   "去广告"
-  ],
-  "version": "v1.0.1",
-  "updatedAt": "2026-11-27T05:49:11Z",
-  "description": "淘宝开屏净化：仅处理开屏接口中明确标记的广告容器，关闭开屏控制字段并清空广告素材地址；商品、搜索、购物车、订单与支付数据原样保留。需开启脚本与 MITM 并信任 Surge CA。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/taobao"
- },
- {
-  "name": "TestFlight 多链接名额监控",
-  "slug": "tf-monitor",
-  "author": "zhiaon",
-  "category": "Apple 服务",
-  "tags": [
-   "定时任务"
-  ],
-  "version": "v1.0.2",
-  "updatedAt": "2026-11-27T05:49:11Z",
-  "description": "TestFlight 名额监控：按分钟步进检查多个公开 TF 链接，名额重新开放或状态变化时通知；多链接独立去重，不强制唤醒，不自动报名。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/tf-monitor"
- },
- {
-  "name": "七猫小说去广告",
-  "slug": "qimao",
-  "author": "许舟",
-  "category": "广告拦截",
-  "tags": [
-   "电商",
-   "去广告",
-   "解锁",
-   "重写"
-  ],
-  "version": "v1.1.6",
-  "updatedAt": "2026-11-27T05:49:10Z",
-  "description": "七猫小说去广告：拦截广告 SDK、广告素材与统计回传域名，保留正文与书籍数据。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/qimao"
- },
- {
-  "name": "拼多多去广告",
-  "slug": "pinduoduo-2",
-  "author": "许舟",
-  "category": "广告拦截",
-  "tags": [
-   "电商",
-   "去广告"
-  ],
-  "version": "v1.0.1",
-  "updatedAt": "2026-11-27T05:49:10Z",
-  "description": "拼多多去广告：过滤首页接口中明确标记的推广商品，开屏接口返回已观察到的空结果；未知结构与全广告页原样放行。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/pinduoduo-2"
- },
- {
-  "name": "今日入账",
-  "slug": "salary-widget",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "v1.3.1",
-  "updatedAt": "2026-11-27T05:49:10Z",
-  "description": "今日入账面板：显示今日收入、预计总额、计薪工时、工作进度、两段用餐休息与下班倒计时，以及本月累计与含本班合计；纯本地计算，每 60 秒刷新。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/salary-widget"
- },
- {
-  "name": "版本更新雷达",
-  "slug": "release-radar",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板",
-   "定时任务"
-  ],
-  "version": "v1.0.1",
-  "updatedAt": "2026-11-27T05:49:10Z",
-  "description": "版本更新雷达：监测指定 GitHub 仓库的 Release，首次静默建立基线，之后出现新版本才通知并在面板列出。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/release-radar"
- },
- {
-  "name": "RSS订阅",
-  "slug": "rss-reader",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板",
-   "定时任务"
-  ],
-  "version": "v1.0.1",
-  "updatedAt": "2026-11-27T05:49:10Z",
-  "description": "RSS 订阅面板：订阅 RSS 与 Atom 源并列出最新条目，首次只建立基线，之后出现新内容才通知。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/rss-reader"
- },
- {
-  "name": "网络IP信息",
-  "slug": "ipinfo",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "v1.2.1",
-  "updatedAt": "2026-11-27T05:49:09Z",
-  "description": "网络 IP 信息面板：显示本机公网 IP，以及各策略组的真实入口 IP 与节点落地 IP、位置与运营商；兜底组常驻不受参数影响，首行显示 Wi-Fi 名。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/ipinfo"
- },
- {
-  "name": "机场流量",
-  "slug": "jichang",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "v1.1.1",
-  "updatedAt": "2026-11-27T05:49:09Z",
-  "description": "机场流量面板：填写机场名、订阅链接与每月重置日，显示各机场已用与剩余流量；不用的组留空即可。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/jichang"
- },
- {
-  "name": "IP纯净度",
-  "slug": "ippurity",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "v1.1.1",
-  "updatedAt": "2026-11-27T05:49:09Z",
-  "description": "出口风险面板：显示 IP、位置、ASN、风险分与 VPN/代理/Tor/机房标签，可点击刷新，每 30 分钟自动刷新。风险分不是纯净度百分比，未匹配不代表安全。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/ippurity"
- },
- {
-  "name": "iKuuu 每日签到",
-  "slug": "ikuuu",
-  "author": "Yjwj205 / 许舟（Surge 移植）",
-  "category": "脚本增强",
-  "tags": [
-   "签到",
-   "定时任务"
-  ],
-  "version": "v1.3.1",
-  "updatedAt": "2026-11-27T05:49:08Z",
-  "description": "iKuuu 每日签到：按设定时间签到，另有每 10 分钟本地补签检查；Cookie 失效时等待重新登录，当天成功后不重复提交，可选通知服务器回执与剩余流量。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/ikuuu"
- },
- {
-  "name": "红果短剧去广告",
-  "slug": "hongguo",
-  "author": "许舟",
-  "category": "广告拦截",
-  "tags": [
-   "签到",
-   "去广告",
-   "DNS",
-   "重写"
-  ],
-  "version": "v1.4.1",
-  "updatedAt": "2026-11-27T05:49:08Z",
-  "description": "红果短剧去广告：域名与广告 SDK 规则，并对正常业务域内的 /api/ad/ 请求返回空 JSON。接口内下发的广告需该响应改写才能拦截，需开启 MITM；若遇证书固定导致异常可停用本模块。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/hongguo"
- },
- {
-  "name": "出门天气卡",
-  "slug": "going-out-weather",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板",
-   "定时任务"
-  ],
-  "version": "v1.1.1",
-  "updatedAt": "2026-11-27T05:49:08Z",
-  "description": "出门天气卡：显示当前天气与体感、今日高低温、降水概率与雨量、湿度风力、紫外线、空气质量、日出日落、气压能见度阵风及未来 6 小时逐时预报，并给出雨伞、穿衣、运动、体感四项出门指数；每天 07:30 推送摘要。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/going-out-weather"
- },
- {
-  "name": "汇率显示面板",
-  "slug": "exchange-rates",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "v1.1.1",
-  "updatedAt": "2026-11-27T05:49:08Z",
-  "description": "汇率面板：显示 1 单位外币等于多少基准货币，小面值币种自动按 100 或 1000 单位显示，并标注数据更新时间。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/exchange-rates"
- },
- {
-  "name": "DNS 清理缓存",
-  "slug": "dnsrefresh",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板",
-   "DNS"
-  ],
-  "version": "v1.0.1",
-  "updatedAt": "2026-11-27T05:49:07Z",
-  "description": "一键刷新 Surge DNS 缓存：卡片显示缓存条目数与上次刷新时间，点击后执行刷新并回读条目数核对，成功、未生效或失败都如实显示。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/dnsrefresh"
- },
- {
-  "name": "双出口 IP 面板",
-  "slug": "dual-ip",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "v1.1.1",
-  "updatedAt": "2026-11-27T05:49:07Z",
-  "description": "双出口面板：分别显示两路出口的 IP、IPv4/IPv6、国家省市、运营商、ASN、时区与每路查询耗时，右上角可立即刷新。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/dual-ip"
- },
- {
-  "name": "追更提醒",
-  "slug": "episode-watch",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板",
-   "解锁",
-   "定时任务"
-  ],
-  "version": "v1.4.1",
-  "updatedAt": "2026-11-27T05:49:07Z",
-  "description": "追更提醒：从 360 影视、优酷、腾讯视频搜索中文剧，Bangumi 与 TVmaze 补充信息，仅匹配精确的正片更新标记，首次静默、跨源去重后通知。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/episode-watch"
- },
- {
-  "name": "地震速报（中国地震台网）",
-  "slug": "earthquake-alert",
-  "author": "Minis",
-  "category": "网络工具",
-  "tags": [
-   "面板",
-   "定时任务"
-  ],
-  "version": "v1.2.2",
-  "updatedAt": "2026-11-27T05:49:07Z",
-  "description": "中国地震台网速报提醒：按手动填写的位置与半径筛选地震事件，为新事件发送带系统声音的通知。这是震后速报，不是震前预警；脚本不能读取手机 GPS。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/earthquake-alert"
- },
- {
-  "name": "App Store降价提醒",
-  "slug": "appstore-price-alert",
-  "author": "许舟",
-  "category": "Apple 服务",
-  "tags": [
-   "面板",
-   "定时任务"
-  ],
-  "version": "v1.0.1",
-  "updatedAt": "2026-11-27T05:49:06Z",
-  "description": "监测指定应用在指定地区的 App Store 本体价格：首次静默建立基线，之后降价才通知，面板显示当前价格与更新时间。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/appstore-price-alert"
- },
- {
-  "name": "CF IP 优选工具",
-  "slug": "cf-ip-optimizer",
-  "author": "zhiaon",
-  "category": "网络工具",
-  "tags": [
-   "面板",
-   "DNS"
-  ],
-  "version": "v3.7.3",
-  "updatedAt": "2026-11-27T05:49:06Z",
-  "description": "Cloudflare 官方 IP 段优选：以 DIRECT 直连测速，扫描期间仅 speed.cloudflare.com 走固定地址并直连，结束后恢复；结果在网页工作台查看与调整。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/cf-ip-optimizer"
- },
- {
-  "name": "酷安去广告",
-  "slug": "coolapk-3",
-  "author": "zhiaon",
-  "category": "广告拦截",
-  "tags": [
-   "去广告"
-  ],
-  "version": "v1.0.1",
-  "updatedAt": "2026-11-27T05:49:06Z",
-  "description": "清理酷安三个列表接口中明确标记为 sponsorCard 的推广卡片；普通推荐、热帖与未知结构原样放行，全广告页为避免分页异常保留原响应。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/coolapk-3"
- },
- {
-  "name": "API余额总览",
-  "slug": "api-balance-overview",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板",
-   "定时任务"
-  ],
-  "version": "v1.0.1",
-  "updatedAt": "2026-11-27T05:49:05Z",
-  "description": "汇总 OpenAI / One API / New API 风格账户的余额，面板显示各账户余额与更新时间，余额跌破阈值时通知。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/api-balance-overview"
- },
- {
-  "name": "Surge域名规则采集器",
-  "slug": "domaincollector",
-  "author": "zhiaon",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "v0.1.1",
-  "updatedAt": "2026-11-27T05:49:05Z",
-  "description": "本地采集命中域名并生成分流规则候选：按 60 秒合并同一域名的命中次数，提供管理页面查看与导出。无需 MITM；无法覆盖 IP 直连、预匹配或更早终结的规则，采集规则需放在普通规则最前，不会自动写入配置。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/domaincollector"
  },
  {
   "name": "PingMe 签到整合版",
