@@ -1,5 +1,67 @@
 [
  {
+  "name": "Hey小蚕霸王餐！",
+  "slug": "xiaocanpure",
+  "author": "Hey-sayiwanna",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "解锁",
+   "反追踪"
+  ],
+  "version": "13",
+  "updatedAt": "2026-12-25T17:02:01Z",
+  "description": "支持小蚕霸王餐 3.23.8。修复：打开时先闪一下「未登录」再恢复；精简启动脚本，打开更快。自定义：模块参数「去掉首页金刚区」「金刚区保留」。",
+  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+  "page": "https://son.zhiaon.top/modules/xiaocanpure"
+ },
+ {
+  "name": "Hey高德地图！",
+  "slug": "amappure",
+  "author": "Hey-sayiwanna",
+  "category": "广告拦截",
+  "tags": [
+   "出行",
+   "地图导航",
+   "签到",
+   "去广告",
+   "DNS"
+  ],
+  "version": "6",
+  "updatedAt": "2026-12-25T17:02:00Z",
+  "description": "支持高德地图 17.06.0。修复：Loon 上部分页面内容可能加载失败。",
+  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+  "page": "https://son.zhiaon.top/modules/amappure"
+ },
+ {
+  "name": "Hey闲鱼！",
+  "slug": "xianyupure",
+  "author": "Hey-sayiwanna",
+  "category": "广告拦截",
+  "tags": [
+   "去广告"
+  ],
+  "version": "8",
+  "updatedAt": "2026-12-25T17:02:00Z",
+  "description": "支持闲鱼 7.29.60。修复：QuanX 打不开「去广告设置」，Loon 设置页可能空白。自定义：我的 → 去广告设置。",
+  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+  "page": "https://son.zhiaon.top/modules/xianyupure"
+ },
+ {
+  "name": "Twitter最高畫質",
+  "slug": "twitter-3",
+  "author": "综合优化版 v1.0",
+  "category": "规则分流",
+  "tags": [
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-25T16:01:50Z",
+  "description": "图片自动最高画质+视频播放优化+连接加速，适配國際互聯策略组",
+  "repositoryUrl": "https://github.com/ConsHorGod/Surge",
+  "page": "https://son.zhiaon.top/modules/twitter-3"
+ },
+ {
   "name": "小红书去广告",
   "slug": "xiaohongshu-adblock",
   "author": "zhiaon",
@@ -1721,22 +1783,6 @@
   "page": "https://son.zhiaon.top/modules/localdeviceloopback"
  },
  {
-  "name": "Hey小蚕霸王餐！",
-  "slug": "xiaocanpure",
-  "author": "Hey-sayiwanna",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "解锁",
-   "反追踪"
-  ],
-  "version": "12",
-  "updatedAt": "2026-12-19T18:01:50Z",
-  "description": "支持小蚕霸王餐 3.23.8。修复：放行开屏聚合初始化消除广告拦截器引发的早撤幕布掉登录与 0.2 秒切游客，修正日志空串导致倍孜闪退并切回 jsc 引擎。自定义：模块参数「去掉首页金刚区」「金刚区保留」。",
-  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
-  "page": "https://son.zhiaon.top/modules/xiaocanpure"
- },
- {
   "name": "拼多多打卡（自动获取 CK）",
   "slug": "module-38",
   "author": "TG@ZenMoFiShi（QX 原版）/ mickeu（Surge 移植）",
@@ -1845,20 +1891,6 @@
   "description": "签到、积分和任务页检查。只访问商家返回的官方网页，不代报浏览完成。首次使用请开启 capture，进入锅圈小程序的会员或任务中心。",
   "repositoryUrl": "https://github.com/Patato-H/rules",
   "page": "https://son.zhiaon.top/modules/guoquan"
- },
- {
-  "name": "Hey闲鱼！",
-  "slug": "xianyupure",
-  "author": "Hey-sayiwanna",
-  "category": "广告拦截",
-  "tags": [
-   "去广告"
-  ],
-  "version": "7",
-  "updatedAt": "2026-12-19T11:01:47Z",
-  "description": "支持闲鱼 7.29.60。优化：撤除全部大网段拦截以恢复全机图片刷新与启动速度，仅精准拦截抓包实锤的单点裸 IP 与 AMDC 调度。自定义：我的 → 去广告设置。",
-  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
-  "page": "https://son.zhiaon.top/modules/xianyupure"
  },
  {
   "name": "Hey淘宝Global！",
@@ -6309,20 +6341,6 @@
   "page": "https://son.zhiaon.top/modules/telegram-7"
  },
  {
-  "name": "Twitter最高畫質",
-  "slug": "twitter-3",
-  "author": "综合优化版 v1.0",
-  "category": "规则分流",
-  "tags": [
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T06:42:00Z",
-  "description": "图片自动最高画质+视频播放优化+连接加速，适配推特社交策略组",
-  "repositoryUrl": "https://github.com/ConsHorGod/Surge",
-  "page": "https://son.zhiaon.top/modules/twitter-3"
- },
- {
   "name": "Hey苹果直连！",
   "slug": "appledirect",
   "author": "Hey-sayiwanna",
@@ -6448,24 +6466,6 @@
   "description": "支持微博 16.12.0、微博轻享版 7.2.9。主要功能：去除开屏广告及点赞领钱等各类弹窗广告，去信息流、评论区广告，封掉任务中心，精简首页和我的页面。自定义：模块参数（隐藏顶栏推荐、屏蔽投票微博、精简评论区等）；轻享版另在「我 → 设置 → 极简模式」。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/weibopure"
- },
- {
-  "name": "Hey高德地图！",
-  "slug": "amappure",
-  "author": "Hey-sayiwanna",
-  "category": "广告拦截",
-  "tags": [
-   "出行",
-   "地图导航",
-   "签到",
-   "去广告",
-   "DNS"
-  ],
-  "version": "4",
-  "updatedAt": "2026-12-13T12:25:58Z",
-  "description": "支持高德地图 17.06.0。主要功能：去除开屏广告及各类弹窗广告，精简首页、打车页和我的页面；探索页和导航、打车等正常功能不动。",
-  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
-  "page": "https://son.zhiaon.top/modules/amappure"
  },
  {
   "name": "掌上京彩",
