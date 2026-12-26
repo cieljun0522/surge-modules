@@ -1,14 +1,14 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1869 个模块，最后同步：2026-12-26 05:55 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1868 个模块，最后同步：2026-12-26 13:07 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
+| [Hey小蚕霸王餐！](https://son.zhiaon.top/modules/xiaocanpure) | Hey-sayiwanna | 广告拦截 | 16 | 2026-12-26 |
 | [Hey闲鱼！](https://son.zhiaon.top/modules/xianyupure) | Hey-sayiwanna | 广告拦截 | 9 | 2026-12-26 |
-| [Hey小蚕霸王餐！](https://son.zhiaon.top/modules/xiaocanpure) | Hey-sayiwanna | 广告拦截 | 13 | 2026-12-25 |
 | [Hey高德地图！](https://son.zhiaon.top/modules/amappure) | Hey-sayiwanna | 广告拦截 | 6 | 2026-12-25 |
 | [Twitter最高畫質](https://son.zhiaon.top/modules/twitter-3) | 综合优化版 v1.0 | 规则分流 | 1.0.0 | 2026-12-25 |
 | [小红书去广告](https://son.zhiaon.top/modules/xiaohongshu-adblock) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
@@ -58,12 +58,12 @@
 | [API余额总览](https://son.zhiaon.top/modules/api-balance-overview) | zhiaon | 网络工具 | v1.0.1 | 2026-12-25 |
 | [网络IP信息](https://son.zhiaon.top/modules/ipinfo-panel) | 许舟 | 网络工具 | v1.2.1 | 2026-12-24 |
 
-## 广告拦截（1263）
+## 广告拦截（1262）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [Hey小蚕霸王餐！](https://son.zhiaon.top/modules/xiaocanpure) | Hey-sayiwanna | 16 | 2026-12-26 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Hey闲鱼！](https://son.zhiaon.top/modules/xianyupure) | Hey-sayiwanna | 9 | 2026-12-26 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
-| [Hey小蚕霸王餐！](https://son.zhiaon.top/modules/xiaocanpure) | Hey-sayiwanna | 13 | 2026-12-25 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Hey高德地图！](https://son.zhiaon.top/modules/amappure) | Hey-sayiwanna | 6 | 2026-12-25 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [小红书去广告](https://son.zhiaon.top/modules/xiaohongshu-adblock) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [YouTube 去广告](https://son.zhiaon.top/modules/youtube-adblock) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
@@ -1303,7 +1303,6 @@
 | [Q-Search](https://son.zhiaon.top/modules/q-search) | funnyzak | 1.0.0 | 2026-11-10 | [仓库](https://github.com/funnyzak/network-rules) |
 | [TaoBao Price](https://son.zhiaon.top/modules/tb-price) | funnyzak | 1.0.0 | 2026-11-10 | [仓库](https://github.com/funnyzak/network-rules) |
 | [VidHub替换user-agent](https://son.zhiaon.top/modules/vidhub-user-agent) | anyehttp | 1.0.0 | 2026-11-10 | [仓库](https://github.com/anyehttp/quantumult-x) |
-| [Block Advertising Plus](https://son.zhiaon.top/modules/advertisingplus) | blankmagic | 1.0.0 | 2026-11-10 | [仓库](https://github.com/blankmagic/Surge) |
 | [Wikiwand](https://son.zhiaon.top/modules/wikiwand) | blankmagic | 1.0.0 | 2026-11-10 | [仓库](https://github.com/blankmagic/Surge) |
 | [Wi-Fi Assist](https://son.zhiaon.top/modules/wifi-assist) | blankmagic | 1.0.0 | 2026-11-10 | [仓库](https://github.com/blankmagic/Surge) |
 | [历史价格](https://son.zhiaon.top/modules/historyprice) | deezertidal | 1.0.0 | 2026-11-10 | [仓库](https://github.com/deezertidal/shadowrocket-rules) |

@@ -1,5 +1,21 @@
 [
  {
+  "name": "Hey小蚕霸王餐！",
+  "slug": "xiaocanpure",
+  "author": "Hey-sayiwanna",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "解锁",
+   "反追踪"
+  ],
+  "version": "16",
+  "updatedAt": "2026-12-26T08:01:54Z",
+  "description": "支持小蚕霸王餐 3.23.8。修复：点进「购物返利」再离开后，底栏图标消失。自定义：模块参数「去掉首页金刚区」「金刚区保留」。",
+  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+  "page": "https://son.zhiaon.top/modules/xiaocanpure"
+ },
+ {
   "name": "Hey闲鱼！",
   "slug": "xianyupure",
   "author": "Hey-sayiwanna",
@@ -12,22 +28,6 @@
   "description": "支持闲鱼 7.29.60。修复：「去广告设置」可能命中私有协议或 302 缓存导致跳 404 打不开。自定义：我的 → 去广告设置。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/xianyupure"
- },
- {
-  "name": "Hey小蚕霸王餐！",
-  "slug": "xiaocanpure",
-  "author": "Hey-sayiwanna",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "解锁",
-   "反追踪"
-  ],
-  "version": "13",
-  "updatedAt": "2026-12-25T17:02:01Z",
-  "description": "支持小蚕霸王餐 3.23.8。修复：打开时先闪一下「未登录」再恢复；精简启动脚本，打开更快。自定义：模块参数「去掉首页金刚区」「金刚区保留」。",
-  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
-  "page": "https://son.zhiaon.top/modules/xiaocanpure"
  },
  {
   "name": "Hey高德地图！",
@@ -26251,24 +26251,6 @@
   "description": "Flush DNS：引用 1 个脚本。",
   "repositoryUrl": "https://github.com/Rabbit-Spec/Surge",
   "page": "https://son.zhiaon.top/modules/flush-dns"
- },
- {
-  "name": "Block Advertising Plus",
-  "slug": "advertisingplus",
-  "author": "blankmagic",
-  "category": "广告拦截",
-  "tags": [
-   "电商",
-   "视频",
-   "社交",
-   "出行",
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-10T08:17:08Z",
-  "description": "Block Advertising with scripts for Surge iOS",
-  "repositoryUrl": "https://github.com/blankmagic/Surge",
-  "page": "https://son.zhiaon.top/modules/advertisingplus"
  },
  {
   "name": "Wikiwand",
