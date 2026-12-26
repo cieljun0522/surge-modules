@@ -1,5 +1,19 @@
 [
  {
+  "name": "Hey闲鱼！",
+  "slug": "xianyupure",
+  "author": "Hey-sayiwanna",
+  "category": "广告拦截",
+  "tags": [
+   "去广告"
+  ],
+  "version": "9",
+  "updatedAt": "2026-12-26T02:02:00Z",
+  "description": "支持闲鱼 7.29.60。修复：「去广告设置」可能命中私有协议或 302 缓存导致跳 404 打不开。自定义：我的 → 去广告设置。",
+  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+  "page": "https://son.zhiaon.top/modules/xianyupure"
+ },
+ {
   "name": "Hey小蚕霸王餐！",
   "slug": "xiaocanpure",
   "author": "Hey-sayiwanna",
@@ -32,20 +46,6 @@
   "description": "支持高德地图 17.06.0。修复：Loon 上部分页面内容可能加载失败。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/amappure"
- },
- {
-  "name": "Hey闲鱼！",
-  "slug": "xianyupure",
-  "author": "Hey-sayiwanna",
-  "category": "广告拦截",
-  "tags": [
-   "去广告"
-  ],
-  "version": "8",
-  "updatedAt": "2026-12-25T17:02:00Z",
-  "description": "支持闲鱼 7.29.60。修复：QuanX 打不开「去广告设置」，Loon 设置页可能空白。自定义：我的 → 去广告设置。",
-  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
-  "page": "https://son.zhiaon.top/modules/xianyupure"
  },
  {
   "name": "Twitter最高畫質",
