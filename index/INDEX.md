@@ -1,15 +1,19 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1868 个模块，最后同步：2026-12-26 13:07 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1868 个模块，最后同步：2026-12-26 21:51 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
-| [Hey小蚕霸王餐！](https://son.zhiaon.top/modules/xiaocanpure) | Hey-sayiwanna | 广告拦截 | 16 | 2026-12-26 |
-| [Hey闲鱼！](https://son.zhiaon.top/modules/xianyupure) | Hey-sayiwanna | 广告拦截 | 9 | 2026-12-26 |
-| [Hey高德地图！](https://son.zhiaon.top/modules/amappure) | Hey-sayiwanna | 广告拦截 | 6 | 2026-12-25 |
+| [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-26 |
+| [DNS映射分流](https://son.zhiaon.top/modules/dns-4) | ConsHorGod | 网络工具 | 1.0.0 | 2026-12-26 |
+| [Hey闲鱼！](https://son.zhiaon.top/modules/xianyupure) | Hey-sayiwanna | 广告拦截 | 10 | 2026-12-26 |
+| [Hey高德地图！](https://son.zhiaon.top/modules/amappure) | Hey-sayiwanna | 广告拦截 | 7 | 2026-12-26 |
+| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 广告拦截 | 1.0.0 | 2026-12-26 |
+| [Hey小蚕霸王餐！](https://son.zhiaon.top/modules/xiaocanpure) | Hey-sayiwanna | 广告拦截 | 17 | 2026-12-26 |
+| [Hey公考雷达！](https://son.zhiaon.top/modules/gongkaoleidapure) | Hey-sayiwanna | 广告拦截 | 6 | 2026-12-26 |
 | [Twitter最高畫質](https://son.zhiaon.top/modules/twitter-3) | 综合优化版 v1.0 | 规则分流 | 1.0.0 | 2026-12-25 |
 | [小红书去广告](https://son.zhiaon.top/modules/xiaohongshu-adblock) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
 | [YouTube 去广告](https://son.zhiaon.top/modules/youtube-adblock) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
@@ -35,7 +39,6 @@
 | [AdGuard Safari 扩展解锁](https://son.zhiaon.top/modules/adguard-safari-unlock) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
 | [Surge域名规则采集器](https://son.zhiaon.top/modules/domaincollector) | zhiaon | 网络工具 | v0.1.1 | 2026-12-25 |
 | [虎牙开屏广告屏蔽](https://son.zhiaon.top/modules/huya-splash-adblock) | Muse | 应用净化 | 1.0.0 | 2026-12-25 |
-| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 广告拦截 | 1.0.0 | 2026-12-25 |
 | [Surge 运行监控](https://son.zhiaon.top/modules/surge-runtime) | zhiaon | 网络工具 | v1.2.1 | 2026-12-25 |
 | [流媒体解锁](https://son.zhiaon.top/modules/streaming) | zhiaon | 网络工具 | v1.3.1 | 2026-12-25 |
 | [今日入账](https://son.zhiaon.top/modules/salary-widget) | zhiaon | 网络工具 | v1.3.1 | 2026-12-25 |
@@ -54,17 +57,17 @@
 | [双出口 IP 面板](https://son.zhiaon.top/modules/dual-ip) | zhiaon | 网络工具 | v1.1.1 | 2026-12-25 |
 | [追更提醒](https://son.zhiaon.top/modules/episode-watch) | zhiaon | 网络工具 | v1.4.1 | 2026-12-25 |
 | [DNS 清理缓存](https://son.zhiaon.top/modules/dnsrefresh) | zhiaon | 网络工具 | v1.0.1 | 2026-12-25 |
-| [App Store降价提醒](https://son.zhiaon.top/modules/appstore-price-alert) | zhiaon | Apple 服务 | v1.0.1 | 2026-12-25 |
-| [API余额总览](https://son.zhiaon.top/modules/api-balance-overview) | zhiaon | 网络工具 | v1.0.1 | 2026-12-25 |
-| [网络IP信息](https://son.zhiaon.top/modules/ipinfo-panel) | 许舟 | 网络工具 | v1.2.1 | 2026-12-24 |
 
-## 广告拦截（1262）
+## 广告拦截（1261）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
-| [Hey小蚕霸王餐！](https://son.zhiaon.top/modules/xiaocanpure) | Hey-sayiwanna | 16 | 2026-12-26 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
-| [Hey闲鱼！](https://son.zhiaon.top/modules/xianyupure) | Hey-sayiwanna | 9 | 2026-12-26 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
-| [Hey高德地图！](https://son.zhiaon.top/modules/amappure) | Hey-sayiwanna | 6 | 2026-12-25 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
+| [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 1.0.0 | 2026-12-26 | [仓库](https://github.com/Servant9527/Surge) |
+| [Hey闲鱼！](https://son.zhiaon.top/modules/xianyupure) | Hey-sayiwanna | 10 | 2026-12-26 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
+| [Hey高德地图！](https://son.zhiaon.top/modules/amappure) | Hey-sayiwanna | 7 | 2026-12-26 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
+| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 1.0.0 | 2026-12-26 | [仓库](https://github.com/Masamisuki/Tool) |
+| [Hey小蚕霸王餐！](https://son.zhiaon.top/modules/xiaocanpure) | Hey-sayiwanna | 17 | 2026-12-26 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
+| [Hey公考雷达！](https://son.zhiaon.top/modules/gongkaoleidapure) | Hey-sayiwanna | 6 | 2026-12-26 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [小红书去广告](https://son.zhiaon.top/modules/xiaohongshu-adblock) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [YouTube 去广告](https://son.zhiaon.top/modules/youtube-adblock) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [Trakt 中文与播放器跳转](https://son.zhiaon.top/modules/trakt-zh-redirect) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
@@ -73,14 +76,12 @@
 | [GitHub 429 繁中修复](https://son.zhiaon.top/modules/github-429-zh-hant) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [酷安去广告](https://son.zhiaon.top/modules/coolapk-3) | zhiaon | v1.0.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [AdGuard Safari 扩展解锁](https://son.zhiaon.top/modules/adguard-safari-unlock) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
-| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 1.0.0 | 2026-12-25 | [仓库](https://github.com/Masamisuki/Tool) |
 | [七猫小说去广告](https://son.zhiaon.top/modules/qimao) | zhiaon | v1.1.6 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [拼多多去广告](https://son.zhiaon.top/modules/pinduoduo-2) | zhiaon | v1.0.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [红果短剧去广告](https://son.zhiaon.top/modules/hongguo) | zhiaon | v1.4.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [番茄小说去广告](https://son.zhiaon.top/modules/fanqie) | zhiaon | v1.27.2 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [百度贴吧去广告](https://son.zhiaon.top/modules/module-33) | Kefat | 1.0.0 | 2026-12-24 | [仓库](https://github.com/Kefat/Scripts) |
 | [Hey News！](https://son.zhiaon.top/modules/applenewsbilingual) | Hey-sayiwanna | 7 | 2026-12-24 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
-| [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
 | [拼多多去广告](https://son.zhiaon.top/modules/pinduoduo-remove-ads) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
 | [网易云音乐去广告](https://son.zhiaon.top/modules/neteasecloudmusic-remove-ads) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
 | [百度贴吧去广告](https://son.zhiaon.top/modules/tieba-6) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
@@ -111,7 +112,6 @@
 | [财新去广告](https://son.zhiaon.top/modules/caixinmedia-remove-ads) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [得物去广告](https://son.zhiaon.top/modules/dewu-remove-ads) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [阿里云盘去广告](https://son.zhiaon.top/modules/aliyundrive-remove-ads) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
-| [哔哩哔哩漫画去广告](https://son.zhiaon.top/modules/bilicomic-remove-ads) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
 | [哔哩哔哩增强 (28c47d9)](https://son.zhiaon.top/modules/bilibili-11) | neeko8 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/neeko8/Surge) |
 | [Reloc Anti-Snapback](https://son.zhiaon.top/modules/reloc-antisnapback) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
 | [Local Device Loopback](https://son.zhiaon.top/modules/localdeviceloopback) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
@@ -364,7 +364,6 @@
 | [ipv6開關模塊](https://son.zhiaon.top/modules/ipv6-2) | ConsHorGod | 1.0.0 | 2026-12-19 | [仓库](https://github.com/ConsHorGod/Surge) |
 | [Telegram优化Pro v2](https://son.zhiaon.top/modules/telegram-7) | ConsHorGod | 1.0.0 | 2026-12-19 | [仓库](https://github.com/ConsHorGod/Surge) |
 | [Hey淘宝闪购！](https://son.zhiaon.top/modules/taobaoflashpure-2) | Hey-sayiwanna | 29 | 2026-12-17 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
-| [Hey公考雷达！](https://son.zhiaon.top/modules/gongkaoleidapure) | Hey-sayiwanna | 1.0.0 | 2026-12-17 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [掌上京彩](https://son.zhiaon.top/modules/zhangshangjingcai) | 奶思 | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [X(Twitter)网页版去广告](https://son.zhiaon.top/modules/xwebads) | 奶思[https://github.com/fmz200] | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [全民生活](https://son.zhiaon.top/modules/quanminshenghuo) | 奶思 | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
@@ -1325,10 +1324,11 @@
 | [SRSS](https://son.zhiaon.top/modules/srss) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 | [URL Rewrite](https://son.zhiaon.top/modules/urlrewrite) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 
-## 网络工具（194）
+## 网络工具（195）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [DNS映射分流](https://son.zhiaon.top/modules/dns-4) | ConsHorGod | 1.0.0 | 2026-12-26 | [仓库](https://github.com/ConsHorGod/Surge) |
 | [网络信息 𝕏](https://son.zhiaon.top/modules/network-info-2) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [猫眼票房与影讯](https://son.zhiaon.top/modules/maoyan-2) | zhiaon | v1.0.2 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [地震速报（中国地震台网）](https://son.zhiaon.top/modules/earthquake-alert) | zhiaon | v1.2.2 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |

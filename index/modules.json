@@ -1,19 +1,34 @@
 [
  {
-  "name": "Hey小蚕霸王餐！",
-  "slug": "xiaocanpure",
-  "author": "Hey-sayiwanna",
+  "name": "哔哩哔哩合集",
+  "slug": "bilibili-10",
+  "author": "Servant9527",
   "category": "广告拦截",
   "tags": [
+   "视频",
    "去广告",
    "解锁",
-   "反追踪"
+   "重写"
   ],
-  "version": "16",
-  "updatedAt": "2026-12-26T08:01:54Z",
-  "description": "支持小蚕霸王餐 3.23.8。修复：点进「购物返利」再离开后，底栏图标消失。自定义：模块参数「去掉首页金刚区」「金刚区保留」。",
-  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
-  "page": "https://son.zhiaon.top/modules/xiaocanpure"
+  "version": "1.0.0",
+  "updatedAt": "2026-12-26T17:01:49Z",
+  "description": "哔哩哔哩合集：1.Biliverse增强（自定义首页标签/顶栏/底栏、分区、我的页面）；2.去广告（开屏/信息流/青少年弹窗，弹幕不拦截）；3.屏蔽PCDN（封PCDN节点与HTTPDNS，只走官方节点改善直播缓冲）。三合一",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/bilibili-10"
+ },
+ {
+  "name": "DNS映射分流",
+  "slug": "dns-4",
+  "author": "ConsHorGod",
+  "category": "网络工具",
+  "tags": [
+   "DNS"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-26T17:01:41Z",
+  "description": "DNS映射分流：模块内容见原始配置。",
+  "repositoryUrl": "https://github.com/ConsHorGod/Surge",
+  "page": "https://son.zhiaon.top/modules/dns-4"
  },
  {
   "name": "Hey闲鱼！",
@@ -23,9 +38,9 @@
   "tags": [
    "去广告"
   ],
-  "version": "9",
-  "updatedAt": "2026-12-26T02:02:00Z",
-  "description": "支持闲鱼 7.29.60。修复：「去广告设置」可能命中私有协议或 302 缓存导致跳 404 打不开。自定义：我的 → 去广告设置。",
+  "version": "10",
+  "updatedAt": "2026-12-26T16:02:01Z",
+  "description": "支持闲鱼 7.29.60。新增：去掉消息页底部「你感兴趣」推荐玩家。自定义：我的 → 去广告设置。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/xianyupure"
  },
@@ -41,11 +56,56 @@
    "去广告",
    "DNS"
   ],
-  "version": "6",
-  "updatedAt": "2026-12-25T17:02:00Z",
-  "description": "支持高德地图 17.06.0。修复：Loon 上部分页面内容可能加载失败。",
+  "version": "7",
+  "updatedAt": "2026-12-26T16:02:00Z",
+  "description": "支持高德地图 17.06.0。新增：去掉「我的」页水豚噜噜这类活动横幅。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/amappure"
+ },
+ {
+  "name": "自用去广告合集",
+  "slug": "module-40",
+  "author": "#!category=去广告",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "反追踪"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-26T14:36:23Z",
+  "description": "去除开屏与信息流广告",
+  "repositoryUrl": "https://github.com/Masamisuki/Tool",
+  "page": "https://son.zhiaon.top/modules/module-40"
+ },
+ {
+  "name": "Hey小蚕霸王餐！",
+  "slug": "xiaocanpure",
+  "author": "Hey-sayiwanna",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "解锁",
+   "反追踪"
+  ],
+  "version": "17",
+  "updatedAt": "2026-12-26T14:36:20Z",
+  "description": "支持小蚕霸王餐 3.23.8。修复：收窄拦截范围，避免影响地铁乘车码等其他 App，补上 QuanX 漏拦的广告图。自定义：模块参数「去掉首页金刚区」「金刚区保留」。",
+  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+  "page": "https://son.zhiaon.top/modules/xiaocanpure"
+ },
+ {
+  "name": "Hey公考雷达！",
+  "slug": "gongkaoleidapure",
+  "author": "Hey-sayiwanna",
+  "category": "广告拦截",
+  "tags": [
+   "去广告"
+  ],
+  "version": "6",
+  "updatedAt": "2026-12-26T14:02:12Z",
+  "description": "支持公考雷达 6.8.0.1。优化：修复无参数请求与接口小版本升级漏匹配，补充主域名直连提速，并清理超期旧脚本。",
+  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+  "page": "https://son.zhiaon.top/modules/gongkaoleidapure"
  },
  {
   "name": "Twitter最高畫質",
@@ -410,21 +470,6 @@
   "description": "基于 2026-12-25 虎牙(kiwi)启动抓包:拦截广点通(GDT/AMS)与穿山甲(Pangle)开屏广告的素材、配置与上报请求。REJECT 快速失败,避免开屏等超时。",
   "repositoryUrl": "https://github.com/neeko8/Surge",
   "page": "https://son.zhiaon.top/modules/huya-splash-adblock"
- },
- {
-  "name": "自用去广告合集",
-  "slug": "module-40",
-  "author": "#!category=去广告",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "反追踪"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-25T02:01:56Z",
-  "description": "去除开屏与信息流广告",
-  "repositoryUrl": "https://github.com/Masamisuki/Tool",
-  "page": "https://son.zhiaon.top/modules/module-40"
  },
  {
   "name": "Surge 运行监控",
@@ -798,23 +843,6 @@
   "description": "支持 Apple News（iOS / iPadOS / macOS，含普通新闻稿与 News+ 杂志）。修复：大图不再触发「响应超过上限」警告。自定义：模块参数（繁体中文、翻译引擎、出口策略、译文样式、脚本引擎）。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/applenewsbilingual"
- },
- {
-  "name": "哔哩哔哩合集",
-  "slug": "bilibili-10",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [
-   "视频",
-   "去广告",
-   "解锁",
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-23T15:02:21Z",
-  "description": "哔哩哔哩合集：1.Biliverse增强（自定义首页标签/顶栏/底栏、分区、我的页面）；2.去广告（开屏/信息流/青少年弹窗/空降助手跳广告）；3.屏蔽PCDN（封PCDN节点与HTTPDNS，只走官方节点改善直播缓冲）。三合一（2026-12-23 13:39 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/bilibili-10"
  },
  {
   "name": "拼多多去广告",
@@ -1557,21 +1585,6 @@
   "description": "移除首页广告横幅、弹窗和顶部奖励。（2026-12-16 09:48:23 更新）（2026-12-21 13:12 更新）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/aliyundrive-remove-ads"
- },
- {
-  "name": "哔哩哔哩漫画去广告",
-  "slug": "bilicomic-remove-ads",
-  "author": "Servant9527",
-  "category": "广告拦截",
-  "tags": [
-   "视频",
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-21T13:04:26Z",
-  "description": "移除开屏广告、应用内悬浮窗、各类横幅广告、你可能喜欢、小说推荐、首页弹窗，精简首页标签、底栏活动按钮和我的页面。（2026-12-16 09:48:23 更新）（2026-12-21 13:12 更新）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/bilicomic-remove-ads"
  },
  {
   "name": "𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢",
@@ -6388,20 +6401,6 @@
   "description": "支持淘宝闪购（饿了么）12.11.68。主要功能：去除开屏广告及各类弹窗广告，精简首页、搜索页、订单页、爆品团和我的页面；淘宝里的「闪购」频道同样生效，并在顶部加「搜索」入口。自定义：淘宝闪购「我的 → 更多功能 / 全部功能 → 去广告设置」；淘宝里是「闪购 → 我的闪购 → 全部功能 → 去广告设置」。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/taobaoflashpure-2"
- },
- {
-  "name": "Hey公考雷达！",
-  "slug": "gongkaoleidapure",
-  "author": "Hey-sayiwanna",
-  "category": "广告拦截",
-  "tags": [
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-17T10:01:34Z",
-  "description": "支持公考雷达 6.8.0。主要功能：去除开屏、弹窗、右下角浮窗、我的页省考横条广告及底栏中间活动入口，去掉首页、国央企和我的页面图标角标，去除消息页底部推荐公告及新考试提醒红点；精选考试、首页推荐公告和我的页板块布局不动。",
-  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
-  "page": "https://son.zhiaon.top/modules/gongkaoleidapure"
  },
  {
   "name": "Hey拼多多！",
