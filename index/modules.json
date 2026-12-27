@@ -1,5 +1,209 @@
 [
  {
+  "name": "掌上京彩",
+  "slug": "zhangshangjingcai",
+  "author": "奶思",
+  "category": "广告拦截",
+  "tags": [
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T09:44:23Z",
+  "description": "掌上京彩：重写请求与响应，覆盖 cdn-xyk-app.bankofbeijing.com.cn。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/zhangshangjingcai"
+ },
+ {
+  "name": "下厨房",
+  "slug": "xiachufang",
+  "author": "奶思",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T09:44:23Z",
+  "description": "下厨房：重写请求与响应，覆盖 *.pglstatp-toutiao.com 等 3 个域名。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/xiachufang"
+ },
+ {
+  "name": "深圳通",
+  "slug": "shenzhentong",
+  "author": "奶思",
+  "category": "广告拦截",
+  "tags": [
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T09:44:22Z",
+  "description": "深圳通：重写请求与响应，覆盖 ecard.shenzhentong.com。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/shenzhentong"
+ },
+ {
+  "name": "迅雷",
+  "slug": "thunder",
+  "author": "奶思",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "解锁"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T09:44:22Z",
+  "description": "迅雷：重写请求与响应，覆盖 images.client.vip.xunlei.com 等 2 个域名。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/thunder"
+ },
+ {
+  "name": "全民生活",
+  "slug": "quanminshenghuo",
+  "author": "奶思",
+  "category": "广告拦截",
+  "tags": [
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T09:44:21Z",
+  "description": "全民生活：重写请求与响应，覆盖 rs.creditcard.cmbc.com.cn。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/quanminshenghuo"
+ },
+ {
+  "name": "前程无忧 51Job",
+  "slug": "51job",
+  "author": "奶思",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T09:44:21Z",
+  "description": "前程无忧 51Job：重写请求与响应，覆盖 appapi.51job*.com 等 3 个域名，引用 2 个脚本。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/51job"
+ },
+ {
+  "name": "米读",
+  "slug": "midu",
+  "author": "奶思",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T09:44:20Z",
+  "description": "米读：重写请求与响应，覆盖 apiwz.midukanshu.com。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/midu"
+ },
+ {
+  "name": "米游社",
+  "slug": "miyoushe",
+  "author": "奶思",
+  "category": "广告拦截",
+  "tags": [
+   "游戏",
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T09:44:20Z",
+  "description": "米游社：重写请求与响应，覆盖 upload-bbs.mihoyo.com。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/miyoushe"
+ },
+ {
+  "name": "乐刻",
+  "slug": "leke",
+  "author": "奶思",
+  "category": "广告拦截",
+  "tags": [
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T09:44:19Z",
+  "description": "乐刻：重写请求与响应，覆盖 lens.leoao.com。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/leke"
+ },
+ {
+  "name": "广告联盟",
+  "slug": "affiliatemarketing",
+  "author": "奶思",
+  "category": "广告拦截",
+  "tags": [
+   "面板",
+   "去广告",
+   "反追踪"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T09:44:18Z",
+  "description": "广告联盟：模块内容见原始配置。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/affiliatemarketing"
+ },
+ {
+  "name": "稿定设计",
+  "slug": "gaodingdesign",
+  "author": "奶思",
+  "category": "广告拦截",
+  "tags": [
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T09:44:18Z",
+  "description": "稿定设计：重写请求与响应，覆盖 qiye.gaoding.com。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/gaodingdesign"
+ },
+ {
+  "name": "财新网",
+  "slug": "caixin",
+  "author": "奶思",
+  "category": "广告拦截",
+  "tags": [
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T09:44:17Z",
+  "description": "财新网：覆盖 gg.caixin.com，引用 1 个脚本。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/caixin"
+ },
+ {
+  "name": "CSDN",
+  "slug": "csdn",
+  "author": "奶思",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T09:44:16Z",
+  "description": "CSDN：重写请求与响应，覆盖 app-gw.csdn.net 等 2 个域名。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/csdn"
+ },
+ {
+  "name": "本来生活",
+  "slug": "benlaishenghuo",
+  "author": "奶思",
+  "category": "广告拦截",
+  "tags": [
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T09:44:16Z",
+  "description": "本来生活：重写请求与响应，覆盖 img0*.benlailife.com。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/benlaishenghuo"
+ },
+ {
   "name": "哔哩哔哩合集",
   "slug": "bilibili-10",
   "author": "Servant9527",
@@ -6467,20 +6671,6 @@
   "page": "https://son.zhiaon.top/modules/weibopure"
  },
  {
-  "name": "掌上京彩",
-  "slug": "zhangshangjingcai",
-  "author": "奶思",
-  "category": "广告拦截",
-  "tags": [
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-12T15:49:49Z",
-  "description": "掌上京彩：重写请求与响应，覆盖 cdn-xyk-app.bankofbeijing.com.cn。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/zhangshangjingcai"
- },
- {
   "name": "X(Twitter)网页版去广告",
   "slug": "xwebads",
   "author": "奶思[https://github.com/fmz200]",
@@ -6493,35 +6683,6 @@
   "description": "移除网页版 X (Twitter) 广告。",
   "repositoryUrl": "https://github.com/fmz200/wool_scripts",
   "page": "https://son.zhiaon.top/modules/xwebads"
- },
- {
-  "name": "全民生活",
-  "slug": "quanminshenghuo",
-  "author": "奶思",
-  "category": "广告拦截",
-  "tags": [
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-12T15:49:48Z",
-  "description": "全民生活：重写请求与响应，覆盖 rs.creditcard.cmbc.com.cn。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/quanminshenghuo"
- },
- {
-  "name": "迅雷",
-  "slug": "thunder",
-  "author": "奶思",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "解锁"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-12T15:49:48Z",
-  "description": "迅雷：重写请求与响应，覆盖 images.client.vip.xunlei.com 等 2 个域名。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/thunder"
  },
  {
   "name": "微博去广告&净化",
@@ -6540,94 +6701,6 @@
   "description": "去除常见的广告和部分多余的模块",
   "repositoryUrl": "https://github.com/fmz200/wool_scripts",
   "page": "https://son.zhiaon.top/modules/weibo-4"
- },
- {
-  "name": "米读",
-  "slug": "midu",
-  "author": "奶思",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-12T15:49:47Z",
-  "description": "米读：重写请求与响应，覆盖 apiwz.midukanshu.com。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/midu"
- },
- {
-  "name": "米游社",
-  "slug": "miyoushe",
-  "author": "奶思",
-  "category": "广告拦截",
-  "tags": [
-   "游戏",
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-12T15:49:47Z",
-  "description": "米游社：重写请求与响应，覆盖 upload-bbs.mihoyo.com。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/miyoushe"
- },
- {
-  "name": "乐刻",
-  "slug": "leke",
-  "author": "奶思",
-  "category": "广告拦截",
-  "tags": [
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-12T15:49:46Z",
-  "description": "乐刻：重写请求与响应，覆盖 lens.leoao.com。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/leke"
- },
- {
-  "name": "广告联盟",
-  "slug": "affiliatemarketing",
-  "author": "奶思",
-  "category": "广告拦截",
-  "tags": [
-   "面板",
-   "去广告",
-   "反追踪"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-12T15:49:45Z",
-  "description": "广告联盟：模块内容见原始配置。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/affiliatemarketing"
- },
- {
-  "name": "本来生活",
-  "slug": "benlaishenghuo",
-  "author": "奶思",
-  "category": "广告拦截",
-  "tags": [
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-12T15:49:45Z",
-  "description": "本来生活：重写请求与响应，覆盖 img0*.benlailife.com。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/benlaishenghuo"
- },
- {
-  "name": "稿定设计",
-  "slug": "gaodingdesign",
-  "author": "奶思",
-  "category": "广告拦截",
-  "tags": [
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-12T15:49:45Z",
-  "description": "稿定设计：重写请求与响应，覆盖 qiye.gaoding.com。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/gaodingdesign"
  },
  {
   "name": " iRingo: 📺 TVKit",
@@ -9032,21 +9105,6 @@
   "page": "https://son.zhiaon.top/modules/xishiyan"
  },
  {
-  "name": "下厨房",
-  "slug": "xiachufang",
-  "author": "奶思",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-09T09:06:21Z",
-  "description": "下厨房：重写请求与响应，覆盖 *.pglstatp-toutiao.com 等 2 个域名。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/xiachufang"
- },
- {
   "name": "西窗烛",
   "slug": "xichuangzhu",
   "author": "奶思",
@@ -11441,21 +11499,6 @@
   "description": "全家便利店：重写请求与响应，覆盖 fmapp.chinafamilymart.com.cn。",
   "repositoryUrl": "https://github.com/fmz200/wool_scripts",
   "page": "https://son.zhiaon.top/modules/familymart"
- },
- {
-  "name": "前程无忧 51Job",
-  "slug": "51job",
-  "author": "奶思",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-09T09:04:43Z",
-  "description": "前程无忧 51Job：重写请求与响应，覆盖 appapi.51job*.com 等 2 个域名，引用 2 个脚本。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/51job"
  },
  {
   "name": "汽车之家",
@@ -21513,35 +21556,6 @@
   "page": "https://son.zhiaon.top/modules/fanqienovel-2"
  },
  {
-  "name": "财新网",
-  "slug": "caixin",
-  "author": "奶思",
-  "category": "广告拦截",
-  "tags": [
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-11T01:17:01Z",
-  "description": "财新网：覆盖 gg.caixin.com，引用 1 个脚本。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/caixin"
- },
- {
-  "name": "CSDN",
-  "slug": "csdn",
-  "author": "奶思",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-11T01:17:01Z",
-  "description": "CSDN：重写请求与响应，覆盖 app-gw.csdn.net 等 2 个域名。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/csdn"
- },
- {
   "name": "哔哩哔哩增强模组",
   "slug": "bilibili-7",
   "author": "zqzess",
@@ -21556,20 +21570,6 @@
   "description": "哔哩哔哩增强模组：重写请求与响应，覆盖 api.bilibili.com 等 8 个域名，引用 10 个脚本。",
   "repositoryUrl": "https://github.com/zqzess/rule_for_quantumultX",
   "page": "https://son.zhiaon.top/modules/bilibili-7"
- },
- {
-  "name": "深圳通",
-  "slug": "shenzhentong",
-  "author": "奶思",
-  "category": "广告拦截",
-  "tags": [
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-11T01:16:29Z",
-  "description": "深圳通：重写请求与响应，覆盖 ecard.shenzhentong.com。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/shenzhentong"
  },
  {
   "name": "腾讯大王卡动态免流@prod",

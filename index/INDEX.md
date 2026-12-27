@@ -1,12 +1,26 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1868 个模块，最后同步：2026-12-27 05:48 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1868 个模块，最后同步：2026-12-27 13:20 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
+| [掌上京彩](https://son.zhiaon.top/modules/zhangshangjingcai) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
+| [下厨房](https://son.zhiaon.top/modules/xiachufang) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
+| [深圳通](https://son.zhiaon.top/modules/shenzhentong) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
+| [迅雷](https://son.zhiaon.top/modules/thunder) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
+| [全民生活](https://son.zhiaon.top/modules/quanminshenghuo) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
+| [前程无忧 51Job](https://son.zhiaon.top/modules/51job) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
+| [米读](https://son.zhiaon.top/modules/midu) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
+| [米游社](https://son.zhiaon.top/modules/miyoushe) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
+| [乐刻](https://son.zhiaon.top/modules/leke) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
+| [广告联盟](https://son.zhiaon.top/modules/affiliatemarketing) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
+| [稿定设计](https://son.zhiaon.top/modules/gaodingdesign) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
+| [财新网](https://son.zhiaon.top/modules/caixin) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
+| [CSDN](https://son.zhiaon.top/modules/csdn) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
+| [本来生活](https://son.zhiaon.top/modules/benlaishenghuo) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
 | [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-26 |
 | [DNS映射分流](https://son.zhiaon.top/modules/dns-4) | ConsHorGod | 网络工具 | 1.0.0 | 2026-12-26 |
 | [Hey闲鱼！](https://son.zhiaon.top/modules/xianyupure) | Hey-sayiwanna | 广告拦截 | 10 | 2026-12-26 |
@@ -43,25 +57,25 @@
 | [流媒体解锁](https://son.zhiaon.top/modules/streaming) | zhiaon | 网络工具 | v1.3.1 | 2026-12-25 |
 | [今日入账](https://son.zhiaon.top/modules/salary-widget) | zhiaon | 网络工具 | v1.3.1 | 2026-12-25 |
 | [RSS订阅](https://son.zhiaon.top/modules/rss-reader) | zhiaon | 网络工具 | v1.0.1 | 2026-12-25 |
-| [七猫小说去广告](https://son.zhiaon.top/modules/qimao) | zhiaon | 广告拦截 | v1.1.6 | 2026-12-25 |
-| [版本更新雷达](https://son.zhiaon.top/modules/release-radar) | zhiaon | 网络工具 | v1.0.1 | 2026-12-25 |
-| [拼多多去广告](https://son.zhiaon.top/modules/pinduoduo-2) | zhiaon | 广告拦截 | v1.0.1 | 2026-12-25 |
-| [内存流量Tailscale实时监控](https://son.zhiaon.top/modules/memory-traffic) | zhiaon | 网络工具 | v2.2.0 | 2026-12-25 |
-| [机场流量](https://son.zhiaon.top/modules/jichang) | zhiaon | 网络工具 | v1.1.1 | 2026-12-25 |
-| [IP纯净度](https://son.zhiaon.top/modules/ippurity) | zhiaon | 网络工具 | v1.1.1 | 2026-12-25 |
-| [网络IP信息](https://son.zhiaon.top/modules/ipinfo) | zhiaon | 网络工具 | v1.2.1 | 2026-12-25 |
-| [红果短剧去广告](https://son.zhiaon.top/modules/hongguo) | zhiaon | 广告拦截 | v1.4.1 | 2026-12-25 |
-| [出门天气卡](https://son.zhiaon.top/modules/going-out-weather) | zhiaon | 网络工具 | v1.1.1 | 2026-12-25 |
-| [番茄小说去广告](https://son.zhiaon.top/modules/fanqie) | zhiaon | 广告拦截 | v1.27.2 | 2026-12-25 |
-| [汇率显示面板](https://son.zhiaon.top/modules/exchange-rates) | zhiaon | 网络工具 | v1.1.1 | 2026-12-25 |
-| [双出口 IP 面板](https://son.zhiaon.top/modules/dual-ip) | zhiaon | 网络工具 | v1.1.1 | 2026-12-25 |
-| [追更提醒](https://son.zhiaon.top/modules/episode-watch) | zhiaon | 网络工具 | v1.4.1 | 2026-12-25 |
-| [DNS 清理缓存](https://son.zhiaon.top/modules/dnsrefresh) | zhiaon | 网络工具 | v1.0.1 | 2026-12-25 |
 
 ## 广告拦截（1261）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [掌上京彩](https://son.zhiaon.top/modules/zhangshangjingcai) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
+| [下厨房](https://son.zhiaon.top/modules/xiachufang) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
+| [深圳通](https://son.zhiaon.top/modules/shenzhentong) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
+| [迅雷](https://son.zhiaon.top/modules/thunder) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
+| [全民生活](https://son.zhiaon.top/modules/quanminshenghuo) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
+| [前程无忧 51Job](https://son.zhiaon.top/modules/51job) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
+| [米读](https://son.zhiaon.top/modules/midu) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
+| [米游社](https://son.zhiaon.top/modules/miyoushe) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
+| [乐刻](https://son.zhiaon.top/modules/leke) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
+| [广告联盟](https://son.zhiaon.top/modules/affiliatemarketing) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
+| [稿定设计](https://son.zhiaon.top/modules/gaodingdesign) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
+| [财新网](https://son.zhiaon.top/modules/caixin) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
+| [CSDN](https://son.zhiaon.top/modules/csdn) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
+| [本来生活](https://son.zhiaon.top/modules/benlaishenghuo) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 1.0.0 | 2026-12-26 | [仓库](https://github.com/Servant9527/Surge) |
 | [Hey闲鱼！](https://son.zhiaon.top/modules/xianyupure) | Hey-sayiwanna | 10 | 2026-12-26 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Hey高德地图！](https://son.zhiaon.top/modules/amappure) | Hey-sayiwanna | 7 | 2026-12-26 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
@@ -364,16 +378,7 @@
 | [ipv6開關模塊](https://son.zhiaon.top/modules/ipv6-2) | ConsHorGod | 1.0.0 | 2026-12-19 | [仓库](https://github.com/ConsHorGod/Surge) |
 | [Telegram优化Pro v2](https://son.zhiaon.top/modules/telegram-7) | ConsHorGod | 1.0.0 | 2026-12-19 | [仓库](https://github.com/ConsHorGod/Surge) |
 | [Hey淘宝闪购！](https://son.zhiaon.top/modules/taobaoflashpure-2) | Hey-sayiwanna | 29 | 2026-12-17 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
-| [掌上京彩](https://son.zhiaon.top/modules/zhangshangjingcai) | 奶思 | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [X(Twitter)网页版去广告](https://son.zhiaon.top/modules/xwebads) | 奶思[https://github.com/fmz200] | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
-| [全民生活](https://son.zhiaon.top/modules/quanminshenghuo) | 奶思 | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
-| [迅雷](https://son.zhiaon.top/modules/thunder) | 奶思 | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
-| [米读](https://son.zhiaon.top/modules/midu) | 奶思 | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
-| [米游社](https://son.zhiaon.top/modules/miyoushe) | 奶思 | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
-| [乐刻](https://son.zhiaon.top/modules/leke) | 奶思 | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
-| [广告联盟](https://son.zhiaon.top/modules/affiliatemarketing) | 奶思 | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
-| [本来生活](https://son.zhiaon.top/modules/benlaishenghuo) | 奶思 | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
-| [稿定设计](https://son.zhiaon.top/modules/gaodingdesign) | 奶思 | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [TG链接跳转客户端](https://son.zhiaon.top/modules/tg-client-jump) | zhiaon | v1.0.0 | 2026-12-09 | [仓库](https://github.com/zhiaon/Modules) |
 | [作业帮](https://son.zhiaon.top/modules/zuoyebang) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [掌阅](https://son.zhiaon.top/modules/ireader) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
@@ -525,7 +530,6 @@
 | [闲鱼](https://son.zhiaon.top/modules/xianyu) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [厦门航空](https://son.zhiaon.top/modules/xiamenairlines) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [西施眼](https://son.zhiaon.top/modules/xishiyan) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
-| [下厨房](https://son.zhiaon.top/modules/xiachufang) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [西窗烛](https://son.zhiaon.top/modules/xichuangzhu) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [稀饭动漫](https://son.zhiaon.top/modules/xifananime) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [星途 starway](https://son.zhiaon.top/modules/starway) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
@@ -685,7 +689,6 @@
 | [全球购骑士卡](https://son.zhiaon.top/modules/globalshoppingknightcard) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [奇瑞汽车](https://son.zhiaon.top/modules/cheryauto) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [全家便利店](https://son.zhiaon.top/modules/familymart) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
-| [前程无忧 51Job](https://son.zhiaon.top/modules/51job) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [汽车之家](https://son.zhiaon.top/modules/autohome) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [澎湃新闻](https://son.zhiaon.top/modules/thepapernews) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [pikpak](https://son.zhiaon.top/modules/pikpak) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
@@ -1151,10 +1154,7 @@
 | [Redirect](https://son.zhiaon.top/modules/redirect) | blackmatrix7 | 1.0.0 | 2026-11-11 | [仓库](https://github.com/BlackSpacee/Surge) |
 | [ASurge: WiFi Assist](https://son.zhiaon.top/modules/net-wifi-assist) | Aoang | 1.0.0 | 2026-11-11 | [仓库](https://github.com/Aoang/Surge) |
 | [番茄小说](https://son.zhiaon.top/modules/fanqienovel-2) | zqzess | 1.0.0 | 2026-11-11 | [仓库](https://github.com/zqzess/rule_for_quantumultX) |
-| [财新网](https://son.zhiaon.top/modules/caixin) | 奶思 | 1.0.0 | 2026-11-11 | [仓库](https://github.com/fmz200/wool_scripts) |
-| [CSDN](https://son.zhiaon.top/modules/csdn) | 奶思 | 1.0.0 | 2026-11-11 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [哔哩哔哩增强模组](https://son.zhiaon.top/modules/bilibili-7) | zqzess | 1.0.0 | 2026-11-11 | [仓库](https://github.com/zqzess/rule_for_quantumultX) |
-| [深圳通](https://son.zhiaon.top/modules/shenzhentong) | 奶思 | 1.0.0 | 2026-11-11 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [Remove some ADs in SMZDM](https://son.zhiaon.top/modules/smzdm-3) | blackmatrix7 | 1.0.0 | 2026-11-11 | [仓库](https://github.com/ppproxy/4surge) |
 | [波点音乐](https://son.zhiaon.top/modules/bodianmusic-3) | zqzess | 1.0.0 | 2026-11-11 | [仓库](https://github.com/zqzess/rule_for_quantumultX) |
 | [知乎增强](https://son.zhiaon.top/modules/zhihu-3) | zqzess | 1.0.0 | 2026-11-11 | [仓库](https://github.com/zqzess/rule_for_quantumultX) |
