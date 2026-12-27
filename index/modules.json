@@ -1,5 +1,53 @@
 [
  {
+  "name": "[顶部]HTTPDNS拦截器",
+  "slug": "httpdns",
+  "author": "Servant9527",
+  "category": "网络工具",
+  "tags": [
+   "解锁",
+   "DNS",
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T16:01:47Z",
+  "description": "拦截常见HTTPDNS服务，逼App走系统DNS报域名连接，防纯IP漏分流。（2026-12-27 23:47 恢复）",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/httpdns"
+ },
+ {
+  "name": "NodeSeek签到",
+  "slug": "nodeseek-checkin",
+  "author": "zhiaon",
+  "category": "脚本增强",
+  "tags": [
+   "社交",
+   "签到",
+   "定时任务"
+  ],
+  "version": "v2.0.1",
+  "updatedAt": "2026-12-27T13:32:55Z",
+  "description": "自动抓取或手动填写 Cookie，支持多账号、固定/随机签到、每日一至两次定时与补签、Cookie 到期提醒及 Telegram Bot 详细推送。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/nodeseek-checkin"
+ },
+ {
+  "name": "自用去广告合集",
+  "slug": "module-40",
+  "author": "#!category=去广告",
+  "category": "广告拦截",
+  "tags": [
+   "电商",
+   "去广告",
+   "反追踪"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T13:32:36Z",
+  "description": "去除开屏与信息流广告",
+  "repositoryUrl": "https://github.com/Masamisuki/Tool",
+  "page": "https://son.zhiaon.top/modules/module-40"
+ },
+ {
   "name": "掌上京彩",
   "slug": "zhangshangjingcai",
   "author": "奶思",
@@ -265,21 +313,6 @@
   "description": "支持高德地图 17.06.0。新增：去掉「我的」页水豚噜噜这类活动横幅。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/amappure"
- },
- {
-  "name": "自用去广告合集",
-  "slug": "module-40",
-  "author": "#!category=去广告",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "反追踪"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-26T14:36:23Z",
-  "description": "去除开屏与信息流广告",
-  "repositoryUrl": "https://github.com/Masamisuki/Tool",
-  "page": "https://son.zhiaon.top/modules/module-40"
  },
  {
   "name": "Hey小蚕霸王餐！",
@@ -1017,22 +1050,6 @@
   "description": "移除开屏广告、信息流广告和帖内广告，自用",
   "repositoryUrl": "https://github.com/Kefat/Scripts",
   "page": "https://son.zhiaon.top/modules/module-33"
- },
- {
-  "name": "NodeSeek签到",
-  "slug": "nodeseek-checkin",
-  "author": "zhiaon",
-  "category": "脚本增强",
-  "tags": [
-   "社交",
-   "签到",
-   "定时任务"
-  ],
-  "version": "v2.0.0",
-  "updatedAt": "2026-12-24T13:19:55Z",
-  "description": "自动抓取或手动填写 Cookie，支持多账号、固定/随机签到、每日一至两次定时与补签、Cookie 到期提醒及 Telegram Bot 详细推送。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/nodeseek-checkin"
  },
  {
   "name": "Hey News！",

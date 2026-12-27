@@ -1,12 +1,15 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1868 个模块，最后同步：2026-12-27 13:20 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1869 个模块，最后同步：2026-12-27 22:18 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
+| [[顶部]HTTPDNS拦截器](https://son.zhiaon.top/modules/httpdns) | Servant9527 | 网络工具 | 1.0.0 | 2026-12-27 |
+| [NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-checkin) | zhiaon | 脚本增强 | v2.0.1 | 2026-12-27 |
+| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 广告拦截 | 1.0.0 | 2026-12-27 |
 | [掌上京彩](https://son.zhiaon.top/modules/zhangshangjingcai) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
 | [下厨房](https://son.zhiaon.top/modules/xiachufang) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
 | [深圳通](https://son.zhiaon.top/modules/shenzhentong) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
@@ -25,7 +28,6 @@
 | [DNS映射分流](https://son.zhiaon.top/modules/dns-4) | ConsHorGod | 网络工具 | 1.0.0 | 2026-12-26 |
 | [Hey闲鱼！](https://son.zhiaon.top/modules/xianyupure) | Hey-sayiwanna | 广告拦截 | 10 | 2026-12-26 |
 | [Hey高德地图！](https://son.zhiaon.top/modules/amappure) | Hey-sayiwanna | 广告拦截 | 7 | 2026-12-26 |
-| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 广告拦截 | 1.0.0 | 2026-12-26 |
 | [Hey小蚕霸王餐！](https://son.zhiaon.top/modules/xiaocanpure) | Hey-sayiwanna | 广告拦截 | 17 | 2026-12-26 |
 | [Hey公考雷达！](https://son.zhiaon.top/modules/gongkaoleidapure) | Hey-sayiwanna | 广告拦截 | 6 | 2026-12-26 |
 | [Twitter最高畫質](https://son.zhiaon.top/modules/twitter-3) | 综合优化版 v1.0 | 规则分流 | 1.0.0 | 2026-12-25 |
@@ -55,13 +57,12 @@
 | [虎牙开屏广告屏蔽](https://son.zhiaon.top/modules/huya-splash-adblock) | Muse | 应用净化 | 1.0.0 | 2026-12-25 |
 | [Surge 运行监控](https://son.zhiaon.top/modules/surge-runtime) | zhiaon | 网络工具 | v1.2.1 | 2026-12-25 |
 | [流媒体解锁](https://son.zhiaon.top/modules/streaming) | zhiaon | 网络工具 | v1.3.1 | 2026-12-25 |
-| [今日入账](https://son.zhiaon.top/modules/salary-widget) | zhiaon | 网络工具 | v1.3.1 | 2026-12-25 |
-| [RSS订阅](https://son.zhiaon.top/modules/rss-reader) | zhiaon | 网络工具 | v1.0.1 | 2026-12-25 |
 
 ## 广告拦截（1261）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/Masamisuki/Tool) |
 | [掌上京彩](https://son.zhiaon.top/modules/zhangshangjingcai) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [下厨房](https://son.zhiaon.top/modules/xiachufang) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [深圳通](https://son.zhiaon.top/modules/shenzhentong) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
@@ -79,7 +80,6 @@
 | [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 1.0.0 | 2026-12-26 | [仓库](https://github.com/Servant9527/Surge) |
 | [Hey闲鱼！](https://son.zhiaon.top/modules/xianyupure) | Hey-sayiwanna | 10 | 2026-12-26 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Hey高德地图！](https://son.zhiaon.top/modules/amappure) | Hey-sayiwanna | 7 | 2026-12-26 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
-| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 1.0.0 | 2026-12-26 | [仓库](https://github.com/Masamisuki/Tool) |
 | [Hey小蚕霸王餐！](https://son.zhiaon.top/modules/xiaocanpure) | Hey-sayiwanna | 17 | 2026-12-26 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [Hey公考雷达！](https://son.zhiaon.top/modules/gongkaoleidapure) | Hey-sayiwanna | 6 | 2026-12-26 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
 | [小红书去广告](https://son.zhiaon.top/modules/xiaohongshu-adblock) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
@@ -1324,10 +1324,11 @@
 | [SRSS](https://son.zhiaon.top/modules/srss) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 | [URL Rewrite](https://son.zhiaon.top/modules/urlrewrite) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 
-## 网络工具（195）
+## 网络工具（196）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [[顶部]HTTPDNS拦截器](https://son.zhiaon.top/modules/httpdns) | Servant9527 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/Servant9527/Surge) |
 | [DNS映射分流](https://son.zhiaon.top/modules/dns-4) | ConsHorGod | 1.0.0 | 2026-12-26 | [仓库](https://github.com/ConsHorGod/Surge) |
 | [网络信息 𝕏](https://son.zhiaon.top/modules/network-info-2) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [猫眼票房与影讯](https://son.zhiaon.top/modules/maoyan-2) | zhiaon | v1.0.2 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
@@ -1528,12 +1529,12 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-checkin) | zhiaon | v2.0.1 | 2026-12-27 | [仓库](https://github.com/zhiaon/Modules) |
 | [小黑盒签到](https://son.zhiaon.top/modules/xiaoheihe-checkin) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [WeTalk 自动助手](https://son.zhiaon.top/modules/wetalk-auto) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [PingMe 自动助手](https://son.zhiaon.top/modules/pingme-auto) | zhiaon | v1.0.2 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [iKuuu 每日签到](https://son.zhiaon.top/modules/ikuuu) | zhiaon | v1.3.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [百度贴吧签到](https://son.zhiaon.top/modules/baidu-tieba-checkin) | zhiaon | v1.0.5 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
-| [NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-checkin) | zhiaon | v2.0.0 | 2026-12-24 | [仓库](https://github.com/zhiaon/Modules) |
 | [拼多多打卡 · 可配置版](https://son.zhiaon.top/modules/pdddk) | TG@ZenMoFiShi / Patato-H | v1.2.0 | 2026-12-23 | [仓库](https://github.com/Patato-H/rules) |
 | [蜂鸟商城话费红包自动抢购](https://son.zhiaon.top/modules/fengniao-mall-rush) | sanqi37777 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [中国联通首页签到](https://son.zhiaon.top/modules/unicom-checkin) | sanqi37777 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
