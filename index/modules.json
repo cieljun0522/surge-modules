@@ -1,5 +1,78 @@
 [
  {
+  "name": "Hey京东！",
+  "slug": "jdpure",
+  "author": "Hey-sayiwanna",
+  "category": "应用净化",
+  "tags": [
+   "电商",
+   "去广告",
+   "DNS"
+  ],
+  "version": "23",
+  "updatedAt": "2026-12-28T18:01:53Z",
+  "description": "支持京东 16.2.0、京东外卖 16.1.83。优化：启动时不再干等一个不存在的地址；编辑参数全部去掉，开关统一放进 App。自定义：京东「我的 → 设置 → 去广告设置」。",
+  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+  "page": "https://son.zhiaon.top/modules/jdpure"
+ },
+ {
+  "name": "DNS映射分流",
+  "slug": "dns-4",
+  "author": "ConsHorGod",
+  "category": "网络工具",
+  "tags": [
+   "DNS"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-28T17:02:24Z",
+  "description": "DNS映射分流：模块内容见原始配置。",
+  "repositoryUrl": "https://github.com/ConsHorGod/Surge",
+  "page": "https://son.zhiaon.top/modules/dns-4"
+ },
+ {
+  "name": " iRingo: 🌤 WeatherKit",
+  "slug": "iringo-weatherkit",
+  "author": "VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM",
+  "category": "Apple 服务",
+  "tags": [
+   "视频",
+   "解锁"
+  ],
+  "version": "4.0.0",
+  "updatedAt": "2026-12-28T15:55:15Z",
+  "description": "iOS 18 & macOS 15 & watchOS 11\\n1.解锁全部天气功能\\n2.修改空气质量数据\\n3.修改下一小时降水数据\\n4.修改天气数据\\n5.修改天气预警数据",
+  "repositoryUrl": "https://github.com/NSRingo/WeatherKit",
+  "page": "https://son.zhiaon.top/modules/iringo-weatherkit"
+ },
+ {
+  "name": "Geocaching 助手",
+  "slug": "geocaching-helper",
+  "author": "FoKit",
+  "category": "广告拦截",
+  "tags": [],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-28T14:01:59Z",
+  "description": "用于修正 Geocaching 的 GPS 坐标、翻译 log / describe",
+  "repositoryUrl": "https://github.com/FoKit/Scripts",
+  "page": "https://son.zhiaon.top/modules/geocaching-helper"
+ },
+ {
+  "name": "自用去广告合集",
+  "slug": "module-40",
+  "author": "#!category=去广告",
+  "category": "广告拦截",
+  "tags": [
+   "电商",
+   "去广告",
+   "反追踪"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-28T09:01:57Z",
+  "description": "去除开屏与信息流广告",
+  "repositoryUrl": "https://github.com/Masamisuki/Tool",
+  "page": "https://son.zhiaon.top/modules/module-40"
+ },
+ {
   "name": "[顶部]HTTPDNS拦截器",
   "slug": "httpdns",
   "author": "Servant9527",
@@ -30,22 +103,6 @@
   "description": "自动抓取或手动填写 Cookie，支持多账号、固定/随机签到、每日一至两次定时与补签、Cookie 到期提醒及 Telegram Bot 详细推送。",
   "repositoryUrl": "https://github.com/zhiaon/Modules",
   "page": "https://son.zhiaon.top/modules/nodeseek-checkin"
- },
- {
-  "name": "自用去广告合集",
-  "slug": "module-40",
-  "author": "#!category=去广告",
-  "category": "广告拦截",
-  "tags": [
-   "电商",
-   "去广告",
-   "反追踪"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-27T13:32:36Z",
-  "description": "去除开屏与信息流广告",
-  "repositoryUrl": "https://github.com/Masamisuki/Tool",
-  "page": "https://son.zhiaon.top/modules/module-40"
  },
  {
   "name": "掌上京彩",
@@ -267,20 +324,6 @@
   "description": "哔哩哔哩合集：1.Biliverse增强（自定义首页标签/顶栏/底栏、分区、我的页面）；2.去广告（开屏/信息流/青少年弹窗，弹幕不拦截）；3.屏蔽PCDN（封PCDN节点与HTTPDNS，只走官方节点改善直播缓冲）。三合一",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/bilibili-10"
- },
- {
-  "name": "DNS映射分流",
-  "slug": "dns-4",
-  "author": "ConsHorGod",
-  "category": "网络工具",
-  "tags": [
-   "DNS"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-26T17:01:41Z",
-  "description": "DNS映射分流：模块内容见原始配置。",
-  "repositoryUrl": "https://github.com/ConsHorGod/Surge",
-  "page": "https://son.zhiaon.top/modules/dns-4"
  },
  {
   "name": "Hey闲鱼！",
@@ -6638,22 +6681,6 @@
   "description": "支持拼多多 8.36.0。主要功能：去除开屏广告及各类弹窗广告，精简首页、商品页和个人中心。自定义：拼多多「个人中心 → 服务区最后一个 → 去广告设置」。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/pddpure"
- },
- {
-  "name": "Hey京东！",
-  "slug": "jdpure",
-  "author": "Hey-sayiwanna",
-  "category": "应用净化",
-  "tags": [
-   "电商",
-   "去广告",
-   "DNS"
-  ],
-  "version": "22",
-  "updatedAt": "2026-12-17T03:01:30Z",
-  "description": "支持京东 16.2.0、京东外卖 16.1.83。主要功能：去除开屏广告及各类弹窗广告，精简首页、商品页、订单页、外卖页和我的页面。自定义：京东「我的 → 设置 → 去广告设置」（秒送页按钮和超级补贴的开关只在这里），或模块参数。",
-  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
-  "page": "https://son.zhiaon.top/modules/jdpure"
  },
  {
   "name": "Siri 大模型",
@@ -19174,21 +19201,6 @@
   "page": "https://son.zhiaon.top/modules/iringo-siri"
  },
  {
-  "name": " iRingo: 🌤 WeatherKit",
-  "slug": "iringo-weatherkit",
-  "author": "VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM",
-  "category": "Apple 服务",
-  "tags": [
-   "视频",
-   "解锁"
-  ],
-  "version": "3.3.2",
-  "updatedAt": "2026-11-14T02:07:59Z",
-  "description": "iOS 18 & macOS 15 & watchOS 11\\n1.解锁全部天气功能\\n2.修改空气质量数据\\n3.修改下一小时降水数据\\n4.修改天气数据\\n5.修改天气预警数据",
-  "repositoryUrl": "https://github.com/NSRingo/WeatherKit",
-  "page": "https://son.zhiaon.top/modules/iringo-weatherkit"
- },
- {
   "name": "世界杯赛程",
   "slug": "worldcup-surge",
   "author": "vfelix7",
@@ -20895,18 +20907,6 @@
   "description": "自动抓取京东WSKEY, 仅支持 Surge, 未经允许请勿使用。（自动上车）",
   "repositoryUrl": "https://github.com/FoKit/Scripts",
   "page": "https://son.zhiaon.top/modules/get-jd-wskey"
- },
- {
-  "name": "Geocaching 助手",
-  "slug": "geocaching-helper",
-  "author": "FoKit",
-  "category": "广告拦截",
-  "tags": [],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-14T01:46:42Z",
-  "description": "用于修正 Geocaching 的 GPS 坐标、翻译 log / describe",
-  "repositoryUrl": "https://github.com/FoKit/Scripts",
-  "page": "https://son.zhiaon.top/modules/geocaching-helper"
  },
  {
   "name": "🍿️ DualSubs: ▶️ YouTube 🔓",
