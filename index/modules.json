@@ -1,5 +1,210 @@
 [
  {
+  "name": "Streaming Check",
+  "slug": "streaming-check",
+  "author": "blankmagic",
+  "category": "网络工具",
+  "tags": [
+   "视频",
+   "面板",
+   "解锁"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T15:02:21Z",
+  "description": "流媒体解锁面板：检测 Netflix、Disney+、YouTube 当前出口地区；启用时在参数中填写要检测的策略组。",
+  "repositoryUrl": "https://github.com/blankmagic/Surge",
+  "page": "https://son.zhiaon.top/modules/streaming-check"
+ },
+ {
+  "name": "GitHub Private",
+  "slug": "github-private",
+  "author": "blankmagic",
+  "category": "广告拦截",
+  "tags": [],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T15:02:20Z",
+  "description": "为 raw/gist 请求注入 GitHub Token，访问私有仓库与私有 Gist；启用时在参数中填写用户名与 Token。",
+  "repositoryUrl": "https://github.com/blankmagic/Surge",
+  "page": "https://son.zhiaon.top/modules/github-private"
+ },
+ {
+  "name": "天气 · 美标 AQI（iRingo）",
+  "slug": "iringo-weatherkit-us",
+  "author": "VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM",
+  "category": "Apple 服务",
+  "tags": [
+   "视频"
+  ],
+  "version": "0.1.1",
+  "updatedAt": "2026-12-29T12:02:31Z",
+  "description": "0.1.1 测试版。使用官方 WeatherKit v4.0.0 脚本（由本仓库 raw 地址直供并每日自动巡检上游更新），默认美标 InstantCast AQI；保留上游天气、降水与预警设置。安装后停用其他 WeatherKit 模块及本地天气修复模块，避免重复匹配。",
+  "repositoryUrl": "https://github.com/nuvora-f44c84/surge-modules",
+  "page": "https://son.zhiaon.top/modules/iringo-weatherkit-us"
+ },
+ {
+  "name": "Surge MCP LAN",
+  "slug": "surge-mcp-lan",
+  "author": "blankmagic",
+  "category": "广告拦截",
+  "tags": [],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T12:02:25Z",
+  "description": "开启 Surge MCP 端点，监听局域网 0.0.0.0，供同一局域网的电脑上的 MCP 客户端连接 iPhone 的 Surge。启用时在参数中填写自己的密钥；不用时请关闭本模块。",
+  "repositoryUrl": "https://github.com/blankmagic/Surge",
+  "page": "https://son.zhiaon.top/modules/surge-mcp-lan"
+ },
+ {
+  "name": "Surge MCP Local",
+  "slug": "surge-mcp-local",
+  "author": "blankmagic",
+  "category": "广告拦截",
+  "tags": [],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T12:02:25Z",
+  "description": "开启 Surge MCP 端点，仅监听本机 127.0.0.1，供同一台 iPhone 上的 MCP 客户端（如 Minis、MextAI）连接。启用时在参数中填写自己的密钥。",
+  "repositoryUrl": "https://github.com/blankmagic/Surge",
+  "page": "https://son.zhiaon.top/modules/surge-mcp-local"
+ },
+ {
+  "name": "Network Notify",
+  "slug": "network-notify",
+  "author": "blankmagic",
+  "category": "脚本增强",
+  "tags": [
+   "DNS"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T12:02:25Z",
+  "description": "网络变化通知：连接 Wi-Fi 或切换蜂窝时弹通知，显示本地 IP 与 DNS。",
+  "repositoryUrl": "https://github.com/blankmagic/Surge",
+  "page": "https://son.zhiaon.top/modules/network-notify"
+ },
+ {
+  "name": "Sub Usage",
+  "slug": "sub-usage",
+  "author": "blankmagic",
+  "category": "脚本增强",
+  "tags": [
+   "定时任务"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T12:02:25Z",
+  "description": "订阅流量提醒：每天上午检查订阅剩余流量，低于阈值时弹通知；启用时在参数中填写订阅地址和阈值。",
+  "repositoryUrl": "https://github.com/blankmagic/Surge",
+  "page": "https://son.zhiaon.top/modules/sub-usage"
+ },
+ {
+  "name": "Hide VPN Icon",
+  "slug": "hide-vpn-icon-3",
+  "author": "blankmagic",
+  "category": "广告拦截",
+  "tags": [],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T12:02:24Z",
+  "description": "隐藏状态栏中的 VPN 图标",
+  "repositoryUrl": "https://github.com/blankmagic/Surge",
+  "page": "https://son.zhiaon.top/modules/hide-vpn-icon-3"
+ },
+ {
+  "name": "DNS Panel",
+  "slug": "dns-panel",
+  "author": "blankmagic",
+  "category": "网络工具",
+  "tags": [
+   "面板",
+   "DNS"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T12:02:24Z",
+  "description": "DNS 解析面板：对比阿里 DoH 与 Cloudflare DoH 解析结果，判断是否被污染；启用时在参数中填写要查询的域名。",
+  "repositoryUrl": "https://github.com/blankmagic/Surge",
+  "page": "https://son.zhiaon.top/modules/dns-panel"
+ },
+ {
+  "name": "Capture",
+  "slug": "capture",
+  "author": "blankmagic",
+  "category": "广告拦截",
+  "tags": [
+   "视频"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T12:02:23Z",
+  "description": "指定域名 MITM 解密抓包，启用时在参数中填写要抓包的域名（多个用逗号分隔，如 *.example.com）；平时请关闭。",
+  "repositoryUrl": "https://github.com/blankmagic/Surge",
+  "page": "https://son.zhiaon.top/modules/capture"
+ },
+ {
+  "name": "虎扑去广告",
+  "slug": "module-36",
+  "author": "LHC",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "解锁",
+   "反追踪"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T12:02:15Z",
+  "description": "移除虎扑开屏/插屏广告、激励免广告弹窗、信息流广告位；清理「我的」页广告卡、推广九宫格与「评分插眼/播客订阅」入口；删除所有专区顶部运营横幅、新闻流「AI工坊」伪装帖、比赛详情页的「比赛预测/情报/指数/游戏」tab；首页赛程下方游戏运营位（球星卡/皮卡丘）与各频道游戏推广入口（电竞工坊/冠军经理/足球游戏/AI工坊/NBA游戏），并将「主队」调到「数据/积分榜」之前；以及搜索栏「大家都在搜」提示词、搜索页影视榜/游戏榜等榜单（保留「大家都在搜」热词与话题榜）、首页推荐流「AI工坊」游戏帖（如李赔光模拟器）。已剔除对界面无效的会员卡规则。",
+  "repositoryUrl": "https://github.com/Masamisuki/Tool",
+  "page": "https://son.zhiaon.top/modules/module-36"
+ },
+ {
+  "name": "自用去广告合集",
+  "slug": "module-40",
+  "author": "#!category=去广告",
+  "category": "广告拦截",
+  "tags": [
+   "电商",
+   "去广告",
+   "反追踪"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T12:02:15Z",
+  "description": "去除开屏与信息流广告",
+  "repositoryUrl": "https://github.com/Masamisuki/Tool",
+  "page": "https://son.zhiaon.top/modules/module-40"
+ },
+ {
+  "name": "QUIC Allow",
+  "slug": "quic-allow",
+  "author": "blankmagic",
+  "category": "广告拦截",
+  "tags": [],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T11:01:55Z",
+  "description": "临时放行 QUIC（UDP 443），用于排查不回退 TCP 导致加载失败的 App；平时请关闭。",
+  "repositoryUrl": "https://github.com/blankmagic/Surge",
+  "page": "https://son.zhiaon.top/modules/quic-allow"
+ },
+ {
+  "name": "Verbose Log",
+  "slug": "verbose-log",
+  "author": "blankmagic",
+  "category": "广告拦截",
+  "tags": [],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T11:01:55Z",
+  "description": "开启详细日志（loglevel = verbose），用于排查问题；平时请关闭。",
+  "repositoryUrl": "https://github.com/blankmagic/Surge",
+  "page": "https://son.zhiaon.top/modules/verbose-log"
+ },
+ {
+  "name": "网络IP信息",
+  "slug": "ipinfo-panel",
+  "author": "许舟",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "v1.2.1",
+  "updatedAt": "2026-12-29T11:01:54Z",
+  "description": "网络 IP 信息面板：首行显示当前 Wi-Fi 名称，下方依次展示本机公网 IP、各策略组的入口 IP 与节点落地 IP，并标注位置与运营商。兜底组常驻显示，不受参数影响。",
+  "repositoryUrl": "https://github.com/blankmagic/Surge",
+  "page": "https://son.zhiaon.top/modules/ipinfo-panel"
+ },
+ {
   "name": " iRingo: 📺 TVKit (Rewrite)",
   "slug": "iringo-tvkit-rewrite",
   "author": "VirgilClyne[https://github.com/VirgilClyne]",
@@ -85,22 +290,6 @@
   "description": "用于修正 Geocaching 的 GPS 坐标、翻译 log / describe",
   "repositoryUrl": "https://github.com/FoKit/Scripts",
   "page": "https://son.zhiaon.top/modules/geocaching-helper"
- },
- {
-  "name": "自用去广告合集",
-  "slug": "module-40",
-  "author": "#!category=去广告",
-  "category": "广告拦截",
-  "tags": [
-   "电商",
-   "去广告",
-   "反追踪"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-28T09:01:57Z",
-  "description": "去除开屏与信息流广告",
-  "repositoryUrl": "https://github.com/Masamisuki/Tool",
-  "page": "https://son.zhiaon.top/modules/module-40"
  },
  {
   "name": "[顶部]HTTPDNS拦截器",
@@ -1081,20 +1270,6 @@
   "page": "https://son.zhiaon.top/modules/api-balance-overview"
  },
  {
-  "name": "网络IP信息",
-  "slug": "ipinfo-panel",
-  "author": "许舟",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "v1.2.1",
-  "updatedAt": "2026-12-24T15:01:40Z",
-  "description": "网络 IP 信息面板：首行显示当前 Wi-Fi 名称，下方依次展示本机公网 IP、各策略组的入口 IP 与节点落地 IP，并标注位置与运营商。兜底组常驻显示，不受参数影响。",
-  "repositoryUrl": "https://github.com/blankmagic/Surge",
-  "page": "https://son.zhiaon.top/modules/ipinfo-panel"
- },
- {
   "name": "国内外DNS分流",
   "slug": "dns-split-cn",
   "author": "zhiaon",
@@ -1477,22 +1652,6 @@
   "description": "适用于 Youtube & Youtube Music（2026-12-23 13:25 更新）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/youtube-enhance-3"
- },
- {
-  "name": "虎扑去广告·纯净版",
-  "slug": "module-36",
-  "author": "LHC",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "解锁",
-   "反追踪"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-23T05:59:29Z",
-  "description": "移除虎扑开屏/插屏广告、激励免广告弹窗、信息流广告位；清理「我的」页广告卡、推广九宫格与「评分插眼/播客订阅」入口；删除所有专区顶部运营横幅、新闻流「AI工坊」伪装帖、比赛详情页的「比赛预测/情报/指数/游戏」tab；首页赛程下方游戏运营位（球星卡/皮卡丘）与各频道游戏推广入口（电竞工坊/冠军经理/足球游戏/AI工坊/NBA游戏），并将「主队」调到「数据/积分榜」之前；以及搜索栏「大家都在搜」提示词、搜索页影视榜/游戏榜等榜单（保留「大家都在搜」热词与话题榜）、首页推荐流「AI工坊」游戏帖（如李赔光模拟器）。已剔除对界面无效的会员卡规则。",
-  "repositoryUrl": "https://github.com/Masamisuki/Tool",
-  "page": "https://son.zhiaon.top/modules/module-36"
  },
  {
   "name": "🍿️ DualSubs: 🎦 Universal 🔓",
@@ -17946,20 +18105,6 @@
   "page": "https://son.zhiaon.top/modules/iringo-testflight-2"
  },
  {
-  "name": "天气 · 美标 AQI（iRingo）",
-  "slug": "iringo-weatherkit-us",
-  "author": "VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM",
-  "category": "Apple 服务",
-  "tags": [
-   "视频"
-  ],
-  "version": "0.1.1",
-  "updatedAt": "2026-11-17T12:36:18Z",
-  "description": "0.1.1 测试版。使用官方 WeatherKit v3.3.2 脚本（由本仓库 raw 地址直供并每日自动巡检上游更新），默认美标 InstantCast AQI；保留上游天气、降水与预警设置。安装后停用其他 WeatherKit 模块及本地天气修复模块，避免重复匹配。",
-  "repositoryUrl": "https://github.com/nuvora-f44c84/surge-modules",
-  "page": "https://son.zhiaon.top/modules/iringo-weatherkit-us"
- },
- {
   "name": "微信公众号 · 广告过滤",
   "slug": "wechat-official-accounts-adblock-lite",
   "author": "nuvora-f44c84",
@@ -21147,18 +21292,6 @@
   "page": "https://son.zhiaon.top/modules/sub-info-2"
  },
  {
-  "name": "Hide VPN Icon",
-  "slug": "hide-vpn-icon-3",
-  "author": "blankmagic",
-  "category": "广告拦截",
-  "tags": [],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-11T22:51:17Z",
-  "description": "隐藏状态栏中的 VPN 图标",
-  "repositoryUrl": "https://github.com/blankmagic/Surge",
-  "page": "https://son.zhiaon.top/modules/hide-vpn-icon-3"
- },
- {
   "name": "京东比价",
   "slug": "jd-price-3",
   "author": "funnyzak",
@@ -21434,85 +21567,6 @@
   "description": "面板-流媒体检测：引用 1 个脚本。",
   "repositoryUrl": "https://github.com/cc63/Surge",
   "page": "https://son.zhiaon.top/modules/test"
- },
- {
-  "name": "MitM All",
-  "slug": "mitm-all",
-  "author": "blankmagic",
-  "category": "网络工具",
-  "tags": [
-   "视频",
-   "社交"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-11T13:58:34Z",
-  "description": "Perform MitM on all hostnames with port 443, except those to Apple and other common sites which can't be inspected. You still need configure CA certificate and enable the main switch of MitM.",
-  "repositoryUrl": "https://github.com/blankmagic/Surge",
-  "page": "https://son.zhiaon.top/modules/mitm-all"
- },
- {
-  "name": "Auto Outbound Mode",
-  "slug": "outbound-mode",
-  "author": "blankmagic",
-  "category": "脚本增强",
-  "tags": [],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-11T13:58:34Z",
-  "description": "Automatically switch outbound mode when the network changes.",
-  "repositoryUrl": "https://github.com/blankmagic/Surge",
-  "page": "https://son.zhiaon.top/modules/outbound-mode"
- },
- {
-  "name": "TUN Only",
-  "slug": "compatibility-mode",
-  "author": "blankmagic",
-  "category": "广告拦截",
-  "tags": [],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-11T13:58:34Z",
-  "description": "启用 TUN Only 模式，强制 80 端口的域名请求使用 HTTP 引擎处理并打开解密 TCP 流量",
-  "repositoryUrl": "https://github.com/blankmagic/Surge",
-  "page": "https://son.zhiaon.top/modules/compatibility-mode"
- },
- {
-  "name": "DNS",
-  "slug": "dns",
-  "author": "blankmagic",
-  "category": "网络工具",
-  "tags": [
-   "DNS"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-11T13:58:34Z",
-  "description": "Override system DNS settings and add local DNS mapping records.",
-  "repositoryUrl": "https://github.com/blankmagic/Surge",
-  "page": "https://son.zhiaon.top/modules/dns"
- },
- {
-  "name": "Game Console SNAT",
-  "slug": "gamemode",
-  "author": "blankmagic",
-  "category": "规则分流",
-  "tags": [
-   "DNS"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-11T13:58:33Z",
-  "description": "让 Surge 为 PlayStation、Xbox 和 Nintendo Switch 正确处理 SNAT 对话。只有当 Surge Mac 作为这些设备的路由器（Surge Mac 开启「增强模式」，修改游戏机的网络配置：1.IP 地址及子网掩码保持不变。2.网关设置成 Mac 的 IP 地址.3.DNS 设置为「198.18.0.2」）时才会有用（https://nssurge.zendesk.com/hc/zh-cn/articles/900000208886-Surge-Mac-路由模式特殊设备兼容说明）",
-  "repositoryUrl": "https://github.com/blankmagic/Surge",
-  "page": "https://son.zhiaon.top/modules/gamemode"
- },
- {
-  "name": "Github Private",
-  "slug": "githubprivate",
-  "author": "blankmagic",
-  "category": "广告拦截",
-  "tags": [],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-11T13:58:33Z",
-  "description": "Access GitHub private repositories",
-  "repositoryUrl": "https://github.com/blankmagic/Surge",
-  "page": "https://son.zhiaon.top/modules/githubprivate"
  },
  {
   "name": "Redirect",
@@ -24902,21 +24956,6 @@
   "page": "https://son.zhiaon.top/modules/ua4edge"
  },
  {
-  "name": "Block YouTube Advertising",
-  "slug": "youtube-2",
-  "author": "blankmagic",
-  "category": "流媒体",
-  "tags": [
-   "视频",
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-10T10:46:19Z",
-  "description": "For video advertising only",
-  "repositoryUrl": "https://github.com/blankmagic/Surge",
-  "page": "https://son.zhiaon.top/modules/youtube-2"
- },
- {
   "name": "🐻 哔哩哔哩漫画 [积分抢购]",
   "slug": "bilicomicsexchangepoints",
   "author": "NobyDa",
@@ -26068,20 +26107,6 @@
   "page": "https://son.zhiaon.top/modules/manhuaren"
  },
  {
-  "name": "Historical Price",
-  "slug": "historical-price-2",
-  "author": "blankmagic",
-  "category": "广告拦截",
-  "tags": [
-   "电商"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-10T10:43:36Z",
-  "description": "Display commodity historical price",
-  "repositoryUrl": "https://github.com/blankmagic/Surge",
-  "page": "https://son.zhiaon.top/modules/historical-price-2"
- },
- {
   "name": "Steampy监控-自动下单",
   "slug": "steampy-surge",
   "author": "anyehttp",
@@ -26282,47 +26307,6 @@
   "description": "Flush DNS：引用 1 个脚本。",
   "repositoryUrl": "https://github.com/Rabbit-Spec/Surge",
   "page": "https://son.zhiaon.top/modules/flush-dns"
- },
- {
-  "name": "Wikiwand",
-  "slug": "wikiwand",
-  "author": "blankmagic",
-  "category": "广告拦截",
-  "tags": [
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-10T08:17:07Z",
-  "description": "Wikipedia to Wikiwand",
-  "repositoryUrl": "https://github.com/blankmagic/Surge",
-  "page": "https://son.zhiaon.top/modules/wikiwand"
- },
- {
-  "name": "Wi-Fi Assist",
-  "slug": "wifi-assist",
-  "author": "blankmagic",
-  "category": "广告拦截",
-  "tags": [],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-10T08:17:06Z",
-  "description": "Surge will try to set up a connection with cellular data when the Wi-Fi network is poor.",
-  "repositoryUrl": "https://github.com/blankmagic/Surge",
-  "page": "https://son.zhiaon.top/modules/wifi-assist"
- },
- {
-  "name": "TikTok",
-  "slug": "tiktok",
-  "author": "blankmagic",
-  "category": "流媒体",
-  "tags": [
-   "社交",
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-11-10T08:17:04Z",
-  "description": "TikTok：重写请求与响应，覆盖 *.byteoversea.com 等 3 个域名。",
-  "repositoryUrl": "https://github.com/blankmagic/Surge",
-  "page": "https://son.zhiaon.top/modules/tiktok"
  },
  {
   "name": "面板-节点信息",

@@ -1,19 +1,33 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1870 个模块，最后同步：2026-12-29 07:11 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1869 个模块，最后同步：2026-12-29 19:59 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
+| [Streaming Check](https://son.zhiaon.top/modules/streaming-check) | blankmagic | 网络工具 | 1.0.0 | 2026-12-29 |
+| [GitHub Private](https://son.zhiaon.top/modules/github-private) | blankmagic | 广告拦截 | 1.0.0 | 2026-12-29 |
+| [天气 · 美标 AQI（iRingo）](https://son.zhiaon.top/modules/iringo-weatherkit-us) | VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM | Apple 服务 | 0.1.1 | 2026-12-29 |
+| [Surge MCP LAN](https://son.zhiaon.top/modules/surge-mcp-lan) | blankmagic | 广告拦截 | 1.0.0 | 2026-12-29 |
+| [Surge MCP Local](https://son.zhiaon.top/modules/surge-mcp-local) | blankmagic | 广告拦截 | 1.0.0 | 2026-12-29 |
+| [Network Notify](https://son.zhiaon.top/modules/network-notify) | blankmagic | 脚本增强 | 1.0.0 | 2026-12-29 |
+| [Sub Usage](https://son.zhiaon.top/modules/sub-usage) | blankmagic | 脚本增强 | 1.0.0 | 2026-12-29 |
+| [Hide VPN Icon](https://son.zhiaon.top/modules/hide-vpn-icon-3) | blankmagic | 广告拦截 | 1.0.0 | 2026-12-29 |
+| [DNS Panel](https://son.zhiaon.top/modules/dns-panel) | blankmagic | 网络工具 | 1.0.0 | 2026-12-29 |
+| [Capture](https://son.zhiaon.top/modules/capture) | blankmagic | 广告拦截 | 1.0.0 | 2026-12-29 |
+| [虎扑去广告](https://son.zhiaon.top/modules/module-36) | LHC | 广告拦截 | 1.0.0 | 2026-12-29 |
+| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 广告拦截 | 1.0.0 | 2026-12-29 |
+| [QUIC Allow](https://son.zhiaon.top/modules/quic-allow) | blankmagic | 广告拦截 | 1.0.0 | 2026-12-29 |
+| [Verbose Log](https://son.zhiaon.top/modules/verbose-log) | blankmagic | 广告拦截 | 1.0.0 | 2026-12-29 |
+| [网络IP信息](https://son.zhiaon.top/modules/ipinfo-panel) | 许舟 | 网络工具 | v1.2.1 | 2026-12-29 |
 | [ iRingo: 📺 TVKit (Rewrite)](https://son.zhiaon.top/modules/iringo-tvkit-rewrite) | VirgilClyne[https://github.com/VirgilClyne] | Apple 服务 | 1.0.0 | 2026-12-29 |
 | [ iRingo: 📺 TVKit](https://son.zhiaon.top/modules/iringo-tv) | VirgilClyne[https://github.com/VirgilClyne] | Apple 服务 | 4.0.1 | 2026-12-29 |
 | [DNS映射分流](https://son.zhiaon.top/modules/dns-4) | ConsHorGod | 网络工具 | 1.0.0 | 2026-12-28 |
 | [Hey京东！](https://son.zhiaon.top/modules/jdpure) | Hey-sayiwanna | 应用净化 | 23 | 2026-12-28 |
 | [ iRingo: 🌤 WeatherKit](https://son.zhiaon.top/modules/iringo-weatherkit) | VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM | Apple 服务 | 4.0.0 | 2026-12-28 |
 | [Geocaching 助手](https://son.zhiaon.top/modules/geocaching-helper) | FoKit | 广告拦截 | 1.0.0 | 2026-12-28 |
-| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 广告拦截 | 1.0.0 | 2026-12-28 |
 | [[顶部]HTTPDNS拦截器](https://son.zhiaon.top/modules/httpdns) | Servant9527 | 网络工具 | 1.0.0 | 2026-12-27 |
 | [NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-checkin) | zhiaon | 脚本增强 | v2.0.1 | 2026-12-27 |
 | [掌上京彩](https://son.zhiaon.top/modules/zhangshangjingcai) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
@@ -43,27 +57,21 @@
 | [Trakt 中文与播放器跳转](https://son.zhiaon.top/modules/trakt-zh-redirect) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
 | [TestFlight 多链接名额监控](https://son.zhiaon.top/modules/tf-monitor) | zhiaon | Apple 服务 | v1.0.2 | 2026-12-25 |
 | [淘宝去广告](https://son.zhiaon.top/modules/taobao) | zhiaon | 广告拦截 | v1.0.1 | 2026-12-25 |
-| [Spotify 增强](https://son.zhiaon.top/modules/spotify-enhance) | zhiaon | 流媒体 | v1.0.0 | 2026-12-25 |
-| [PingMe 自动助手](https://son.zhiaon.top/modules/pingme-auto) | zhiaon | 脚本增强 | v1.0.2 | 2026-12-25 |
-| [网络信息 𝕏](https://son.zhiaon.top/modules/network-info-2) | zhiaon | 网络工具 | v1.0.0 | 2026-12-25 |
-| [PAKO 自用去广告](https://son.zhiaon.top/modules/pako-adblock) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
-| [猫眼票房与影讯](https://son.zhiaon.top/modules/maoyan-2) | zhiaon | 网络工具 | v1.0.2 | 2026-12-25 |
-| [iKuuu 每日签到](https://son.zhiaon.top/modules/ikuuu) | zhiaon | 脚本增强 | v1.3.1 | 2026-12-25 |
-| [黑料不打烊净化](https://son.zhiaon.top/modules/heiliao-adblock) | zhiaon | 应用净化 | v1.0.0 | 2026-12-25 |
-| [GitHub 429 繁中修复](https://son.zhiaon.top/modules/github-429-zh-hant) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
-| [地震速报（中国地震台网）](https://son.zhiaon.top/modules/earthquake-alert) | zhiaon | 网络工具 | v1.2.2 | 2026-12-25 |
-| [酷安去广告](https://son.zhiaon.top/modules/coolapk-3) | zhiaon | 广告拦截 | v1.0.1 | 2026-12-25 |
-| [CF IP 优选工具](https://son.zhiaon.top/modules/cf-ip-optimizer) | zhiaon | 网络工具 | v3.7.3 | 2026-12-25 |
-| [彩云天气VIP解锁](https://son.zhiaon.top/modules/caiyun-weather) | zhiaon | 网络工具 | v1.0.1 | 2026-12-25 |
-| [百度贴吧签到](https://son.zhiaon.top/modules/baidu-tieba-checkin) | zhiaon | 脚本增强 | v1.0.5 | 2026-12-25 |
-| [Apple 推送代理](https://son.zhiaon.top/modules/apple-push-proxy) | zhiaon | 规则分流 | v1.0.0 | 2026-12-25 |
 
-## 广告拦截（1261）
+## 广告拦截（1262）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [GitHub Private](https://son.zhiaon.top/modules/github-private) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
+| [Surge MCP LAN](https://son.zhiaon.top/modules/surge-mcp-lan) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
+| [Surge MCP Local](https://son.zhiaon.top/modules/surge-mcp-local) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
+| [Hide VPN Icon](https://son.zhiaon.top/modules/hide-vpn-icon-3) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
+| [Capture](https://son.zhiaon.top/modules/capture) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
+| [虎扑去广告](https://son.zhiaon.top/modules/module-36) | LHC | 1.0.0 | 2026-12-29 | [仓库](https://github.com/Masamisuki/Tool) |
+| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 1.0.0 | 2026-12-29 | [仓库](https://github.com/Masamisuki/Tool) |
+| [QUIC Allow](https://son.zhiaon.top/modules/quic-allow) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
+| [Verbose Log](https://son.zhiaon.top/modules/verbose-log) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [Geocaching 助手](https://son.zhiaon.top/modules/geocaching-helper) | FoKit | 1.0.0 | 2026-12-28 | [仓库](https://github.com/FoKit/Scripts) |
-| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 1.0.0 | 2026-12-28 | [仓库](https://github.com/Masamisuki/Tool) |
 | [掌上京彩](https://son.zhiaon.top/modules/zhangshangjingcai) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [下厨房](https://son.zhiaon.top/modules/xiachufang) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [深圳通](https://son.zhiaon.top/modules/shenzhentong) | 奶思 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/fmz200/wool_scripts) |
@@ -107,7 +115,6 @@
 | [Talkatone分流及去广告](https://son.zhiaon.top/modules/talkatone-2) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
 | [三七去广告](https://son.zhiaon.top/modules/sanqi-adblock) | 阿紫 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [[底部]APP启动页去广告ultra+](https://son.zhiaon.top/modules/adultraplus) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
-| [虎扑去广告·纯净版](https://son.zhiaon.top/modules/module-36) | LHC | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Masamisuki/Tool) |
 | [Claude Login Reset](https://son.zhiaon.top/modules/claude-cookiecleaner) | Codex | 1.0.0 | 2026-12-21 | [仓库](https://github.com/WenJunDuan/Rlues) |
 | [Traffic Routing Rules](https://son.zhiaon.top/modules/routing-rules) | Siriusrry | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Siriusrry/Surge) |
 | [跳过代理列表](https://son.zhiaon.top/modules/skip-proxy-lists-2) | Servant9527 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Servant9527/Surge) |
@@ -1139,7 +1146,6 @@
 | [🍟 Fries: 💬 WeChat](https://son.zhiaon.top/modules/fries-wechat) | VirgilClyne | 1.0.0 | 2026-11-14 | [仓库](https://github.com/VirgilClyne/GetSomeFries) |
 | [📺 BiliBili: 🛡️ ADBlock (Rewrite)](https://son.zhiaon.top/modules/bilibili-adblock-workers) | ClydeTime[https://github.com/ClydeTime],VirgilClyne[https://github.com/VirgilClyne],app2smile[https://github.com/app2smi | 1.0.0 | 2026-11-14 | [仓库](https://github.com/BiliUniverse/ADBlock) |
 | [Google Rewrite](https://son.zhiaon.top/modules/google-2) | elnfnoosm | 1.0.0 | 2026-11-12 | [仓库](https://github.com/elnfnoosm/iOS_network) |
-| [Hide VPN Icon](https://son.zhiaon.top/modules/hide-vpn-icon-3) | blankmagic | 1.0.0 | 2026-11-11 | [仓库](https://github.com/blankmagic/Surge) |
 | [京东比价](https://son.zhiaon.top/modules/jd-price-3) | funnyzak | 1.0.0 | 2026-11-11 | [仓库](https://github.com/funnyzak/network-rules) |
 | [Weibo](https://son.zhiaon.top/modules/weibo-3) | Tartarus2014 | 1.0.0 | 2026-11-11 | [仓库](https://github.com/Tartarus2014/Surge-Script) |
 | [Hide VPN Icon](https://son.zhiaon.top/modules/hide-vpn-icon-2) | Rabbit-Spec | 1.0.0 | 2026-11-11 | [仓库](https://github.com/Rabbit-Spec/Surge) |
@@ -1149,8 +1155,6 @@
 | [酷安](https://son.zhiaon.top/modules/coolapk) | @RuCu6 | 1.0.0 | 2026-11-11 | [仓库](https://github.com/BlackSpacee/Surge) |
 | [京东去广告](https://son.zhiaon.top/modules/jd) | @RuCu6 | 1.0.0 | 2026-11-11 | [仓库](https://github.com/BlackSpacee/Surge) |
 | [哔哩哔哩去广告](https://son.zhiaon.top/modules/bilibili-remove-ads) | kokoryh[https://github.com/kokoryh] | 1.0.0 | 2026-11-11 | [仓库](https://github.com/gys619/surge-tools) |
-| [TUN Only](https://son.zhiaon.top/modules/compatibility-mode) | blankmagic | 1.0.0 | 2026-11-11 | [仓库](https://github.com/blankmagic/Surge) |
-| [Github Private](https://son.zhiaon.top/modules/githubprivate) | blankmagic | 1.0.0 | 2026-11-11 | [仓库](https://github.com/blankmagic/Surge) |
 | [Redirect](https://son.zhiaon.top/modules/redirect) | blackmatrix7 | 1.0.0 | 2026-11-11 | [仓库](https://github.com/BlackSpacee/Surge) |
 | [ASurge: WiFi Assist](https://son.zhiaon.top/modules/net-wifi-assist) | Aoang | 1.0.0 | 2026-11-11 | [仓库](https://github.com/Aoang/Surge) |
 | [番茄小说](https://son.zhiaon.top/modules/fanqienovel-2) | zqzess | 1.0.0 | 2026-11-11 | [仓库](https://github.com/zqzess/rule_for_quantumultX) |
@@ -1298,12 +1302,9 @@
 | [Zhihu](https://son.zhiaon.top/modules/zhihuwangye) | Tartarus2014 | 1.0.0 | 2026-11-10 | [仓库](https://github.com/Tartarus2014/Surge-Script) |
 | [Zhihu_Desktop](https://son.zhiaon.top/modules/zhihu-desktop) | funnyzak | 1.0.0 | 2026-11-10 | [仓库](https://github.com/funnyzak/network-rules) |
 | [漫画人](https://son.zhiaon.top/modules/manhuaren) | Tartarus2014 | 1.0.0 | 2026-11-10 | [仓库](https://github.com/Tartarus2014/Surge-Script) |
-| [Historical Price](https://son.zhiaon.top/modules/historical-price-2) | blankmagic | 1.0.0 | 2026-11-10 | [仓库](https://github.com/blankmagic/Surge) |
 | [Q-Search](https://son.zhiaon.top/modules/q-search) | funnyzak | 1.0.0 | 2026-11-10 | [仓库](https://github.com/funnyzak/network-rules) |
 | [TaoBao Price](https://son.zhiaon.top/modules/tb-price) | funnyzak | 1.0.0 | 2026-11-10 | [仓库](https://github.com/funnyzak/network-rules) |
 | [VidHub替换user-agent](https://son.zhiaon.top/modules/vidhub-user-agent) | anyehttp | 1.0.0 | 2026-11-10 | [仓库](https://github.com/anyehttp/quantumult-x) |
-| [Wikiwand](https://son.zhiaon.top/modules/wikiwand) | blankmagic | 1.0.0 | 2026-11-10 | [仓库](https://github.com/blankmagic/Surge) |
-| [Wi-Fi Assist](https://son.zhiaon.top/modules/wifi-assist) | blankmagic | 1.0.0 | 2026-11-10 | [仓库](https://github.com/blankmagic/Surge) |
 | [历史价格](https://son.zhiaon.top/modules/historyprice) | deezertidal | 1.0.0 | 2026-11-10 | [仓库](https://github.com/deezertidal/shadowrocket-rules) |
 | [Zhihu](https://son.zhiaon.top/modules/zhihuopt) | deezertidal | 1.0.0 | 2026-11-10 | [仓库](https://github.com/deezertidal/shadowrocket-rules) |
 | [Ali-DoQ](https://son.zhiaon.top/modules/dns-quic) | cc63 | 1.0.0 | 2026-11-10 | [仓库](https://github.com/cc63/Surge) |
@@ -1328,6 +1329,9 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [Streaming Check](https://son.zhiaon.top/modules/streaming-check) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
+| [DNS Panel](https://son.zhiaon.top/modules/dns-panel) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
+| [网络IP信息](https://son.zhiaon.top/modules/ipinfo-panel) | 许舟 | v1.2.1 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [DNS映射分流](https://son.zhiaon.top/modules/dns-4) | ConsHorGod | 1.0.0 | 2026-12-28 | [仓库](https://github.com/ConsHorGod/Surge) |
 | [[顶部]HTTPDNS拦截器](https://son.zhiaon.top/modules/httpdns) | Servant9527 | 1.0.0 | 2026-12-27 | [仓库](https://github.com/Servant9527/Surge) |
 | [网络信息 𝕏](https://son.zhiaon.top/modules/network-info-2) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
@@ -1351,7 +1355,6 @@
 | [追更提醒](https://son.zhiaon.top/modules/episode-watch) | zhiaon | v1.4.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [DNS 清理缓存](https://son.zhiaon.top/modules/dnsrefresh) | zhiaon | v1.0.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [API余额总览](https://son.zhiaon.top/modules/api-balance-overview) | zhiaon | v1.0.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
-| [网络IP信息](https://son.zhiaon.top/modules/ipinfo-panel) | 许舟 | v1.2.1 | 2026-12-24 | [仓库](https://github.com/blankmagic/Surge) |
 | [国内外DNS分流](https://son.zhiaon.top/modules/dns-split-cn) | zhiaon | v1.1.1 | 2026-12-24 | [仓库](https://github.com/zhiaon/Modules) |
 | [彩云天气去广告](https://son.zhiaon.top/modules/colorfulclouds-remove-ads) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
 | [网络诊断雷达](https://son.zhiaon.top/modules/network-radar) | 三仔 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
@@ -1452,8 +1455,6 @@
 | [机场流量信息](https://son.zhiaon.top/modules/sub-info) | Rabbit-Spec | 1.0.0 | 2026-11-11 | [仓库](https://github.com/Rabbit-Spec/Surge) |
 | [ASurge: MitM](https://son.zhiaon.top/modules/mitm) | Aoang | 1.0.0 | 2026-11-11 | [仓库](https://github.com/Aoang/Surge) |
 | [面板-流媒体检测](https://son.zhiaon.top/modules/test) | cc63 | 1.0.0 | 2026-11-11 | [仓库](https://github.com/cc63/Surge) |
-| [MitM All](https://son.zhiaon.top/modules/mitm-all) | blankmagic | 1.0.0 | 2026-11-11 | [仓库](https://github.com/blankmagic/Surge) |
-| [DNS](https://son.zhiaon.top/modules/dns) | blankmagic | 1.0.0 | 2026-11-11 | [仓库](https://github.com/blankmagic/Surge) |
 | [ASurge: DNS Mapping](https://son.zhiaon.top/modules/dns-mapping) | Aoang | 1.0.0 | 2026-11-10 | [仓库](https://github.com/Aoang/Surge) |
 | [DNS Fake No IP](https://son.zhiaon.top/modules/dns-fake-no-ip) | bit-kitchen | 1.0.0 | 2026-11-10 | [仓库](https://github.com/bit-kitchen/sgmodule) |
 | [倒数日](https://son.zhiaon.top/modules/daysmatter) | zqzess | 1.0.0 | 2026-11-10 | [仓库](https://github.com/zqzess/rule_for_quantumultX) |
@@ -1525,10 +1526,12 @@
 | [DNSPod-DoH](https://son.zhiaon.top/modules/dnspod-doh) | Rabbit-Spec | 1.0.0 | 2026-11-10 | [仓库](https://github.com/Rabbit-Spec/Surge) |
 | [阿里 DNS](https://son.zhiaon.top/modules/alidns) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 
-## 脚本增强（152）
+## 脚本增强（153）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [Network Notify](https://son.zhiaon.top/modules/network-notify) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
+| [Sub Usage](https://son.zhiaon.top/modules/sub-usage) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-checkin) | zhiaon | v2.0.1 | 2026-12-27 | [仓库](https://github.com/zhiaon/Modules) |
 | [小黑盒签到](https://son.zhiaon.top/modules/xiaoheihe-checkin) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [WeTalk 自动助手](https://son.zhiaon.top/modules/wetalk-auto) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
@@ -1599,7 +1602,6 @@
 | [中国电信 Cookie](https://son.zhiaon.top/modules/get-10000-cookie) | FoKit | 1.0.0 | 2026-11-14 | [仓库](https://github.com/FoKit/Scripts) |
 | [京东 WSKEY](https://son.zhiaon.top/modules/get-jd-wskey) | FoKit | 1.0.0 | 2026-11-14 | [仓库](https://github.com/FoKit/Scripts) |
 | [JD iOS Tasks&Cookies Module](https://son.zhiaon.top/modules/jd-2) | Tartarus2014 | 1.0.0 | 2026-11-11 | [仓库](https://github.com/Tartarus2014/Surge-Script) |
-| [Auto Outbound Mode](https://son.zhiaon.top/modules/outbound-mode) | blankmagic | 1.0.0 | 2026-11-11 | [仓库](https://github.com/blankmagic/Surge) |
 | [kuaishou Rewrite](https://son.zhiaon.top/modules/kuaishou-2) | yxjxx | 1.0.0 | 2026-11-11 | [仓库](https://github.com/yxjxx/Maintaining-Scripts) |
 | [腾讯大王卡动态免流@prod](https://son.zhiaon.top/modules/tencent-2) | gsons | 1.0.0 | 2026-11-11 | [仓库](https://github.com/gsons/boxjs) |
 | [Bing](https://son.zhiaon.top/modules/bing-3) | yxjxx | 1.0.0 | 2026-11-11 | [仓库](https://github.com/yxjxx/Maintaining-Scripts) |
@@ -1686,6 +1688,7 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [天气 · 美标 AQI（iRingo）](https://son.zhiaon.top/modules/iringo-weatherkit-us) | VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM | 0.1.1 | 2026-12-29 | [仓库](https://github.com/nuvora-f44c84/surge-modules) |
 | [ iRingo: 📺 TVKit (Rewrite)](https://son.zhiaon.top/modules/iringo-tvkit-rewrite) | VirgilClyne[https://github.com/VirgilClyne] | 1.0.0 | 2026-12-29 | [仓库](https://github.com/NSRingo/TVKit) |
 | [ iRingo: 📺 TVKit](https://son.zhiaon.top/modules/iringo-tv) | VirgilClyne[https://github.com/VirgilClyne] | 4.0.1 | 2026-12-29 | [仓库](https://github.com/NSRingo/TVKit) |
 | [ iRingo: 🌤 WeatherKit](https://son.zhiaon.top/modules/iringo-weatherkit) | VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM | 4.0.0 | 2026-12-28 | [仓库](https://github.com/NSRingo/WeatherKit) |
@@ -1701,7 +1704,6 @@
 | [Siri 大模型](https://son.zhiaon.top/modules/siri-llm) | baby | 1.6.0 | 2026-12-15 | [仓库](https://github.com/Rabbit-Spec/Surge) |
 | [Siri 与聚焦搜索（iRingo）](https://son.zhiaon.top/modules/iringo-siri-spotlight) | VirgilClyne[https://github.com/VirgilClyne] | 0.1.1 | 2026-11-17 | [仓库](https://github.com/nuvora-f44c84/surge-modules) |
 | [TestFlight · 区域与通用应用（iRingo）](https://son.zhiaon.top/modules/iringo-testflight-2) | VirgilClyne[https://github.com/VirgilClyne] | 0.1.1 | 2026-11-17 | [仓库](https://github.com/nuvora-f44c84/surge-modules) |
-| [天气 · 美标 AQI（iRingo）](https://son.zhiaon.top/modules/iringo-weatherkit-us) | VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM | 0.1.1 | 2026-11-17 | [仓库](https://github.com/nuvora-f44c84/surge-modules) |
 | [TestFlight 解锁](https://son.zhiaon.top/modules/testflight-2) | MeChenCC | 1.0.0 | 2026-11-17 | [仓库](https://github.com/MeChenCC/Surge-sgmodule) |
 | [Apple News](https://son.zhiaon.top/modules/apple-news-2) | Cyberenchanter | 1.0.0 | 2026-11-17 | [仓库](https://github.com/Cyberenchanter/surge-scripts) |
 | [ iRingo: ✈ TestFlight](https://son.zhiaon.top/modules/iringo-testflight) | VirgilClyne[https://github.com/VirgilClyne] | 3.4.0 | 2026-11-14 | [仓库](https://github.com/NSRingo/TestFlight) |
@@ -1772,7 +1774,7 @@
 | [TestFlight区域限制解除](https://son.zhiaon.top/modules/testflight) | NobyDa | 1.0.0 | 2026-11-10 | [仓库](https://github.com/Rabbit-Spec/Surge) |
 | [TestFlight账户管理](https://son.zhiaon.top/modules/testflightaccount) | NobyDa | 1.0.0 | 2026-11-10 | [仓库](https://github.com/NobyDa/Script) |
 
-## 流媒体（67）
+## 流媒体（65）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
@@ -1830,7 +1832,6 @@
 | [StartUpAds](https://son.zhiaon.top/modules/startupads) | gys619 | 1.0.0 | 2026-11-10 | [仓库](https://github.com/gys619/surge-tools) |
 | [Ad rewrite rules, By NobyDa](https://son.zhiaon.top/modules/rewriterules) | NobyDa | 1.0.0 | 2026-11-10 | [仓库](https://github.com/NobyDa/Script) |
 | [Disney+评分](https://son.zhiaon.top/modules/disneyrating) | NobyDa | 1.0.0 | 2026-11-10 | [仓库](https://github.com/NobyDa/Script) |
-| [Block YouTube Advertising](https://son.zhiaon.top/modules/youtube-2) | blankmagic | 1.0.0 | 2026-11-10 | [仓库](https://github.com/blankmagic/Surge) |
 | [TikTok Unlock for KR](https://son.zhiaon.top/modules/tiktok-kr) | ppproxy | 1.0.0 | 2026-11-10 | [仓库](https://github.com/ppproxy/4surge) |
 | [Old URL Rewrite rules for Advertising](https://son.zhiaon.top/modules/urlrewrite4ad) | ppproxy | 1.0.0 | 2026-11-10 | [仓库](https://github.com/ppproxy/4surge) |
 | [TikTok UK](https://son.zhiaon.top/modules/tiktokuk) | Tartarus2014 | 1.0.0 | 2026-11-10 | [仓库](https://github.com/Tartarus2014/Surge-Script) |
@@ -1840,7 +1841,6 @@
 | [TikTok TW](https://son.zhiaon.top/modules/tiktoktw) | Tartarus2014 | 1.0.0 | 2026-11-10 | [仓库](https://github.com/Tartarus2014/Surge-Script) |
 | [TikTok US](https://son.zhiaon.top/modules/tiktokus) | Tartarus2014 | 1.0.0 | 2026-11-10 | [仓库](https://github.com/Tartarus2014/Surge-Script) |
 | [YouTube](https://son.zhiaon.top/modules/youtubeads) | Tartarus2014 | 1.0.0 | 2026-11-10 | [仓库](https://github.com/Tartarus2014/Surge-Script) |
-| [TikTok](https://son.zhiaon.top/modules/tiktok) | blankmagic | 1.0.0 | 2026-11-10 | [仓库](https://github.com/blankmagic/Surge) |
 | [Youtube (Music) Enhance](https://son.zhiaon.top/modules/youtube-enhance) | Maasea | 1.0.0 | 2026-11-10 | [仓库](https://github.com/Maasea/sgmodule) |
 | [Bilibili Helper](https://son.zhiaon.top/modules/bilibili-helper) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 
@@ -1893,7 +1893,7 @@
 | [酷我会员](https://son.zhiaon.top/modules/kuwovip) | NobyDa | 1.0.0 | 2026-11-10 | [仓库](https://github.com/deezertidal/shadowrocket-rules) |
 | [扫描全能王](https://son.zhiaon.top/modules/camscanner) | chxm1023 | 1.0.0 | 2026-11-10 | [仓库](https://github.com/BlackSpacee/Surge) |
 
-## 规则分流（25）
+## 规则分流（24）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
@@ -1915,7 +1915,6 @@
 | [SSH Local](https://son.zhiaon.top/modules/ssh) | Cyberenchanter | 1.0.0 | 2026-11-17 | [仓库](https://github.com/Cyberenchanter/surge-scripts) |
 | [Blizzard Override](https://son.zhiaon.top/modules/blz) | Cyberenchanter | 1.0.0 | 2026-11-17 | [仓库](https://github.com/Cyberenchanter/surge-scripts) |
 | [🍟 Fries: 🌐 ASN China](https://son.zhiaon.top/modules/asn-china) | VirgilClyne | 1.0.0 | 2026-11-14 | [仓库](https://github.com/VirgilClyne/GetSomeFries) |
-| [Game Console SNAT](https://son.zhiaon.top/modules/gamemode) | blankmagic | 1.0.0 | 2026-11-11 | [仓库](https://github.com/blankmagic/Surge) |
 | [All about Reddit](https://son.zhiaon.top/modules/reddit-2) | ppproxy | 1.0.0 | 2026-11-11 | [仓库](https://github.com/ppproxy/4surge) |
 | [News+](https://son.zhiaon.top/modules/news) | cc63 | 1.0.0 | 2026-11-10 | [仓库](https://github.com/cc63/Surge) |
 | [Fake IP for gstatic](https://son.zhiaon.top/modules/dns-fake-ip-gstatic) | bit-kitchen | 1.0.0 | 2026-11-10 | [仓库](https://github.com/bit-kitchen/sgmodule) |
