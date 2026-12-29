@@ -1,5 +1,49 @@
 [
  {
+  "name": " iRingo: 📺 TVKit (Rewrite)",
+  "slug": "iringo-tvkit-rewrite",
+  "author": "VirgilClyne[https://github.com/VirgilClyne]",
+  "category": "Apple 服务",
+  "tags": [
+   "视频",
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-29T04:02:21Z",
+  "description": "全面自定义「TV app」功能",
+  "repositoryUrl": "https://github.com/NSRingo/TVKit",
+  "page": "https://son.zhiaon.top/modules/iringo-tvkit-rewrite"
+ },
+ {
+  "name": " iRingo: 📺 TVKit",
+  "slug": "iringo-tv",
+  "author": "VirgilClyne[https://github.com/VirgilClyne]",
+  "category": "Apple 服务",
+  "tags": [
+   "视频",
+   "重写"
+  ],
+  "version": "4.0.1",
+  "updatedAt": "2026-12-29T03:02:19Z",
+  "description": "全面自定义「TV app」功能",
+  "repositoryUrl": "https://github.com/NSRingo/TVKit",
+  "page": "https://son.zhiaon.top/modules/iringo-tv"
+ },
+ {
+  "name": "DNS映射分流",
+  "slug": "dns-4",
+  "author": "ConsHorGod",
+  "category": "网络工具",
+  "tags": [
+   "DNS"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-28T23:01:55Z",
+  "description": "DNS映射分流：模块内容见原始配置。",
+  "repositoryUrl": "https://github.com/ConsHorGod/Surge",
+  "page": "https://son.zhiaon.top/modules/dns-4"
+ },
+ {
   "name": "Hey京东！",
   "slug": "jdpure",
   "author": "Hey-sayiwanna",
@@ -14,20 +58,6 @@
   "description": "支持京东 16.2.0、京东外卖 16.1.83。优化：启动时不再干等一个不存在的地址；编辑参数全部去掉，开关统一放进 App。自定义：京东「我的 → 设置 → 去广告设置」。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/jdpure"
- },
- {
-  "name": "DNS映射分流",
-  "slug": "dns-4",
-  "author": "ConsHorGod",
-  "category": "网络工具",
-  "tags": [
-   "DNS"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-28T17:02:24Z",
-  "description": "DNS映射分流：模块内容见原始配置。",
-  "repositoryUrl": "https://github.com/ConsHorGod/Surge",
-  "page": "https://son.zhiaon.top/modules/dns-4"
  },
  {
   "name": " iRingo: 🌤 WeatherKit",
@@ -6745,21 +6775,6 @@
   "description": "去除常见的广告和部分多余的模块",
   "repositoryUrl": "https://github.com/fmz200/wool_scripts",
   "page": "https://son.zhiaon.top/modules/weibo-4"
- },
- {
-  "name": " iRingo: 📺 TVKit",
-  "slug": "iringo-tv",
-  "author": "VirgilClyne[https://github.com/VirgilClyne]",
-  "category": "Apple 服务",
-  "tags": [
-   "视频",
-   "重写"
-  ],
-  "version": "4.0.0",
-  "updatedAt": "2026-12-12T11:24:43Z",
-  "description": "全面自定义「TV app」功能",
-  "repositoryUrl": "https://github.com/NSRingo/TVKit",
-  "page": "https://son.zhiaon.top/modules/iringo-tv"
  },
  {
   "name": "🍿️ DualSubs: 🎵 Spotify",
