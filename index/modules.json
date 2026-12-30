@@ -1,5 +1,35 @@
 [
  {
+  "name": " iRingo: 🌤 WeatherKit",
+  "slug": "iringo-weatherkit",
+  "author": "VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM",
+  "category": "Apple 服务",
+  "tags": [
+   "视频",
+   "解锁"
+  ],
+  "version": "4.0.1",
+  "updatedAt": "2026-12-30T11:39:56Z",
+  "description": "iOS 18 & macOS 15 & watchOS 11\\n1.解锁全部天气功能\\n2.修改空气质量数据\\n3.修改下一小时降水数据\\n4.修改天气数据\\n5.修改天气预警数据",
+  "repositoryUrl": "https://github.com/NSRingo/WeatherKit",
+  "page": "https://son.zhiaon.top/modules/iringo-weatherkit"
+ },
+ {
+  "name": "X(Twitter)网页版去广告",
+  "slug": "xwebads",
+  "author": "奶思[https://github.com/fmz200]",
+  "category": "广告拦截",
+  "tags": [
+   "社交",
+   "去广告"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-30T10:02:06Z",
+  "description": "移除网页版 X (Twitter) 广告。",
+  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
+  "page": "https://son.zhiaon.top/modules/xwebads"
+ },
+ {
   "name": "自用去广告合集",
   "slug": "module-40",
   "author": "#!category=去广告",
@@ -10,7 +40,7 @@
    "反追踪"
   ],
   "version": "1.0.0",
-  "updatedAt": "2026-12-30T04:01:40Z",
+  "updatedAt": "2026-12-30T07:01:57Z",
   "description": "去除开屏与信息流广告",
   "repositoryUrl": "https://github.com/Masamisuki/Tool",
   "page": "https://son.zhiaon.top/modules/module-40"
@@ -263,21 +293,6 @@
   "description": "支持京东 16.2.0、京东外卖 16.1.83。优化：启动时不再干等一个不存在的地址；编辑参数全部去掉，开关统一放进 App。自定义：京东「我的 → 设置 → 去广告设置」。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/jdpure"
- },
- {
-  "name": " iRingo: 🌤 WeatherKit",
-  "slug": "iringo-weatherkit",
-  "author": "VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM",
-  "category": "Apple 服务",
-  "tags": [
-   "视频",
-   "解锁"
-  ],
-  "version": "4.0.0",
-  "updatedAt": "2026-12-28T15:55:15Z",
-  "description": "iOS 18 & macOS 15 & watchOS 11\\n1.解锁全部天气功能\\n2.修改空气质量数据\\n3.修改下一小时降水数据\\n4.修改天气数据\\n5.修改天气预警数据",
-  "repositoryUrl": "https://github.com/NSRingo/WeatherKit",
-  "page": "https://son.zhiaon.top/modules/iringo-weatherkit"
  },
  {
   "name": "Geocaching 助手",
@@ -6902,20 +6917,6 @@
   "description": "支持微博 16.12.0、微博轻享版 7.2.9。主要功能：去除开屏广告及点赞领钱等各类弹窗广告，去信息流、评论区广告，封掉任务中心，精简首页和我的页面。自定义：模块参数（隐藏顶栏推荐、屏蔽投票微博、精简评论区等）；轻享版另在「我 → 设置 → 极简模式」。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/weibopure"
- },
- {
-  "name": "X(Twitter)网页版去广告",
-  "slug": "xwebads",
-  "author": "奶思[https://github.com/fmz200]",
-  "category": "广告拦截",
-  "tags": [
-   "去广告"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-12T15:49:49Z",
-  "description": "移除网页版 X (Twitter) 广告。",
-  "repositoryUrl": "https://github.com/fmz200/wool_scripts",
-  "page": "https://son.zhiaon.top/modules/xwebads"
  },
  {
   "name": "微博去广告&净化",

@@ -1,12 +1,14 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1869 个模块，最后同步：2026-12-30 06:33 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1869 个模块，最后同步：2026-12-30 19:34 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
+| [ iRingo: 🌤 WeatherKit](https://son.zhiaon.top/modules/iringo-weatherkit) | VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM | Apple 服务 | 4.0.1 | 2026-12-30 |
+| [X(Twitter)网页版去广告](https://son.zhiaon.top/modules/xwebads) | 奶思[https://github.com/fmz200] | 广告拦截 | 1.0.0 | 2026-12-30 |
 | [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 广告拦截 | 1.0.0 | 2026-12-30 |
 | [Streaming Check](https://son.zhiaon.top/modules/streaming-check) | blankmagic | 网络工具 | 1.0.0 | 2026-12-29 |
 | [GitHub Private](https://son.zhiaon.top/modules/github-private) | blankmagic | 广告拦截 | 1.0.0 | 2026-12-29 |
@@ -26,7 +28,6 @@
 | [ iRingo: 📺 TVKit](https://son.zhiaon.top/modules/iringo-tv) | VirgilClyne[https://github.com/VirgilClyne] | Apple 服务 | 4.0.1 | 2026-12-29 |
 | [DNS映射分流](https://son.zhiaon.top/modules/dns-4) | ConsHorGod | 网络工具 | 1.0.0 | 2026-12-28 |
 | [Hey京东！](https://son.zhiaon.top/modules/jdpure) | Hey-sayiwanna | 应用净化 | 23 | 2026-12-28 |
-| [ iRingo: 🌤 WeatherKit](https://son.zhiaon.top/modules/iringo-weatherkit) | VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM | Apple 服务 | 4.0.0 | 2026-12-28 |
 | [Geocaching 助手](https://son.zhiaon.top/modules/geocaching-helper) | FoKit | 广告拦截 | 1.0.0 | 2026-12-28 |
 | [[顶部]HTTPDNS拦截器](https://son.zhiaon.top/modules/httpdns) | Servant9527 | 网络工具 | 1.0.0 | 2026-12-27 |
 | [NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-checkin) | zhiaon | 脚本增强 | v2.0.1 | 2026-12-27 |
@@ -56,12 +57,12 @@
 | [WeTalk 自动助手](https://son.zhiaon.top/modules/wetalk-auto) | zhiaon | 脚本增强 | v1.0.0 | 2026-12-25 |
 | [Trakt 中文与播放器跳转](https://son.zhiaon.top/modules/trakt-zh-redirect) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
 | [TestFlight 多链接名额监控](https://son.zhiaon.top/modules/tf-monitor) | zhiaon | Apple 服务 | v1.0.2 | 2026-12-25 |
-| [淘宝去广告](https://son.zhiaon.top/modules/taobao) | zhiaon | 广告拦截 | v1.0.1 | 2026-12-25 |
 
 ## 广告拦截（1262）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [X(Twitter)网页版去广告](https://son.zhiaon.top/modules/xwebads) | 奶思[https://github.com/fmz200] | 1.0.0 | 2026-12-30 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 1.0.0 | 2026-12-30 | [仓库](https://github.com/Masamisuki/Tool) |
 | [GitHub Private](https://son.zhiaon.top/modules/github-private) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [Surge MCP LAN](https://son.zhiaon.top/modules/surge-mcp-lan) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
@@ -386,7 +387,6 @@
 | [ipv6開關模塊](https://son.zhiaon.top/modules/ipv6-2) | ConsHorGod | 1.0.0 | 2026-12-19 | [仓库](https://github.com/ConsHorGod/Surge) |
 | [Telegram优化Pro v2](https://son.zhiaon.top/modules/telegram-7) | ConsHorGod | 1.0.0 | 2026-12-19 | [仓库](https://github.com/ConsHorGod/Surge) |
 | [Hey淘宝闪购！](https://son.zhiaon.top/modules/taobaoflashpure-2) | Hey-sayiwanna | 29 | 2026-12-17 | [仓库](https://github.com/Hey-sayiwanna/Surge-Modules) |
-| [X(Twitter)网页版去广告](https://son.zhiaon.top/modules/xwebads) | 奶思[https://github.com/fmz200] | 1.0.0 | 2026-12-12 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [TG链接跳转客户端](https://son.zhiaon.top/modules/tg-client-jump) | zhiaon | v1.0.0 | 2026-12-09 | [仓库](https://github.com/zhiaon/Modules) |
 | [作业帮](https://son.zhiaon.top/modules/zuoyebang) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [掌阅](https://son.zhiaon.top/modules/ireader) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
@@ -1688,10 +1688,10 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [ iRingo: 🌤 WeatherKit](https://son.zhiaon.top/modules/iringo-weatherkit) | VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM | 4.0.1 | 2026-12-30 | [仓库](https://github.com/NSRingo/WeatherKit) |
 | [天气 · 美标 AQI（iRingo）](https://son.zhiaon.top/modules/iringo-weatherkit-us) | VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM | 0.1.1 | 2026-12-29 | [仓库](https://github.com/nuvora-f44c84/surge-modules) |
 | [ iRingo: 📺 TVKit (Rewrite)](https://son.zhiaon.top/modules/iringo-tvkit-rewrite) | VirgilClyne[https://github.com/VirgilClyne] | 1.0.0 | 2026-12-29 | [仓库](https://github.com/NSRingo/TVKit) |
 | [ iRingo: 📺 TVKit](https://son.zhiaon.top/modules/iringo-tv) | VirgilClyne[https://github.com/VirgilClyne] | 4.0.1 | 2026-12-29 | [仓库](https://github.com/NSRingo/TVKit) |
-| [ iRingo: 🌤 WeatherKit](https://son.zhiaon.top/modules/iringo-weatherkit) | VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM | 4.0.0 | 2026-12-28 | [仓库](https://github.com/NSRingo/WeatherKit) |
 | [TestFlight 多链接名额监控](https://son.zhiaon.top/modules/tf-monitor) | zhiaon | v1.0.2 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [App Store降价提醒](https://son.zhiaon.top/modules/appstore-price-alert) | zhiaon | v1.0.1 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [ iRingo: 📍 LocationService.sgmodule](https://son.zhiaon.top/modules/iringo-locationservice) | VirgilClyne[https://github.com/VirgilClyne] | 1.0.1 | 2026-12-23 | [仓库](https://github.com/WenJunDuan/Rlues) |
