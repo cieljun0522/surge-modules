@@ -1,12 +1,13 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1869 个模块，最后同步：2026-12-29 19:59 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1869 个模块，最后同步：2026-12-30 06:33 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
+| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 广告拦截 | 1.0.0 | 2026-12-30 |
 | [Streaming Check](https://son.zhiaon.top/modules/streaming-check) | blankmagic | 网络工具 | 1.0.0 | 2026-12-29 |
 | [GitHub Private](https://son.zhiaon.top/modules/github-private) | blankmagic | 广告拦截 | 1.0.0 | 2026-12-29 |
 | [天气 · 美标 AQI（iRingo）](https://son.zhiaon.top/modules/iringo-weatherkit-us) | VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM | Apple 服务 | 0.1.1 | 2026-12-29 |
@@ -18,7 +19,6 @@
 | [DNS Panel](https://son.zhiaon.top/modules/dns-panel) | blankmagic | 网络工具 | 1.0.0 | 2026-12-29 |
 | [Capture](https://son.zhiaon.top/modules/capture) | blankmagic | 广告拦截 | 1.0.0 | 2026-12-29 |
 | [虎扑去广告](https://son.zhiaon.top/modules/module-36) | LHC | 广告拦截 | 1.0.0 | 2026-12-29 |
-| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 广告拦截 | 1.0.0 | 2026-12-29 |
 | [QUIC Allow](https://son.zhiaon.top/modules/quic-allow) | blankmagic | 广告拦截 | 1.0.0 | 2026-12-29 |
 | [Verbose Log](https://son.zhiaon.top/modules/verbose-log) | blankmagic | 广告拦截 | 1.0.0 | 2026-12-29 |
 | [网络IP信息](https://son.zhiaon.top/modules/ipinfo-panel) | 许舟 | 网络工具 | v1.2.1 | 2026-12-29 |
@@ -62,13 +62,13 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 1.0.0 | 2026-12-30 | [仓库](https://github.com/Masamisuki/Tool) |
 | [GitHub Private](https://son.zhiaon.top/modules/github-private) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [Surge MCP LAN](https://son.zhiaon.top/modules/surge-mcp-lan) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [Surge MCP Local](https://son.zhiaon.top/modules/surge-mcp-local) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [Hide VPN Icon](https://son.zhiaon.top/modules/hide-vpn-icon-3) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [Capture](https://son.zhiaon.top/modules/capture) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [虎扑去广告](https://son.zhiaon.top/modules/module-36) | LHC | 1.0.0 | 2026-12-29 | [仓库](https://github.com/Masamisuki/Tool) |
-| [自用去广告合集](https://son.zhiaon.top/modules/module-40) | #!category=去广告 | 1.0.0 | 2026-12-29 | [仓库](https://github.com/Masamisuki/Tool) |
 | [QUIC Allow](https://son.zhiaon.top/modules/quic-allow) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [Verbose Log](https://son.zhiaon.top/modules/verbose-log) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [Geocaching 助手](https://son.zhiaon.top/modules/geocaching-helper) | FoKit | 1.0.0 | 2026-12-28 | [仓库](https://github.com/FoKit/Scripts) |
