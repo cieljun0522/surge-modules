@@ -9,11 +9,71 @@
    "签到",
    "定时任务"
   ],
-  "version": "v2.0.4",
-  "updatedAt": "2026-12-31T06:08:29Z",
+  "version": "v2.0.5",
+  "updatedAt": "2026-12-31T16:07:20Z",
   "description": "自动抓取或手动填写 Cookie，支持多账号、固定/随机签到、每日一至两次定时与补签、Cookie 到期提醒及 Telegram Bot 详细推送。",
   "repositoryUrl": "https://github.com/zhiaon/Modules",
   "page": "https://son.zhiaon.top/modules/nodeseek-checkin"
+ },
+ {
+  "name": "虎扑去广告",
+  "slug": "module-36",
+  "author": "Lhc",
+  "category": "广告拦截",
+  "tags": [
+   "去广告",
+   "解锁",
+   "反追踪"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-31T14:01:46Z",
+  "description": "移除虎扑开屏/插屏广告、激励免广告弹窗、信息流广告位；清理「我的」页广告卡、推广九宫格与「评分插眼/播客订阅」入口；删除所有专区顶部运营横幅、新闻流「AI工坊」伪装帖、比赛详情页的「比赛预测/情报/指数/游戏」tab；首页赛程下方游戏运营位（球星卡/皮卡丘）与各频道游戏推广入口（电竞工坊/冠军经理/足球游戏/AI工坊/NBA游戏），并将「主队」调到「数据/积分榜」之前；以及搜索栏「大家都在搜」提示词、搜索页影视榜/游戏榜等榜单（保留「大家都在搜」热词与话题榜）、首页推荐流「AI工坊」游戏帖（如李赔光模拟器）。已剔除对界面无效的会员卡规则。",
+  "repositoryUrl": "https://github.com/Masamisuki/Tool",
+  "page": "https://son.zhiaon.top/modules/module-36"
+ },
+ {
+  "name": "自用去广告合集",
+  "slug": "module-40",
+  "author": "Lhc",
+  "category": "广告拦截",
+  "tags": [
+   "电商",
+   "去广告",
+   "反追踪"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-31T14:01:45Z",
+  "description": "去除开屏与信息流广告",
+  "repositoryUrl": "https://github.com/Masamisuki/Tool",
+  "page": "https://son.zhiaon.top/modules/module-40"
+ },
+ {
+  "name": "VPS流量监控",
+  "slug": "vps-traffic",
+  "author": "Servant9527",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-31T12:14:03Z",
+  "description": "显示VPS本月上下行流量, 数据每2分钟更新, 已去除BJ, 更新: 2026-12-31 20:13",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/vps-traffic"
+ },
+ {
+  "name": "天气 · 美标 AQI（iRingo）",
+  "slug": "iringo-weatherkit-us",
+  "author": "VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM",
+  "category": "Apple 服务",
+  "tags": [
+   "视频"
+  ],
+  "version": "0.1.1",
+  "updatedAt": "2026-12-31T11:44:15Z",
+  "description": "0.1.1 测试版。使用官方 WeatherKit v4.1.1 脚本（由本仓库 raw 地址直供并每日自动巡检上游更新），默认美标 InstantCast AQI；保留上游天气、降水与预警设置。安装后停用其他 WeatherKit 模块及本地天气修复模块，避免重复匹配。",
+  "repositoryUrl": "https://github.com/nuvora-f44c84/surge-modules",
+  "page": "https://son.zhiaon.top/modules/iringo-weatherkit-us"
  },
  {
   "name": " iRingo: 🌤 WeatherKit",
@@ -94,22 +154,6 @@
   "page": "https://son.zhiaon.top/modules/xwebads"
  },
  {
-  "name": "自用去广告合集",
-  "slug": "module-40",
-  "author": "#!category=去广告",
-  "category": "广告拦截",
-  "tags": [
-   "电商",
-   "去广告",
-   "反追踪"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-30T07:01:57Z",
-  "description": "去除开屏与信息流广告",
-  "repositoryUrl": "https://github.com/Masamisuki/Tool",
-  "page": "https://son.zhiaon.top/modules/module-40"
- },
- {
   "name": "Streaming Check",
   "slug": "streaming-check",
   "author": "blankmagic",
@@ -136,20 +180,6 @@
   "description": "为 raw/gist 请求注入 GitHub Token，访问私有仓库与私有 Gist；启用时在参数中填写用户名与 Token。",
   "repositoryUrl": "https://github.com/blankmagic/Surge",
   "page": "https://son.zhiaon.top/modules/github-private"
- },
- {
-  "name": "天气 · 美标 AQI（iRingo）",
-  "slug": "iringo-weatherkit-us",
-  "author": "VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM",
-  "category": "Apple 服务",
-  "tags": [
-   "视频"
-  ],
-  "version": "0.1.1",
-  "updatedAt": "2026-12-29T12:02:31Z",
-  "description": "0.1.1 测试版。使用官方 WeatherKit v4.0.0 脚本（由本仓库 raw 地址直供并每日自动巡检上游更新），默认美标 InstantCast AQI；保留上游天气、降水与预警设置。安装后停用其他 WeatherKit 模块及本地天气修复模块，避免重复匹配。",
-  "repositoryUrl": "https://github.com/nuvora-f44c84/surge-modules",
-  "page": "https://son.zhiaon.top/modules/iringo-weatherkit-us"
  },
  {
   "name": "Surge MCP LAN",
@@ -243,22 +273,6 @@
   "description": "指定域名 MITM 解密抓包，启用时在参数中填写要抓包的域名（多个用逗号分隔，如 *.example.com）；平时请关闭。",
   "repositoryUrl": "https://github.com/blankmagic/Surge",
   "page": "https://son.zhiaon.top/modules/capture"
- },
- {
-  "name": "虎扑去广告",
-  "slug": "module-36",
-  "author": "LHC",
-  "category": "广告拦截",
-  "tags": [
-   "去广告",
-   "解锁",
-   "反追踪"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-29T12:02:15Z",
-  "description": "移除虎扑开屏/插屏广告、激励免广告弹窗、信息流广告位；清理「我的」页广告卡、推广九宫格与「评分插眼/播客订阅」入口；删除所有专区顶部运营横幅、新闻流「AI工坊」伪装帖、比赛详情页的「比赛预测/情报/指数/游戏」tab；首页赛程下方游戏运营位（球星卡/皮卡丘）与各频道游戏推广入口（电竞工坊/冠军经理/足球游戏/AI工坊/NBA游戏），并将「主队」调到「数据/积分榜」之前；以及搜索栏「大家都在搜」提示词、搜索页影视榜/游戏榜等榜单（保留「大家都在搜」热词与话题榜）、首页推荐流「AI工坊」游戏帖（如李赔光模拟器）。已剔除对界面无效的会员卡规则。",
-  "repositoryUrl": "https://github.com/Masamisuki/Tool",
-  "page": "https://son.zhiaon.top/modules/module-36"
  },
  {
   "name": "QUIC Allow",
@@ -1670,20 +1684,6 @@
   "description": "APP启动页去广告ultra+与广告过滤器合一（2026-12-23 13:36 更新）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/adultraplus"
- },
- {
-  "name": "VPS流量监控",
-  "slug": "vps-traffic",
-  "author": "Servant9527",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-23T05:59:34Z",
-  "description": "显示VPS本月上下行流量, 数据每2分钟更新, LA01主/CN01备, 更新: 2026-12-23 13:01（token改参数填入）",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/vps-traffic"
  },
  {
   "name": "YouTube（music）增强",
