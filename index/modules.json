@@ -1,5 +1,21 @@
 [
  {
+  "name": "NodeSeek签到",
+  "slug": "nodeseek-checkin",
+  "author": "zhiaon",
+  "category": "脚本增强",
+  "tags": [
+   "社交",
+   "签到",
+   "定时任务"
+  ],
+  "version": "v2.0.4",
+  "updatedAt": "2026-12-31T06:08:29Z",
+  "description": "自动抓取或手动填写 Cookie，支持多账号、固定/随机签到、每日一至两次定时与补签、Cookie 到期提醒及 Telegram Bot 详细推送。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/nodeseek-checkin"
+ },
+ {
   "name": " iRingo: 🌤 WeatherKit",
   "slug": "iringo-weatherkit",
   "author": "VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM",
@@ -8,11 +24,59 @@
    "视频",
    "解锁"
   ],
-  "version": "4.0.1",
-  "updatedAt": "2026-12-30T11:39:56Z",
+  "version": "4.1.1",
+  "updatedAt": "2026-12-31T05:46:44Z",
   "description": "iOS 18 & macOS 15 & watchOS 11\\n1.解锁全部天气功能\\n2.修改空气质量数据\\n3.修改下一小时降水数据\\n4.修改天气数据\\n5.修改天气预警数据",
   "repositoryUrl": "https://github.com/NSRingo/WeatherKit",
   "page": "https://son.zhiaon.top/modules/iringo-weatherkit"
+ },
+ {
+  "name": "🍬❤️",
+  "slug": "tangxin-vlog",
+  "author": "neeko8",
+  "category": "广告拦截",
+  "tags": [
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-31T05:46:38Z",
+  "description": "🍬❤️：重写请求与响应，覆盖 tangxinvlog.pro，引用 1 个脚本。",
+  "repositoryUrl": "https://github.com/neeko8/Surge",
+  "page": "https://son.zhiaon.top/modules/tangxin-vlog"
+ },
+ {
+  "name": "Hey淘宝闪购！",
+  "slug": "taobaoflashpure-2",
+  "author": "Hey-sayiwanna",
+  "category": "广告拦截",
+  "tags": [
+   "电商",
+   "出行",
+   "去广告",
+   "DNS",
+   "重写"
+  ],
+  "version": "36",
+  "updatedAt": "2026-12-31T05:46:12Z",
+  "description": "支持淘宝闪购（饿了么）12.12.8。修复：下单后灵动岛和锁屏进度不出来。自定义：淘宝闪购「我的 → 更多功能 / 全部功能 → 去广告设置」；淘宝里是「闪购 → 我的闪购 → 全部功能 → 去广告设置」。",
+  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+  "page": "https://son.zhiaon.top/modules/taobaoflashpure-2"
+ },
+ {
+  "name": "Hey京东！",
+  "slug": "jdpure",
+  "author": "Hey-sayiwanna",
+  "category": "应用净化",
+  "tags": [
+   "电商",
+   "去广告",
+   "DNS"
+  ],
+  "version": "30",
+  "updatedAt": "2026-12-31T05:46:11Z",
+  "description": "支持京东 16.2.0、京东外卖 16.1.83。优化：「我的」页去掉顶上的空白条和往上滑冒出的搜索框；收藏、关注页去掉悬浮广告和「种草」分栏。自定义：京东「我的 → 设置 → 去广告设置」。",
+  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+  "page": "https://son.zhiaon.top/modules/jdpure"
  },
  {
   "name": "X(Twitter)网页版去广告",
@@ -279,22 +343,6 @@
   "page": "https://son.zhiaon.top/modules/dns-4"
  },
  {
-  "name": "Hey京东！",
-  "slug": "jdpure",
-  "author": "Hey-sayiwanna",
-  "category": "应用净化",
-  "tags": [
-   "电商",
-   "去广告",
-   "DNS"
-  ],
-  "version": "23",
-  "updatedAt": "2026-12-28T18:01:53Z",
-  "description": "支持京东 16.2.0、京东外卖 16.1.83。优化：启动时不再干等一个不存在的地址；编辑参数全部去掉，开关统一放进 App。自定义：京东「我的 → 设置 → 去广告设置」。",
-  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
-  "page": "https://son.zhiaon.top/modules/jdpure"
- },
- {
   "name": "Geocaching 助手",
   "slug": "geocaching-helper",
   "author": "FoKit",
@@ -321,22 +369,6 @@
   "description": "拦截常见HTTPDNS服务，逼App走系统DNS报域名连接，防纯IP漏分流。（2026-12-27 23:47 恢复）",
   "repositoryUrl": "https://github.com/Servant9527/Surge",
   "page": "https://son.zhiaon.top/modules/httpdns"
- },
- {
-  "name": "NodeSeek签到",
-  "slug": "nodeseek-checkin",
-  "author": "zhiaon",
-  "category": "脚本增强",
-  "tags": [
-   "社交",
-   "签到",
-   "定时任务"
-  ],
-  "version": "v2.0.1",
-  "updatedAt": "2026-12-27T13:32:55Z",
-  "description": "自动抓取或手动填写 Cookie，支持多账号、固定/随机签到、每日一至两次定时与补签、Cookie 到期提醒及 Telegram Bot 详细推送。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/nodeseek-checkin"
  },
  {
   "name": "掌上京彩",
@@ -6851,24 +6883,6 @@
   "description": "调用 po0 防火墙 API 将本机当前出口 IP 加入白名单。支持多 token（英文逗号分割，对应多台机器），network-changed 事件与每 10 分钟 cron 自动触发，附带手动刷新面板。",
   "repositoryUrl": "https://github.com/vfelix7/rule_module_script",
   "page": "https://son.zhiaon.top/modules/po0-firewall-offset"
- },
- {
-  "name": "Hey淘宝闪购！",
-  "slug": "taobaoflashpure-2",
-  "author": "Hey-sayiwanna",
-  "category": "广告拦截",
-  "tags": [
-   "电商",
-   "出行",
-   "去广告",
-   "DNS",
-   "重写"
-  ],
-  "version": "29",
-  "updatedAt": "2026-12-17T11:01:44Z",
-  "description": "支持淘宝闪购（饿了么）12.11.68。主要功能：去除开屏广告及各类弹窗广告，精简首页、搜索页、订单页、爆品团和我的页面；淘宝里的「闪购」频道同样生效，并在顶部加「搜索」入口。自定义：淘宝闪购「我的 → 更多功能 / 全部功能 → 去广告设置」；淘宝里是「闪购 → 我的闪购 → 全部功能 → 去广告设置」。",
-  "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
-  "page": "https://son.zhiaon.top/modules/taobaoflashpure-2"
  },
  {
   "name": "Hey拼多多！",
