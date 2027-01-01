@@ -1,5 +1,20 @@
 [
  {
+  "name": "空余座位监控",
+  "slug": "tmwanba-seat-monitor",
+  "author": "neeko8",
+  "category": "网络工具",
+  "tags": [
+   "面板",
+   "定时任务"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2027-01-01T10:02:00Z",
+  "description": "监控 tmwanba 选座页的空余机位：Surge 面板显示各区域空位，监控范围内新增空位时通知，登录失效时提醒重新打开微信选座页。",
+  "repositoryUrl": "https://github.com/neeko8/Surge",
+  "page": "https://son.zhiaon.top/modules/tmwanba-seat-monitor"
+ },
+ {
   "name": "VPS流量监控",
   "slug": "vps-traffic",
   "author": "Servant9527",

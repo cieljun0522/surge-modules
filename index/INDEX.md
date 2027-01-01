@@ -1,12 +1,13 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1870 个模块，最后同步：2027-01-01 06:57 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1871 个模块，最后同步：2027-01-01 19:53 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
+| [空余座位监控](https://son.zhiaon.top/modules/tmwanba-seat-monitor) | neeko8 | 网络工具 | 1.0.0 | 2027-01-01 |
 | [VPS流量监控](https://son.zhiaon.top/modules/vps-traffic) | Servant9527 | 网络工具 | 1.0.0 | 2027-01-01 |
 | [毒奶特供(2027年01月01日更新)](https://son.zhiaon.top/modules/adblock4limbo) | elnfnoosm | 广告拦截 | 1.0.0 | 2027-01-01 |
 | [B站签到](https://son.zhiaon.top/modules/bili-checkin) | zhiaon | 脚本增强 | v1.2.5 | 2027-01-01 |
@@ -56,7 +57,6 @@
 | [Hey小蚕霸王餐！](https://son.zhiaon.top/modules/xiaocanpure) | Hey-sayiwanna | 广告拦截 | 17 | 2026-12-26 |
 | [Hey公考雷达！](https://son.zhiaon.top/modules/gongkaoleidapure) | Hey-sayiwanna | 广告拦截 | 6 | 2026-12-26 |
 | [Twitter最高畫質](https://son.zhiaon.top/modules/twitter-3) | 综合优化版 v1.0 | 规则分流 | 1.0.0 | 2026-12-25 |
-| [小红书去广告](https://son.zhiaon.top/modules/xiaohongshu-adblock) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
 
 ## 广告拦截（1263）
 
@@ -1326,10 +1326,11 @@
 | [SRSS](https://son.zhiaon.top/modules/srss) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 | [URL Rewrite](https://son.zhiaon.top/modules/urlrewrite) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 
-## 网络工具（196）
+## 网络工具（197）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [空余座位监控](https://son.zhiaon.top/modules/tmwanba-seat-monitor) | neeko8 | 1.0.0 | 2027-01-01 | [仓库](https://github.com/neeko8/Surge) |
 | [VPS流量监控](https://son.zhiaon.top/modules/vps-traffic) | Servant9527 | 1.0.0 | 2027-01-01 | [仓库](https://github.com/Servant9527/Surge) |
 | [Streaming Check](https://son.zhiaon.top/modules/streaming-check) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [DNS Panel](https://son.zhiaon.top/modules/dns-panel) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
