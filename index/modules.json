@@ -1,5 +1,52 @@
 [
  {
+  "name": "VPS流量监控",
+  "slug": "vps-traffic",
+  "author": "Servant9527",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2027-01-01T03:37:55Z",
+  "description": "显示VPS本月上下行流量, 数据每2分钟更新, 已去除BJ, 更新: 2027-01-01 11:00",
+  "repositoryUrl": "https://github.com/Servant9527/Surge",
+  "page": "https://son.zhiaon.top/modules/vps-traffic"
+ },
+ {
+  "name": "毒奶特供(2027年01月01日更新)",
+  "slug": "adblock4limbo",
+  "author": "elnfnoosm",
+  "category": "广告拦截",
+  "tags": [
+   "视频",
+   "社交",
+   "去广告",
+   "解锁",
+   "重写"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2027-01-01T02:01:54Z",
+  "description": "毒奶去网页广告计划用户脚本 For Quantumult X & Surge & Shadowrocket & Loon & Stash & 油猴 ；1.新增页面右下角导航；2.通过 JavaScript 移除特定网站网页广告 —— 搜索引擎（Bing/Google）广告及内容农场结果清除/低端影视/欧乐影院/iyf爱壹帆/哔滴影视/Pornhub/Javbus/Supjav/Jable(支持抓取M3U8链接)/MissAv/91porn(支持视频下载)/hitomi/紳士漫畫/禁漫天堂/等视频&ACG&小说&漫画网站上的弹窗广告&视频广告&Gif图片广告等，保持网页清爽干净无打扰！ P.S. 欢迎提交issue",
+  "repositoryUrl": "https://github.com/elnfnoosm/iOS_network",
+  "page": "https://son.zhiaon.top/modules/adblock4limbo"
+ },
+ {
+  "name": "B站签到",
+  "slug": "bili-checkin",
+  "author": "zhiaon",
+  "category": "脚本增强",
+  "tags": [
+   "签到",
+   "定时任务"
+  ],
+  "version": "v1.2.5",
+  "updatedAt": "2027-01-01T00:58:50Z",
+  "description": "打开哔哩哔哩时自动弹出带二维码的通知，扫码即可保存登录态（仅存本机）；支持直播每日签到、每日任务状态，可选分享与投币，按设定时间自动执行并通知。",
+  "repositoryUrl": "https://github.com/zhiaon/Modules",
+  "page": "https://son.zhiaon.top/modules/bili-checkin"
+ },
+ {
   "name": "NodeSeek签到",
   "slug": "nodeseek-checkin",
   "author": "zhiaon",
@@ -46,20 +93,6 @@
   "description": "去除开屏与信息流广告",
   "repositoryUrl": "https://github.com/Masamisuki/Tool",
   "page": "https://son.zhiaon.top/modules/module-40"
- },
- {
-  "name": "VPS流量监控",
-  "slug": "vps-traffic",
-  "author": "Servant9527",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-31T12:14:03Z",
-  "description": "显示VPS本月上下行流量, 数据每2分钟更新, 已去除BJ, 更新: 2026-12-31 20:13",
-  "repositoryUrl": "https://github.com/Servant9527/Surge",
-  "page": "https://son.zhiaon.top/modules/vps-traffic"
  },
  {
   "name": "天气 · 美标 AQI（iRingo）",
@@ -7007,21 +7040,6 @@
   "description": "YouTube 增强及双语字幕(歌词)",
   "repositoryUrl": "https://github.com/DualSubs/YouTube",
   "page": "https://son.zhiaon.top/modules/dualsubs-youtube"
- },
- {
-  "name": "B站签到",
-  "slug": "bili-checkin",
-  "author": "zhiaon",
-  "category": "脚本增强",
-  "tags": [
-   "签到",
-   "定时任务"
-  ],
-  "version": "v1.2.2",
-  "updatedAt": "2026-12-10T05:07:28Z",
-  "description": "打开哔哩哔哩时自动弹出带二维码的通知，扫码即可保存登录态（仅存本机）；支持直播每日签到、每日任务状态，可选分享与投币，按设定时间自动执行并通知。",
-  "repositoryUrl": "https://github.com/zhiaon/Modules",
-  "page": "https://son.zhiaon.top/modules/bili-checkin"
  },
  {
   "name": "ChatGPT 状态面板",
@@ -17525,24 +17543,6 @@
   "description": "填入机场 Surge 托管链接 (/nodes.list) 与 DoH/Host 模块 (/module.sgmodule)",
   "repositoryUrl": "https://github.com/Rabbit-Spec/Surge",
   "page": "https://son.zhiaon.top/modules/sub-sync"
- },
- {
-  "name": "毒奶特供(2026年12月01日更新)",
-  "slug": "adblock4limbo",
-  "author": "elnfnoosm",
-  "category": "广告拦截",
-  "tags": [
-   "视频",
-   "社交",
-   "去广告",
-   "解锁",
-   "重写"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-01T11:00:58Z",
-  "description": "毒奶去网页广告计划用户脚本 For Quantumult X & Surge & Shadowrocket & Loon & Stash & 油猴 ；1.新增页面右下角导航；2.通过 JavaScript 移除特定网站网页广告 —— 搜索引擎（Bing/Google）广告及内容农场结果清除/低端影视/欧乐影院/iyf爱壹帆/哔滴影视/Pornhub/Javbus/Supjav/Jable(支持抓取M3U8链接)/MissAv/91porn(支持视频下载)/hitomi/紳士漫畫/禁漫天堂/等视频&ACG&小说&漫画网站上的弹窗广告&视频广告&Gif图片广告等，保持网页清爽干净无打扰！ P.S. 欢迎提交issue",
-  "repositoryUrl": "https://github.com/elnfnoosm/iOS_network",
-  "page": "https://son.zhiaon.top/modules/adblock4limbo"
  },
  {
   "name": "IP纯净度，AI流媒体解锁",

@@ -1,16 +1,18 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1870 个模块，最后同步：2026-12-31 19:52 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1870 个模块，最后同步：2027-01-01 06:57 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
+| [VPS流量监控](https://son.zhiaon.top/modules/vps-traffic) | Servant9527 | 网络工具 | 1.0.0 | 2027-01-01 |
+| [毒奶特供(2027年01月01日更新)](https://son.zhiaon.top/modules/adblock4limbo) | elnfnoosm | 广告拦截 | 1.0.0 | 2027-01-01 |
+| [B站签到](https://son.zhiaon.top/modules/bili-checkin) | zhiaon | 脚本增强 | v1.2.5 | 2027-01-01 |
 | [NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-checkin) | zhiaon | 脚本增强 | v2.0.5 | 2026-12-31 |
 | [虎扑去广告](https://son.zhiaon.top/modules/module-36) | Lhc | 广告拦截 | 1.0.0 | 2026-12-31 |
 | [自用去广告合集](https://son.zhiaon.top/modules/module-40) | Lhc | 广告拦截 | 1.0.0 | 2026-12-31 |
-| [VPS流量监控](https://son.zhiaon.top/modules/vps-traffic) | Servant9527 | 网络工具 | 1.0.0 | 2026-12-31 |
 | [天气 · 美标 AQI（iRingo）](https://son.zhiaon.top/modules/iringo-weatherkit-us) | VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM | Apple 服务 | 0.1.1 | 2026-12-31 |
 | [ iRingo: 🌤 WeatherKit](https://son.zhiaon.top/modules/iringo-weatherkit) | VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001ProM | Apple 服务 | 4.1.1 | 2026-12-31 |
 | [🍬❤️](https://son.zhiaon.top/modules/tangxin-vlog) | neeko8 | 广告拦截 | 1.0.0 | 2026-12-31 |
@@ -55,13 +57,12 @@
 | [Hey公考雷达！](https://son.zhiaon.top/modules/gongkaoleidapure) | Hey-sayiwanna | 广告拦截 | 6 | 2026-12-26 |
 | [Twitter最高畫質](https://son.zhiaon.top/modules/twitter-3) | 综合优化版 v1.0 | 规则分流 | 1.0.0 | 2026-12-25 |
 | [小红书去广告](https://son.zhiaon.top/modules/xiaohongshu-adblock) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
-| [YouTube 去广告](https://son.zhiaon.top/modules/youtube-adblock) | zhiaon | 广告拦截 | v1.0.0 | 2026-12-25 |
-| [小黑盒签到](https://son.zhiaon.top/modules/xiaoheihe-checkin) | zhiaon | 脚本增强 | v1.0.0 | 2026-12-25 |
 
 ## 广告拦截（1263）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [毒奶特供(2027年01月01日更新)](https://son.zhiaon.top/modules/adblock4limbo) | elnfnoosm | 1.0.0 | 2027-01-01 | [仓库](https://github.com/elnfnoosm/iOS_network) |
 | [虎扑去广告](https://son.zhiaon.top/modules/module-36) | Lhc | 1.0.0 | 2026-12-31 | [仓库](https://github.com/Masamisuki/Tool) |
 | [自用去广告合集](https://son.zhiaon.top/modules/module-40) | Lhc | 1.0.0 | 2026-12-31 | [仓库](https://github.com/Masamisuki/Tool) |
 | [🍬❤️](https://son.zhiaon.top/modules/tangxin-vlog) | neeko8 | 1.0.0 | 2026-12-31 | [仓库](https://github.com/neeko8/Surge) |
@@ -1070,7 +1071,6 @@
 | [Reddit 增强](https://son.zhiaon.top/modules/reddit-4) | bunizao | 1.0.0 | 2026-12-09 | [仓库](https://github.com/bunizao/TutuBetterRules) |
 | [Quantumult X转换为Surge适用的格式](https://son.zhiaon.top/modules/qx-surge) | bunizao | 1.0.0 | 2026-12-09 | [仓库](https://github.com/bunizao/TutuBetterRules) |
 | [本模块已经迁移至 SurgePro.sgmodule](https://son.zhiaon.top/modules/funscript) | @hututu0 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/bunizao/TutuBetterRules) |
-| [毒奶特供(2026年12月01日更新)](https://son.zhiaon.top/modules/adblock4limbo) | elnfnoosm | 1.0.0 | 2026-12-01 | [仓库](https://github.com/elnfnoosm/iOS_network) |
 | [京东比价](https://son.zhiaon.top/modules/module-29) | wf021325, githubdulong, mw418（原作者）；mickeu（脚本自托管） | 1.0.0 | 2026-11-25 | [仓库](https://github.com/mickeu/surge) |
 | [网络速度优化Pro](https://son.zhiaon.top/modules/pro-2) | ty7817 | 1.0.0 | 2026-11-17 | [仓库](https://github.com/ty7817/surge-scripts) |
 | [全局速度优化Pro v6](https://son.zhiaon.top/modules/pro) | ty7817 | 1.0.0 | 2026-11-17 | [仓库](https://github.com/ty7817/surge-scripts) |
@@ -1330,7 +1330,7 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
-| [VPS流量监控](https://son.zhiaon.top/modules/vps-traffic) | Servant9527 | 1.0.0 | 2026-12-31 | [仓库](https://github.com/Servant9527/Surge) |
+| [VPS流量监控](https://son.zhiaon.top/modules/vps-traffic) | Servant9527 | 1.0.0 | 2027-01-01 | [仓库](https://github.com/Servant9527/Surge) |
 | [Streaming Check](https://son.zhiaon.top/modules/streaming-check) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [DNS Panel](https://son.zhiaon.top/modules/dns-panel) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [网络IP信息](https://son.zhiaon.top/modules/ipinfo-panel) | 许舟 | v1.2.1 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
@@ -1531,6 +1531,7 @@
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [B站签到](https://son.zhiaon.top/modules/bili-checkin) | zhiaon | v1.2.5 | 2027-01-01 | [仓库](https://github.com/zhiaon/Modules) |
 | [NodeSeek签到](https://son.zhiaon.top/modules/nodeseek-checkin) | zhiaon | v2.0.5 | 2026-12-31 | [仓库](https://github.com/zhiaon/Modules) |
 | [Network Notify](https://son.zhiaon.top/modules/network-notify) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
 | [Sub Usage](https://son.zhiaon.top/modules/sub-usage) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
@@ -1581,7 +1582,6 @@
 | [云时代电竞 · 微信页面空位提醒 v3](https://son.zhiaon.top/modules/ysd425-page) | neeko8 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/neeko8/Surge) |
 | [云时代电竞 · 自选空位提醒](https://son.zhiaon.top/modules/ysd425) | neeko8 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/neeko8/Surge) |
 | [APIFULI 每日签到](https://son.zhiaon.top/modules/apifuli-checkin) | neeko8 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/neeko8/Surge) |
-| [B站签到](https://son.zhiaon.top/modules/bili-checkin) | zhiaon | v1.2.2 | 2026-12-10 | [仓库](https://github.com/zhiaon/Modules) |
 | [每日优鲜](https://son.zhiaon.top/modules/meiriyouxian) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [每日精选](https://son.zhiaon.top/modules/meirijingxuan) | 奶思 | 1.0.0 | 2026-12-09 | [仓库](https://github.com/fmz200/wool_scripts) |
 | [Sub-Store](https://son.zhiaon.top/modules/substore-2) | tickmao | 1.0.0 | 2026-12-09 | [仓库](https://github.com/tickmao/Rules) |
