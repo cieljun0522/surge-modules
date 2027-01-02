@@ -1,12 +1,16 @@
 # Surge 模块索引
 
-数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1871 个模块，最后同步：2027-01-01 19:53 UTC。
+数据来源：[son.zhiaon.top](https://son.zhiaon.top)，共 1871 个模块，最后同步：2027-01-02 06:21 UTC。
 由 GitHub Actions 每 6 小时自动同步。模块版权归原作者，安装请前往模块页面或原仓库。
 
 ## 最近更新（前 50）
 
 | 模块 | 作者 | 分类 | 版本 | 更新时间 |
 |---|---|---|---|---|
+| [Reloc定位改写](https://son.zhiaon.top/modules/surge-reloc) | Hellow2026 | 网络工具 | 1.0.0 | 2027-01-02 |
+| [Reloc (SSL By Pass)](https://son.zhiaon.top/modules/reloc-revived) | reloc-revived | 规则分流 | 1.0.0 | 2027-01-02 |
+| [Reloc防回弹](https://son.zhiaon.top/modules/surge-reloc-2) | Hellow2026 | 广告拦截 | 1.0.0 | 2027-01-02 |
+| [𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢](https://son.zhiaon.top/modules/surgemonitor-2) | Hellow2026 | 网络工具 | 1.0.0 | 2027-01-02 |
 | [空余座位监控](https://son.zhiaon.top/modules/tmwanba-seat-monitor) | neeko8 | 网络工具 | 1.0.0 | 2027-01-01 |
 | [VPS流量监控](https://son.zhiaon.top/modules/vps-traffic) | Servant9527 | 网络工具 | 1.0.0 | 2027-01-01 |
 | [毒奶特供(2027年01月01日更新)](https://son.zhiaon.top/modules/adblock4limbo) | elnfnoosm | 广告拦截 | 1.0.0 | 2027-01-01 |
@@ -53,15 +57,12 @@
 | [本来生活](https://son.zhiaon.top/modules/benlaishenghuo) | 奶思 | 广告拦截 | 1.0.0 | 2026-12-27 |
 | [哔哩哔哩合集](https://son.zhiaon.top/modules/bilibili-10) | Servant9527 | 广告拦截 | 1.0.0 | 2026-12-26 |
 | [Hey闲鱼！](https://son.zhiaon.top/modules/xianyupure) | Hey-sayiwanna | 广告拦截 | 10 | 2026-12-26 |
-| [Hey高德地图！](https://son.zhiaon.top/modules/amappure) | Hey-sayiwanna | 广告拦截 | 7 | 2026-12-26 |
-| [Hey小蚕霸王餐！](https://son.zhiaon.top/modules/xiaocanpure) | Hey-sayiwanna | 广告拦截 | 17 | 2026-12-26 |
-| [Hey公考雷达！](https://son.zhiaon.top/modules/gongkaoleidapure) | Hey-sayiwanna | 广告拦截 | 6 | 2026-12-26 |
-| [Twitter最高畫質](https://son.zhiaon.top/modules/twitter-3) | 综合优化版 v1.0 | 规则分流 | 1.0.0 | 2026-12-25 |
 
 ## 广告拦截（1263）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [Reloc防回弹](https://son.zhiaon.top/modules/surge-reloc-2) | Hellow2026 | 1.0.0 | 2027-01-02 | [仓库](https://github.com/Hellow2026/Network) |
 | [毒奶特供(2027年01月01日更新)](https://son.zhiaon.top/modules/adblock4limbo) | elnfnoosm | 1.0.0 | 2027-01-01 | [仓库](https://github.com/elnfnoosm/iOS_network) |
 | [虎扑去广告](https://son.zhiaon.top/modules/module-36) | Lhc | 1.0.0 | 2026-12-31 | [仓库](https://github.com/Masamisuki/Tool) |
 | [自用去广告合集](https://son.zhiaon.top/modules/module-40) | Lhc | 1.0.0 | 2026-12-31 | [仓库](https://github.com/Masamisuki/Tool) |
@@ -378,7 +379,6 @@
 | [应用安装](https://son.zhiaon.top/modules/ipatool-2) | Kefat | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Kefat/Scripts) |
 | [12306去广告](https://son.zhiaon.top/modules/12306-2) | Kefat | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Kefat/Scripts) |
 | [哔哩哔哩去广告](https://son.zhiaon.top/modules/bilibili-9) | kokoryh[https://github.com/kokoryh],wish[https://github.com/mist-whisper] | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Kefat/Scripts) |
-| [Local Device Loopback](https://son.zhiaon.top/modules/surgeloopback) | Hellow2026 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Hellow2026/Network) |
 | [美团安全数据捕获（瘦身版）](https://son.zhiaon.top/modules/datareport-slim) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [美团录音上传盯梢](https://son.zhiaon.top/modules/s3plus-watch) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [中国联通 去广告](https://son.zhiaon.top/modules/unicom-adblock) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
@@ -1326,10 +1326,12 @@
 | [SRSS](https://son.zhiaon.top/modules/srss) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 | [URL Rewrite](https://son.zhiaon.top/modules/urlrewrite) | Maasea | 1.0.0 | 2026-11-09 | [仓库](https://github.com/Maasea/sgmodule) |
 
-## 网络工具（197）
+## 网络工具（196）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [Reloc定位改写](https://son.zhiaon.top/modules/surge-reloc) | Hellow2026 | 1.0.0 | 2027-01-02 | [仓库](https://github.com/Hellow2026/Network) |
+| [𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢](https://son.zhiaon.top/modules/surgemonitor-2) | Hellow2026 | 1.0.0 | 2027-01-02 | [仓库](https://github.com/Hellow2026/Network) |
 | [空余座位监控](https://son.zhiaon.top/modules/tmwanba-seat-monitor) | neeko8 | 1.0.0 | 2027-01-01 | [仓库](https://github.com/neeko8/Surge) |
 | [VPS流量监控](https://son.zhiaon.top/modules/vps-traffic) | Servant9527 | 1.0.0 | 2027-01-01 | [仓库](https://github.com/Servant9527/Surge) |
 | [Streaming Check](https://son.zhiaon.top/modules/streaming-check) | blankmagic | 1.0.0 | 2026-12-29 | [仓库](https://github.com/blankmagic/Surge) |
@@ -1362,14 +1364,11 @@
 | [彩云天气去广告](https://son.zhiaon.top/modules/colorfulclouds-remove-ads) | Servant9527 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/Servant9527/Surge) |
 | [网络诊断雷达](https://son.zhiaon.top/modules/network-radar) | 三仔 | 1.0.0 | 2026-12-23 | [仓库](https://github.com/sanqi37777/Surge-Modules) |
 | [🍟 Fries: 🌐 DNS (定制)](https://son.zhiaon.top/modules/fries-dns) | VirgilClyne (upstream), adapted | 1.0.0 | 2026-12-21 | [仓库](https://github.com/WenJunDuan/Rlues) |
-| [𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢](https://son.zhiaon.top/modules/surgemonitor-2) | Hellow2026 | 1.0.0 | 2026-12-21 | [仓库](https://github.com/Hellow2026/Network) |
-| [𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 𝐿𝑜𝑜𝓅𝒷𝒶𝒸𝓀](https://son.zhiaon.top/modules/surge-wgloopback) | Hellow2026 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/Hellow2026/Network) |
 | [Surge 运行状态面板](https://son.zhiaon.top/modules/surge-memory-panel) | vfelix7 | 1.0.0 | 2026-12-20 | [仓库](https://github.com/vfelix7/rule_module_script) |
 | [机场流量信息面板](https://son.zhiaon.top/modules/module-18) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
 | [打断连接 (MCP)](https://son.zhiaon.top/modules/kill-active-mcp-v10) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
 | [内存流量Tailscale实时监控](https://son.zhiaon.top/modules/memorytraffic) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
 | [内存流量Tailscale实时监控](https://son.zhiaon.top/modules/memorytraffic-nx) | mickeu | 1.0.0 | 2026-12-20 | [仓库](https://github.com/mickeu/surge) |
-| [𝓦𝓖𝓛𝓸𝓸𝓹𝓫𝓪𝓬𝓴](https://son.zhiaon.top/modules/surge-self-loopback) | Hellow2026 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Hellow2026/Network) |
 | [网络面板合集](https://son.zhiaon.top/modules/module-37) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [天气预报去广告](https://son.zhiaon.top/modules/ireadercityweather-remove-ads) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
 | [中国天气去广告](https://son.zhiaon.top/modules/weatherchina-remove-ads) | Servant9527 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/Servant9527/Surge) |
@@ -1895,10 +1894,11 @@
 | [酷我会员](https://son.zhiaon.top/modules/kuwovip) | NobyDa | 1.0.0 | 2026-11-10 | [仓库](https://github.com/deezertidal/shadowrocket-rules) |
 | [扫描全能王](https://son.zhiaon.top/modules/camscanner) | chxm1023 | 1.0.0 | 2026-11-10 | [仓库](https://github.com/BlackSpacee/Surge) |
 
-## 规则分流（24）
+## 规则分流（25）
 
 | 模块 | 作者 | 版本 | 更新时间 | 原仓库 |
 |---|---|---|---|---|
+| [Reloc (SSL By Pass)](https://son.zhiaon.top/modules/reloc-revived) | reloc-revived | 1.0.0 | 2027-01-02 | [仓库](https://github.com/Hellow2026/Network) |
 | [Twitter最高畫質](https://son.zhiaon.top/modules/twitter-3) | 综合优化版 v1.0 | 1.0.0 | 2026-12-25 | [仓库](https://github.com/ConsHorGod/Surge) |
 | [Apple 推送代理](https://son.zhiaon.top/modules/apple-push-proxy) | zhiaon | v1.0.0 | 2026-12-25 | [仓库](https://github.com/zhiaon/Modules) |
 | [Emby 公益服直连](https://son.zhiaon.top/modules/emby-direct) | sanqi37777 | 1.0.0 | 2026-12-19 | [仓库](https://github.com/sanqi37777/Surge-Modules) |

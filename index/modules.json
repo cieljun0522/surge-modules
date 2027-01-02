@@ -1,5 +1,57 @@
 [
  {
+  "name": "Reloc定位改写",
+  "slug": "surge-reloc",
+  "author": "Hellow2026",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2027-01-02T06:01:42Z",
+  "description": "定位改写成功后开启Reloc防回弹",
+  "repositoryUrl": "https://github.com/Hellow2026/Network",
+  "page": "https://son.zhiaon.top/modules/surge-reloc"
+ },
+ {
+  "name": "Reloc (SSL By Pass)",
+  "slug": "reloc-revived",
+  "author": "reloc-revived",
+  "category": "规则分流",
+  "tags": [],
+  "version": "1.0.0",
+  "updatedAt": "2027-01-02T05:02:18Z",
+  "description": "将 Apple 网络定位的 5 个域名转发给 reloc-revived 处理，Surge 无需开启 MITM 或安装 CA。使用前请先在主配置 [Proxy] 中定义 RELOC-Revived 策略。",
+  "repositoryUrl": "https://github.com/Hellow2026/Network",
+  "page": "https://son.zhiaon.top/modules/reloc-revived"
+ },
+ {
+  "name": "Reloc防回弹",
+  "slug": "surge-reloc-2",
+  "author": "Hellow2026",
+  "category": "广告拦截",
+  "tags": [],
+  "version": "1.0.0",
+  "updatedAt": "2027-01-02T04:01:46Z",
+  "description": "定位改写成功后开启；重新定位先关，成功后再开",
+  "repositoryUrl": "https://github.com/Hellow2026/Network",
+  "page": "https://son.zhiaon.top/modules/surge-reloc-2"
+ },
+ {
+  "name": "𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢",
+  "slug": "surgemonitor-2",
+  "author": "Hellow2026",
+  "category": "网络工具",
+  "tags": [
+   "面板"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2027-01-02T04:01:45Z",
+  "description": "𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 / 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 合并面板",
+  "repositoryUrl": "https://github.com/Hellow2026/Network",
+  "page": "https://son.zhiaon.top/modules/surgemonitor-2"
+ },
+ {
   "name": "空余座位监控",
   "slug": "tmwanba-seat-monitor",
   "author": "neeko8",
@@ -2135,34 +2187,6 @@
   "page": "https://son.zhiaon.top/modules/aliyundrive-remove-ads"
  },
  {
-  "name": "𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢",
-  "slug": "surgemonitor-2",
-  "author": "Hellow2026",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-21T01:44:41Z",
-  "description": "𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 / 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 合并面板",
-  "repositoryUrl": "https://github.com/Hellow2026/Network",
-  "page": "https://son.zhiaon.top/modules/surgemonitor-2"
- },
- {
-  "name": "𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 𝐿𝑜𝑜𝓅𝒷𝒶𝒸𝓀",
-  "slug": "surge-wgloopback",
-  "author": "Hellow2026",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-20T14:02:17Z",
-  "description": "在本机用两条 WireGuard 隧道（127.0.0.1 互连）把 10.7.0.1 回环到设备自身服务，无需 VPS、不额外开 VPN。装完打开面板点刷新：自动检查配置，缺隧道则生成密钥并写入当前配置的 [WireGuard local-loop-a] / [WireGuard local-loop-b] 段。",
-  "repositoryUrl": "https://github.com/Hellow2026/Network",
-  "page": "https://son.zhiaon.top/modules/surge-wgloopback"
- },
- {
   "name": "Surge 运行状态面板",
   "slug": "surge-memory-panel",
   "author": "vfelix7",
@@ -2468,20 +2492,6 @@
   "description": "支持淘宝 10.69.16，使用前必须在淘宝「我的淘宝 → 设置 → 国家与地区/语言/货币」把地区改成「全球」。优化：撤除国内大网段拦截，并将全球版图片裸 IP CDN（155.102/163.181）与 tao.co 直连防绕行代理慢节点，仅精准拦截关键单点裸 IP 与 AMDC 调度。自定义：「我的淘宝」订单下方「去广告设置」或「设置」最上方。",
   "repositoryUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
   "page": "https://son.zhiaon.top/modules/taobaoglobal"
- },
- {
-  "name": "𝓦𝓖𝓛𝓸𝓸𝓹𝓫𝓪𝓬𝓴",
-  "slug": "surge-self-loopback",
-  "author": "Hellow2026",
-  "category": "网络工具",
-  "tags": [
-   "面板"
-  ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T09:01:52Z",
-  "description": "在本机用两条 WireGuard 隧道（127.0.0.1 互连）把 10.7.0.1 回环到设备自身服务，无需 VPS、不额外开 VPN。参数可留空用默认值。装上后还需在「配置」中添加 [Proxy] 两行与 [Rule] 一条（见下方注释）。",
-  "repositoryUrl": "https://github.com/Hellow2026/Network",
-  "page": "https://son.zhiaon.top/modules/surge-self-loopback"
  },
  {
   "name": "米游社去广告",
@@ -6261,18 +6271,6 @@
   "description": "过滤哔哩哔哩广告、移除青少年模式弹窗和交互式弹幕、移除无用功能和链接跟踪参数。此模块仅建议iOS 15以上设备使用。\\n空降助手是第三方提供的功能，依赖于Android版空降助手的服务器数据运作，可能会存在不准确或者失效的问题，此功能与哔哩哔哩官方无关。",
   "repositoryUrl": "https://github.com/Kefat/Scripts",
   "page": "https://son.zhiaon.top/modules/bilibili-9"
- },
- {
-  "name": "Local Device Loopback",
-  "slug": "surgeloopback",
-  "author": "Hellow2026",
-  "category": "广告拦截",
-  "tags": [],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-19T06:59:20Z",
-  "description": "Reflect 10.7.0.1 back to this device for on-device developer tools.",
-  "repositoryUrl": "https://github.com/Hellow2026/Network",
-  "page": "https://son.zhiaon.top/modules/surgeloopback"
  },
  {
   "name": "三七模块合集",
